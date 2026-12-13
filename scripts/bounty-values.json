@@ -1,0 +1,195 @@
+{
+  "status": "provisional",
+  "note": "Tag keys are valuation aliases, not literal reward IDs. Anchors and processing premiums are design estimates; recipe references verified in audit 49098862883, not effective runtime recipes. Do not generate playable pools from this draft.",
+  "items": {
+    "minecraft:andesite": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Raw material anchor; renewable via cobblestone and quartz routes, review actual routes"
+    },
+    "minecraft:iron_ingot": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Refined metal anchor; ore multiplication and farms need later review"
+    },
+    "minecraft:copper_ingot": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Abundant refined metal anchor"
+    },
+    "minecraft:gold_ingot": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Refined metal anchor; renewable via mob farms"
+    },
+    "minecraft:redstone": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Dust anchor; renewable via witches and trading"
+    },
+    "minecraft:quartz": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Nether material anchor"
+    },
+    "minecraft:dried_kelp": {
+      "worth": 5,
+      "tier": "early",
+      "rationale": "Cheap renewable processed crop"
+    },
+    "#minecraft:logs": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Renewable wood anchor"
+    },
+    "#minecraft:planks": {
+      "worth": 8,
+      "tier": "early",
+      "rationale": "Four planks per log"
+    },
+    "#forge:ingots/zinc": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional common metal anchor"
+    },
+    "#forge:ingots/tin": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional common metal anchor"
+    },
+    "#forge:ingots/nickel": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional common metal anchor"
+    },
+    "#forge:ingots/silver": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional common metal anchor"
+    },
+    "#forge:ingots/osmium": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional common metal anchor"
+    },
+    "#forge:ingots/steel": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Iron plus processing premium; validate cheapest steel routes"
+    },
+    "#forge:nuggets/iron": {
+      "worth": 17,
+      "tier": "early",
+      "rationale": "Iron divided by nine"
+    },
+    "#forge:nuggets/zinc": {
+      "worth": 11,
+      "tier": "early",
+      "rationale": "Zinc divided by nine"
+    },
+    "#forge:plates/iron": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "Provisional one ingot plus processing"
+    },
+    "#forge:plates/copper": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional one ingot plus processing"
+    },
+    "#forge:plates/gold": {
+      "worth": 255,
+      "tier": "early",
+      "rationale": "Provisional one ingot plus processing"
+    },
+    "ae2:charged_certus_quartz_crystal": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Provisional charged quartz scarcity and processing anchor"
+    },
+    "ae2:fluix_crystal": {
+      "worth": 210,
+      "tier": "mid",
+      "rationale": "(200 charged certus + 100 redstone + 100 quartz)/2 plus 10 processing",
+      "recipe": "ae2:transform/fluix_crystals"
+    },
+    "create:andesite_alloy": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "10 andesite + 11 zinc nugget plus processing; alternative iron route",
+      "recipe": "create:mixing/andesite_alloy_from_zinc"
+    },
+    "create:shaft": {
+      "worth": 5,
+      "tier": "early",
+      "rationale": "25/6 + processing; cutting rather than 2 alloy per 8 shafts",
+      "recipe": "create:cutting/andesite_alloy"
+    },
+    "create:cogwheel": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "5 shaft + 8 plank + small processing",
+      "recipe": "create:crafting/kinetics/cogwheel"
+    },
+    "create:large_cogwheel": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "5 shaft + 16 planks + processing",
+      "recipe": "create:crafting/kinetics/large_cogwheel"
+    },
+    "create:andesite_casing": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "30 log + 25 alloy + stripping/application premium",
+      "recipe": "create:item_application/andesite_casing_from_log"
+    },
+    "create:fluid_pipe": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "(75 copper + 160 copper plates)/4 plus processing",
+      "recipe": "create:crafting/kinetics/fluid_pipe"
+    },
+    "create:whisk": {
+      "worth": 850,
+      "tier": "early",
+      "rationale": "2 alloy + 5 iron plates = 825 plus processing",
+      "recipe": "create:crafting/kinetics/whisk"
+    },
+    "create:belt_connector": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "6 dried kelp = 30 plus processing",
+      "recipe": "create:crafting/kinetics/belt_connector"
+    },
+    "#forge:ingots/bronze": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "(3 copper + 1 tin)/4 plus processing",
+      "recipe": "thermal:machines/smelter/smelter_alloy_bronze"
+    },
+    "#forge:ingots/invar": {
+      "worth": 165,
+      "tier": "mid",
+      "rationale": "(2 iron + 1 nickel)/3 plus processing",
+      "recipe": "thermal:machines/smelter/smelter_alloy_invar"
+    },
+    "#forge:ingots/electrum": {
+      "worth": 215,
+      "tier": "mid",
+      "rationale": "(gold + silver)/2 plus processing",
+      "recipe": "thermal:machines/smelter/smelter_alloy_electrum"
+    },
+    "mekanism:basic_universal_cable": {
+      "worth": 65,
+      "tier": "mid",
+      "rationale": "(2 steel + 1 redstone)/8 plus processing",
+      "recipe": "mekanism:transmitter/universal_cable/basic"
+    },
+    "create:precision_mechanism": {
+      "worth": 650,
+      "tier": "mid",
+      "rationale": "255 gold plate + 5*(15 cogwheel + 25 large cogwheel + 17 iron nugget)=540 before success probability and salvage; provisional",
+      "recipe": "create:sequenced_assembly/precision_mechanism"
+    }
+  }
+}
