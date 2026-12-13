@@ -116,13 +116,13 @@
     "create:andesite_alloy": {
       "worth": 25,
       "tier": "early",
-      "rationale": "10 andesite + 11 zinc nugget plus processing; alternative iron route",
+      "rationale": "One andesite and one iron/zinc nugget via mixing, including cheap renewable routes.",
       "recipe": "create:mixing/andesite_alloy_from_zinc"
     },
     "create:shaft": {
       "worth": 5,
       "tier": "early",
-      "rationale": "25/6 + processing; cutting rather than 2 alloy per 8 shafts",
+      "rationale": "Six shafts per alloy via saw; cheap and renewable, reduced objective weight.",
       "recipe": "create:cutting/andesite_alloy"
     },
     "create:cogwheel": {
@@ -851,14 +851,16 @@
       "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "create:brass_hand": {
-      "worth": 240,
+      "worth": 460,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four brass plates and one alloy.",
+      "recipe": "create:crafting/kinetics/brass_hand"
     },
     "create:electron_tube": {
-      "worth": 250,
+      "worth": 420,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Polished rose quartz and iron plate.",
+      "recipe": "create:crafting/materials/electron_tube"
     },
     "create:sturdy_sheet": {
       "worth": 300,
@@ -866,69 +868,82 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "create:brass_casing": {
-      "worth": 210,
-      "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 140,
+      "tier": "early",
+      "rationale": "One stripped log plus one brass ingot.",
+      "recipe": "create:item_application/brass_casing_from_log"
     },
     "create:depot": {
-      "worth": 100,
+      "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Alloy and andesite casing.",
+      "recipe": "create:crafting/kinetics/depot"
     },
     "create:chute": {
-      "worth": 80,
+      "worth": 120,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two iron plates and iron ingot yield four.",
+      "recipe": "create:crafting/kinetics/chute"
     },
     "create:mechanical_press": {
-      "worth": 1100,
+      "worth": 1450,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Iron storage block, casing and shaft.",
+      "recipe": "create:crafting/kinetics/mechanical_press"
     },
     "create:mechanical_mixer": {
-      "worth": 1300,
+      "worth": 950,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Whisk, casing and cogwheel.",
+      "recipe": "create:crafting/kinetics/mechanical_mixer"
     },
     "create:millstone": {
-      "worth": 650,
+      "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Cogwheel, casing and stone.",
+      "recipe": "create:crafting/kinetics/millstone"
     },
     "create:basin": {
-      "worth": 350,
+      "worth": 130,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five andesite alloy.",
+      "recipe": "create:crafting/kinetics/basin"
     },
     "create:mechanical_saw": {
-      "worth": 1000,
+      "worth": 650,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three iron sheets, iron ingot and casing.",
+      "recipe": "create:crafting/kinetics/mechanical_saw"
     },
     "create:mechanical_drill": {
-      "worth": 1100,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "create:portable_storage_interface": {
-      "worth": 450,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "create:mechanical_pump": {
       "worth": 300,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three andesite alloy, iron ingot and casing.",
+      "recipe": "create:crafting/kinetics/mechanical_drill"
+    },
+    "create:portable_storage_interface": {
+      "worth": 190,
+      "tier": "early",
+      "rationale": "Casing plus chute.",
+      "recipe": "create:crafting/kinetics/portable_storage_interface"
+    },
+    "create:mechanical_pump": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Cogwheel plus fluid pipe.",
+      "recipe": "create:crafting/kinetics/mechanical_pump"
     },
     "create:brass_funnel": {
-      "worth": 400,
+      "worth": 270,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Brass, electron tube and dried kelp yield two.",
+      "recipe": "create:crafting/logistics/brass_funnel"
     },
     "create:andesite_funnel": {
-      "worth": 100,
+      "worth": 15,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Alloy and dried kelp yield two.",
+      "recipe": "create:crafting/logistics/andesite_funnel"
     },
     "createaddition:copper_wire": {
       "worth": 45,
@@ -937,9 +952,10 @@
       "recipe": "createaddition:rolling/copper_plate"
     },
     "createaddition:copper_spool": {
-      "worth": 220,
+      "worth": 210,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four copper wire and spool.",
+      "recipe": "createaddition:crafting/copper_spool"
     },
     "createaddition:iron_wire": {
       "worth": 85,
@@ -960,54 +976,63 @@
       "recipe": "createaddition:rolling/copper_ingot"
     },
     "createaddition:connector": {
-      "worth": 180,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Copper rod, alloy and slimeball yield three.",
+      "recipe": "createaddition:crafting/small_connector_copper"
     },
     "createaddition:capacitor": {
-      "worth": 450,
+      "worth": 300,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Zinc and copper plates plus redstone torch.",
+      "recipe": "createaddition:crafting/capacitor_1"
     },
     "mekanism:alloy_infused": {
-      "worth": 180,
+      "worth": 170,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One iron plus 10mB infusion, enriched redstone is much more efficient.",
+      "recipe": "mekanism:metallurgic_infusing/alloy/infused"
     },
     "mekanism:basic_control_circuit": {
-      "worth": 200,
+      "worth": 185,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Osmium plus 20mB redstone infusion, enriched input.",
+      "recipe": "mekanism:control_circuit/basic"
     },
     "mekanism:advanced_control_circuit": {
-      "worth": 600,
+      "worth": 540,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Basic circuit and two infused alloy. Objective only; no need to bypass this tier.",
+      "recipe": "mekanism:control_circuit/advanced"
     },
     "mekanism:basic_mechanical_pipe": {
-      "worth": 75,
+      "worth": 110,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two steel plus bucket yield eight.",
+      "recipe": "mekanism:transmitter/mechanical_pipe/basic"
     },
     "mekanism:basic_logistical_transporter": {
-      "worth": 75,
+      "worth": 80,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two steel and circuit yield eight.",
+      "recipe": "mekanism:transmitter/logistical_transporter/basic"
     },
     "mekanism:basic_pressurized_tube": {
-      "worth": 70,
+      "worth": 55,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two steel and glass yield eight.",
+      "recipe": "mekanism:transmitter/pressurized_tube/basic"
     },
     "mekanism:steel_casing": {
-      "worth": 1000,
+      "worth": 1100,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four steel, four glass, osmium.",
+      "recipe": "mekanism:steel_casing"
     },
     "mekanism:configurator": {
-      "worth": 600,
+      "worth": 900,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two infused alloys, energy tablet, lapis and stick; provisional."
     },
     "thermal:rf_coil": {
       "worth": 300,
@@ -1025,34 +1050,40 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "thermal:energy_duct": {
-      "worth": 100,
+      "worth": 215,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six redstone, two lead and glass yield four.",
+      "recipe": "thermal:energy_duct_4"
     },
     "thermal:fluid_duct": {
-      "worth": 80,
+      "worth": 75,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two bronze and lead yield four.",
+      "recipe": "thermal:fluid_duct_4"
     },
     "thermal:cured_rubber": {
-      "worth": 60,
+      "worth": 15,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two renewable rubber and one sulfur yield four; cheap objective, not a valuable export.",
+      "recipe": "thermal:machines/smelter/smelter_cured_rubber"
     },
     "ae2:quartz_fiber": {
-      "worth": 130,
+      "worth": 85,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six glass and three quartz dust yield three; cheap certus quartz route provisional.",
+      "recipe": "ae2:network/parts/quartz_fiber_part"
     },
     "ae2:logic_processor": {
-      "worth": 450,
+      "worth": 420,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Gold, silicon and redstone via Create assembly; no inscriber reward.",
+      "recipe": "ae2:inscriber/logic_processor"
     },
     "ae2:calculation_processor": {
-      "worth": 400,
+      "worth": 300,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Certus, silicon and redstone via Create assembly.",
+      "recipe": "ae2:inscriber/calculation_processor"
     },
     "ae2:engineering_processor": {
       "worth": 2300,
@@ -1060,49 +1091,58 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "ae2:annihilation_core": {
-      "worth": 500,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 370,
+      "tier": "mid",
+      "rationale": "Logic processor, quartz and fluix dust yield two.",
+      "recipe": "ae2:materials/annihilationcore"
     },
     "ae2:formation_core": {
-      "worth": 500,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 370,
+      "tier": "mid",
+      "rationale": "Logic processor, certus quartz and fluix dust yield two.",
+      "recipe": "ae2:materials/formationcore"
     },
     "ae2:basic_card": {
-      "worth": 400,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 620,
+      "tier": "mid",
+      "rationale": "Two gold, three iron, redstone and calculation processor yield two.",
+      "recipe": "ae2:materials/basiccard"
     },
     "ae2:cable_anchor": {
-      "worth": 40,
+      "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One metal ingot with reusable knife yields four.",
+      "recipe": "ae2:network/parts/cable_anchor"
     },
     "powah:dielectric_paste": {
-      "worth": 40,
+      "worth": 10,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three coal, two clay and renewable lava yield 24.",
+      "recipe": "powah:crafting/dielectric_paste"
     },
     "powah:dielectric_rod": {
-      "worth": 70,
+      "worth": 30,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six paste and three iron bars yield eight.",
+      "recipe": "powah:crafting/dielectric_rod"
     },
     "powah:dielectric_casing": {
-      "worth": 350,
+      "worth": 740,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four iron and four rods.",
+      "recipe": "powah:crafting/dielectric_casing"
     },
     "powah:capacitor_basic": {
-      "worth": 250,
+      "worth": 350,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three iron, two paste and redstone block yield four.",
+      "recipe": "powah:crafting/capacitor_basic"
     },
     "powah:capacitor_basic_tiny": {
-      "worth": 90,
+      "worth": 175,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One basic capacitor yields two.",
+      "recipe": "powah:crafting/capacitor_basic_tiny"
     },
     "powah:energised_steel": {
       "worth": 300,
@@ -1110,29 +1150,34 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "pipez:item_pipe": {
-      "worth": 80,
+      "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six iron, two droppers, redstone yield 16.",
+      "recipe": "pipez:item_pipe"
     },
     "pipez:fluid_pipe": {
-      "worth": 80,
+      "worth": 125,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six iron, two buckets and redstone yield 16.",
+      "recipe": "pipez:fluid_pipe"
     },
     "pipez:energy_pipe": {
-      "worth": 100,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "pipez:wrench": {
       "worth": 180,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six iron, two redstone blocks, one redstone yield 16.",
+      "recipe": "pipez:energy_pipe"
+    },
+    "pipez:wrench": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Flint and rods; cheap tool.",
+      "recipe": "pipez:wrench"
     },
     "industrialforegoing:plastic": {
-      "worth": 75,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Renewable latex/rubber processing; avoid overvaluing commodity.",
+      "recipe": "industrialforegoing:plastic"
     },
     "tconstruct:grout": {
       "worth": 30,
@@ -2925,6 +2970,41 @@
       "worth": 250,
       "tier": "early",
       "rationale": "Equivalent material form; prefer mekanism:dust_gold under current unification assumptions."
+    },
+    "create:rose_quartz": {
+      "worth": 240,
+      "tier": "early",
+      "rationale": "Mekanism compat uses 80mB redstone infusion; enriched redstone reduces consumption to 1 rather than 8 dust.",
+      "recipe": "createaddition:compat/mekanism/rose_quartz_metallurgic_infusing"
+    },
+    "create:polished_rose_quartz": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Rose quartz plus sandpaper polishing or enrichment.",
+      "recipe": "create:sandpaper_polishing/rose_quartz"
+    },
+    "mekanism:metallurgic_infuser": {
+      "worth": 1150,
+      "tier": "early",
+      "rationale": "Four iron, two furnaces, two redstone, osmium.",
+      "recipe": "mekanism:metallurgic_infuser"
+    },
+    "mekanism:enrichment_chamber": {
+      "worth": 2500,
+      "tier": "mid",
+      "rationale": "Four infused alloy, two circuits, two iron, steel casing; rare introductory machinery.",
+      "recipe": "mekanism:enrichment_chamber"
+    },
+    "thermal:machine_pulverizer": {
+      "worth": 2600,
+      "tier": "mid",
+      "rationale": "Machine frame, RF coil, two copper gears, piston, flint; provisional as frame/coil recipes not directly extracted.",
+      "recipe": "thermal:machine_pulverizer"
+    },
+    "xnet:netcable_blue": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Use real colored cable item, not generic translation key; provisional value."
     }
   }
 }

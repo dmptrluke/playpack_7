@@ -1,0 +1,1181 @@
+{
+  "objectives": [
+    {
+      "id": "create:andesite_alloy",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 0.33784,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "create:shaft",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 0.33784,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:andesite_alloy",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "create:cogwheel",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1.68919,
+      "forbids": [
+        "create:shaft",
+        "create:andesite_alloy"
+      ]
+    },
+    {
+      "id": "create:large_cogwheel",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1.68919,
+      "forbids": [
+        "create:shaft",
+        "create:cogwheel",
+        "create:andesite_alloy"
+      ]
+    },
+    {
+      "id": "create:belt_connector",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1.68919
+    },
+    {
+      "id": "create:andesite_casing",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1.68919,
+      "forbids": [
+        "create:andesite_alloy"
+      ]
+    },
+    {
+      "id": "create:brass_casing",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 1.68919,
+      "forbids": [
+        "create:brass_ingot"
+      ]
+    },
+    {
+      "id": "create:brass_hand",
+      "amount": [
+        1,
+        8
+      ],
+      "weight": 1.68919,
+      "forbids": [
+        "create:brass_sheet",
+        "create:brass_ingot",
+        "create:andesite_alloy"
+      ]
+    },
+    {
+      "id": "create:whisk",
+      "amount": [
+        1,
+        4
+      ],
+      "weight": 1.68919,
+      "forbids": [
+        "create:andesite_alloy",
+        "create:iron_sheet",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "id": "createaddition:connector",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "createaddition:copper_rod",
+        "minecraft:copper_ingot",
+        "create:andesite_alloy"
+      ]
+    },
+    {
+      "id": "createaddition:capacitor",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "createaddition:zinc_sheet",
+        "create:copper_sheet",
+        "create:zinc_ingot",
+        "minecraft:copper_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "createaddition:copper_spool",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "createaddition:copper_wire",
+        "minecraft:copper_ingot",
+        "create:copper_sheet"
+      ]
+    },
+    {
+      "id": "powah:dielectric_paste",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 0.34722,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "powah:dielectric_rod",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "powah:dielectric_paste",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "id": "powah:dielectric_casing",
+      "amount": [
+        1,
+        8
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "powah:dielectric_paste",
+        "powah:dielectric_rod",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "id": "powah:capacitor_basic",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "powah:dielectric_paste",
+        "powah:capacitor_basic_tiny",
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "powah:capacitor_basic_tiny",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.73611,
+      "forbids": [
+        "powah:capacitor_basic",
+        "powah:dielectric_paste",
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "create:electron_tube",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "create:polished_rose_quartz",
+        "create:rose_quartz",
+        "create:iron_sheet",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "id": "create:polished_rose_quartz",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "minecraft:quartz",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "mekanism:alloy_infused",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "mekanism:basic_control_circuit",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "mekanism:ingot_osmium",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "mekanism:advanced_control_circuit",
+      "amount": [
+        1,
+        6
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "mekanism:basic_control_circuit",
+        "mekanism:alloy_infused",
+        "mekanism:ingot_osmium",
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "mekanism:steel_casing",
+      "amount": [
+        1,
+        4
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "thermal:steel_ingot",
+        "mekanism:ingot_steel",
+        "mekanism:ingot_osmium"
+      ]
+    },
+    {
+      "id": "ae2:logic_processor",
+      "amount": [
+        1,
+        8
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "minecraft:gold_ingot",
+        "create:golden_sheet",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "ae2:calculation_processor",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "ae2:annihilation_core",
+      "amount": [
+        1,
+        8
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "ae2:logic_processor",
+        "ae2:fluix_crystal",
+        "minecraft:quartz"
+      ]
+    },
+    {
+      "id": "ae2:formation_core",
+      "amount": [
+        1,
+        8
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "ae2:logic_processor",
+        "ae2:fluix_crystal"
+      ]
+    },
+    {
+      "id": "ae2:basic_card",
+      "amount": [
+        1,
+        6
+      ],
+      "weight": 1.13636,
+      "forbids": [
+        "ae2:calculation_processor",
+        "minecraft:gold_ingot",
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "create:precision_mechanism",
+      "amount": [
+        1,
+        8
+      ],
+      "weight": 1.63043,
+      "forbids": [
+        "create:shaft",
+        "create:cogwheel",
+        "create:large_cogwheel",
+        "create:golden_sheet",
+        "minecraft:gold_ingot",
+        "minecraft:iron_ingot",
+        "create:andesite_alloy"
+      ]
+    },
+    {
+      "id": "create:sturdy_sheet",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 1.63043
+    },
+    {
+      "id": "thermal:cured_rubber",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 0.32609,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:dust_sulfur",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate",
+        "thermal:sulfur"
+      ]
+    },
+    {
+      "id": "industrialforegoing:plastic",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.32609,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "ae2:quartz_fiber",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 1.63043,
+      "forbids": [
+        "minecraft:quartz"
+      ]
+    },
+    {
+      "id": "ae2:fluix_crystal",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.63043,
+      "forbids": [
+        "minecraft:redstone",
+        "minecraft:quartz"
+      ]
+    },
+    {
+      "id": "tconstruct:seared_brick",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 0.32609,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "tconstruct:grout",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "create:fluid_pipe",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "create:copper_sheet",
+        "minecraft:copper_ingot"
+      ]
+    },
+    {
+      "id": "create:chute",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "create:iron_sheet",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "id": "create:andesite_funnel",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.08929,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:andesite_alloy",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "mekanism:basic_universal_cable",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "thermal:steel_ingot",
+        "mekanism:ingot_steel",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "mekanism:basic_mechanical_pipe",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "thermal:steel_ingot",
+        "mekanism:ingot_steel",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "id": "mekanism:basic_logistical_transporter",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "thermal:steel_ingot",
+        "mekanism:ingot_steel",
+        "mekanism:basic_control_circuit"
+      ]
+    },
+    {
+      "id": "mekanism:basic_pressurized_tube",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "thermal:steel_ingot",
+        "mekanism:ingot_steel"
+      ]
+    },
+    {
+      "id": "pipez:item_pipe",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "pipez:energy_pipe",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "pipez:fluid_pipe",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "minecraft:iron_ingot",
+        "minecraft:redstone"
+      ]
+    },
+    {
+      "id": "thermal:energy_duct",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "minecraft:redstone",
+        "thermal:lead_ingot"
+      ]
+    },
+    {
+      "id": "thermal:fluid_duct",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.44643,
+      "forbids": [
+        "thermal:bronze_ingot",
+        "thermal:lead_ingot"
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "id": "create:andesite_casing",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "create:brass_casing",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "create:electron_tube",
+      "amount": [
+        1,
+        3
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.9375
+    },
+    {
+      "id": "create:precision_mechanism",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "RARE",
+      "weight": 0.9375
+    },
+    {
+      "id": "create:belt_connector",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "create:cogwheel",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "create:large_cogwheel",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "create:whisk",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.9375
+    },
+    {
+      "id": "createaddition:connector",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "createaddition:capacitor",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "createaddition:copper_spool",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "mekanism:alloy_infused",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "mekanism:basic_control_circuit",
+      "amount": [
+        1,
+        4
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.9375
+    },
+    {
+      "id": "mekanism:steel_casing",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "RARE",
+      "weight": 0.9375
+    },
+    {
+      "id": "ae2:quartz_fiber",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "ae2:logic_processor",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "RARE",
+      "weight": 0.9375
+    },
+    {
+      "id": "ae2:calculation_processor",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "RARE",
+      "weight": 0.9375
+    },
+    {
+      "id": "powah:dielectric_rod",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "powah:capacitor_basic",
+      "amount": [
+        1,
+        4
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.9375
+    },
+    {
+      "id": "thermal:cured_rubber",
+      "amount": [
+        6,
+        20
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "industrialforegoing:plastic",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.9375
+    },
+    {
+      "id": "create:fluid_pipe",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "create:chute",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "create:andesite_funnel",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "create:brass_funnel",
+      "amount": [
+        2,
+        6
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.82759
+    },
+    {
+      "id": "mekanism:basic_universal_cable",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "mekanism:basic_mechanical_pipe",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "mekanism:basic_logistical_transporter",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "mekanism:basic_pressurized_tube",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "pipez:item_pipe",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "pipez:fluid_pipe",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "pipez:energy_pipe",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "thermal:energy_duct",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "thermal:fluid_duct",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "ae2:cable_anchor",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "xnet:netcable_blue",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.82759
+    },
+    {
+      "id": "create:millstone",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.6
+    },
+    {
+      "id": "create:mechanical_press",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.6
+    },
+    {
+      "id": "create:mechanical_saw",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.6
+    },
+    {
+      "id": "create:mechanical_mixer",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.6
+    },
+    {
+      "id": "mekanism:metallurgic_infuser",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.6
+    },
+    {
+      "id": "mekanism:enrichment_chamber",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.6
+    },
+    {
+      "id": "thermal:machine_pulverizer",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.6
+    },
+    {
+      "id": "create:depot",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 1.21905
+    },
+    {
+      "id": "create:basin",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 1.21905
+    },
+    {
+      "id": "create:portable_storage_interface",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.21905
+    },
+    {
+      "id": "create:mechanical_pump",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 1.21905
+    },
+    {
+      "id": "create:mechanical_drill",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.21905
+    },
+    {
+      "id": "pipez:wrench",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 1.21905
+    },
+    {
+      "id": "mekanism:configurator",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.21905
+    }
+  ]
+}
