@@ -3,9 +3,9 @@
   "category": "misc",
   "group": "buildinggadgets2",
   "pattern": [
-    "ISI",
+    "IPI",
     "GCG",
-    "IPI"
+    "ISI"
   ],
   "key": {
     "I": {
