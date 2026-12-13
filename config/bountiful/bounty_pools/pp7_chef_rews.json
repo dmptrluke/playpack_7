@@ -1,0 +1,600 @@
+{
+  "replace": true,
+  "content": {
+    "item_farmersdelight_beef_stew": {
+      "type": "item",
+      "content": "farmersdelight:beef_stew",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 135,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_chicken_soup": {
+      "type": "item",
+      "content": "farmersdelight:chicken_soup",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 150,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_fish_stew": {
+      "type": "item",
+      "content": "farmersdelight:fish_stew",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 160,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_fried_rice": {
+      "type": "item",
+      "content": "farmersdelight:fried_rice",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 115,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_dumplings": {
+      "type": "item",
+      "content": "farmersdelight:dumplings",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 55,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_cabbage_rolls": {
+      "type": "item",
+      "content": "farmersdelight:cabbage_rolls",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_chicken_sandwich": {
+      "type": "item",
+      "content": "farmersdelight:chicken_sandwich",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 180,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_hamburger": {
+      "type": "item",
+      "content": "farmersdelight:hamburger",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 200,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_pasta_with_mutton_chop": {
+      "type": "item",
+      "content": "farmersdelight:pasta_with_mutton_chop",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 175,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_mixed_salad": {
+      "type": "item",
+      "content": "farmersdelight:mixed_salad",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 95,
+      "weightMult": 0.7368
+    },
+    "item_farmersdelight_mushroom_rice": {
+      "type": "item",
+      "content": "farmersdelight:mushroom_rice",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 115,
+      "weightMult": 0.7368
+    },
+    "item_culturaldelights_fish_taco": {
+      "type": "item",
+      "content": "culturaldelights:fish_taco",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 155,
+      "weightMult": 0.7368
+    },
+    "item_culturaldelights_avocado_toast": {
+      "type": "item",
+      "content": "culturaldelights:avocado_toast",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 55,
+      "weightMult": 0.7368
+    },
+    "item_culturaldelights_popcorn": {
+      "type": "item",
+      "content": "culturaldelights:popcorn",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 15,
+      "weightMult": 0.7368
+    },
+    "item_rusticdelight_bell_pepper_pasta": {
+      "type": "item",
+      "content": "rusticdelight:bell_pepper_pasta",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 145,
+      "weightMult": 0.7368
+    },
+    "item_rusticdelight_spring_rolls": {
+      "type": "item",
+      "content": "rusticdelight:spring_rolls",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 85,
+      "weightMult": 0.7368
+    },
+    "item_brewinandchewin_creamy_onion_soup": {
+      "type": "item",
+      "content": "brewinandchewin:creamy_onion_soup",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 140,
+      "weightMult": 0.7368
+    },
+    "item_brewinandchewin_cheesy_pasta": {
+      "type": "item",
+      "content": "brewinandchewin:cheesy_pasta",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 195,
+      "weightMult": 0.7368
+    },
+    "item_brewinandchewin_pizza_slice": {
+      "type": "item",
+      "content": "brewinandchewin:pizza_slice",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 95,
+      "weightMult": 0.7368
+    },
+    "item_culturaldelights_beef_burrito": {
+      "type": "item",
+      "content": "culturaldelights:beef_burrito",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 205,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_culturaldelights_chicken_taco": {
+      "type": "item",
+      "content": "culturaldelights:chicken_taco",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 245,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_culturaldelights_spicy_curry": {
+      "type": "item",
+      "content": "culturaldelights:spicy_curry",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 420,
+      "rarity": "RARE",
+      "weightMult": 1.1707
+    },
+    "item_rusticdelight_honey_coffee": {
+      "type": "item",
+      "content": "rusticdelight:honey_coffee",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 210,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_rusticdelight_coffee_braised_beef": {
+      "type": "item",
+      "content": "rusticdelight:coffee_braised_beef",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 175,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_rusticdelight_coffee_cheesecake_slice": {
+      "type": "item",
+      "content": "rusticdelight:coffee_cheesecake_slice",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 130,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_neapolitan_vanilla_pudding": {
+      "type": "item",
+      "content": "neapolitan:vanilla_pudding",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_neapolitan_strawberry_ice_cream": {
+      "type": "item",
+      "content": "neapolitan:strawberry_ice_cream",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 105,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_neapolitan_banana_milkshake": {
+      "type": "item",
+      "content": "neapolitan:banana_milkshake",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_neapolitan_mint_candies": {
+      "type": "item",
+      "content": "neapolitan:mint_candies",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 60,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_brewinandchewin_scarlet_pierogi": {
+      "type": "item",
+      "content": "brewinandchewin:scarlet_pierogi",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 230,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_oceansdelight_cooked_stuffed_cod": {
+      "type": "item",
+      "content": "oceansdelight:cooked_stuffed_cod",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 160,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_oceansdelight_squid_rings": {
+      "type": "item",
+      "content": "oceansdelight:squid_rings",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 90,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_oceansdelight_honey_fried_kelp": {
+      "type": "item",
+      "content": "oceansdelight:honey_fried_kelp",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 50,
+      "weightMult": 1.1707
+    },
+    "item_mynethersdelight_spicy_hoglin_stew": {
+      "type": "item",
+      "content": "mynethersdelight:spicy_hoglin_stew",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 210,
+      "rarity": "RARE",
+      "weightMult": 1.1707
+    },
+    "item_mynethersdelight_nether_burger": {
+      "type": "item",
+      "content": "mynethersdelight:nether_burger",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 240,
+      "rarity": "RARE",
+      "weightMult": 1.1707
+    },
+    "item_mynethersdelight_hotdog": {
+      "type": "item",
+      "content": "mynethersdelight:hotdog",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 155,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_abnormals_delight_duck_noodles": {
+      "type": "item",
+      "content": "abnormals_delight:duck_noodles",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_abnormals_delight_yucca_gateau_slice": {
+      "type": "item",
+      "content": "abnormals_delight:yucca_gateau_slice",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
+    },
+    "item_abnormals_delight_cherry_cookie": {
+      "type": "item",
+      "content": "abnormals_delight:cherry_cookie",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 15,
+      "weightMult": 1.1707
+    },
+    "item_farmersdelight_tomato_sauce": {
+      "type": "item",
+      "content": "farmersdelight:tomato_sauce",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.6667
+    },
+    "item_farmersdelight_raw_pasta": {
+      "type": "item",
+      "content": "farmersdelight:raw_pasta",
+      "amount": {
+        "min": 6,
+        "max": 20
+      },
+      "unitWorth": 25,
+      "weightMult": 0.6667
+    },
+    "item_farmersdelight_bone_broth": {
+      "type": "item",
+      "content": "farmersdelight:bone_broth",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 55,
+      "weightMult": 0.6667
+    },
+    "item_farmersdelight_pie_crust": {
+      "type": "item",
+      "content": "farmersdelight:pie_crust",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 80,
+      "weightMult": 0.6667
+    },
+    "item_farmersdelight_wheat_dough": {
+      "type": "item",
+      "content": "farmersdelight:wheat_dough",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 35,
+      "weightMult": 0.6667
+    },
+    "item_rusticdelight_cooking_oil": {
+      "type": "item",
+      "content": "rusticdelight:cooking_oil",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 45,
+      "weightMult": 0.6667
+    },
+    "item_rusticdelight_batter": {
+      "type": "item",
+      "content": "rusticdelight:batter",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 45,
+      "weightMult": 0.6667
+    },
+    "item_brewinandchewin_flaxen_cheese_wedge": {
+      "type": "item",
+      "content": "brewinandchewin:flaxen_cheese_wedge",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.6667
+    },
+    "item_brewinandchewin_scarlet_cheese_wedge": {
+      "type": "item",
+      "content": "brewinandchewin:scarlet_cheese_wedge",
+      "amount": {
+        "min": 4,
+        "max": 10
+      },
+      "unitWorth": 90,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6667
+    },
+    "item_brewinandchewin_kimchi": {
+      "type": "item",
+      "content": "brewinandchewin:kimchi",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 40,
+      "weightMult": 0.6667
+    },
+    "item_brewinandchewin_jerky": {
+      "type": "item",
+      "content": "brewinandchewin:jerky",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 75,
+      "weightMult": 0.6667
+    },
+    "item_mynethersdelight_pepper_powder": {
+      "type": "item",
+      "content": "mynethersdelight:pepper_powder",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 55,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6667
+    },
+    "item_neapolitan_chocolate_bar": {
+      "type": "item",
+      "content": "neapolitan:chocolate_bar",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.6667
+    },
+    "item_farmersdelight_cooking_pot": {
+      "type": "item",
+      "content": "farmersdelight:cooking_pot",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 850,
+      "rarity": "RARE",
+      "weightMult": 1.7143
+    },
+    "item_farmersdelight_cutting_board": {
+      "type": "item",
+      "content": "farmersdelight:cutting_board",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.7143
+    },
+    "item_farmersdelight_skillet": {
+      "type": "item",
+      "content": "farmersdelight:skillet",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 650,
+      "rarity": "RARE",
+      "weightMult": 1.7143
+    },
+    "item_farmersdelight_iron_knife": {
+      "type": "item",
+      "content": "farmersdelight:iron_knife",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 200,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.7143
+    },
+    "item_brewinandchewin_keg": {
+      "type": "item",
+      "content": "brewinandchewin:keg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 780,
+      "rarity": "RARE",
+      "weightMult": 1.7143
+    }
+  }
+}

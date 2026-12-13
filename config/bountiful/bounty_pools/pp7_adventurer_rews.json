@@ -1,0 +1,462 @@
+{
+  "replace": true,
+  "content": {
+    "item_travelersbackpack_standard": {
+      "type": "item",
+      "content": "travelersbackpack:standard",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900,
+      "rarity": "RARE",
+      "weightMult": 1.66667
+    },
+    "item_travelersbackpack_blue_sleeping_bag": {
+      "type": "item",
+      "content": "travelersbackpack:blue_sleeping_bag",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 160,
+      "weightMult": 1.66667
+    },
+    "item_supplementaries_quiver": {
+      "type": "item",
+      "content": "supplementaries:quiver",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.66667
+    },
+    "item_supplementaries_slingshot": {
+      "type": "item",
+      "content": "supplementaries:slingshot",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 150,
+      "weightMult": 1.66667
+    },
+    "item_create_copper_diving_helmet": {
+      "type": "item",
+      "content": "create:copper_diving_helmet",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 410,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.66667
+    },
+    "item_create_copper_diving_boots": {
+      "type": "item",
+      "content": "create:copper_diving_boots",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 360,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.66667
+    },
+    "item_create_copper_backtank": {
+      "type": "item",
+      "content": "create:copper_backtank",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1000,
+      "rarity": "RARE",
+      "weightMult": 1.66667
+    },
+    "item_immersive_aircraft_propeller": {
+      "type": "item",
+      "content": "immersive_aircraft:propeller",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 760,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.66667
+    },
+    "item_immersive_aircraft_hull": {
+      "type": "item",
+      "content": "immersive_aircraft:hull",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 510,
+      "weightMult": 1.66667
+    },
+    "item_savage_and_ravage_blast_proof_plating": {
+      "type": "item",
+      "content": "savage_and_ravage:blast_proof_plating",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 730,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.66667
+    },
+    "item_exposure_camera": {
+      "type": "item",
+      "content": "exposure:camera",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 980,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.25
+    },
+    "item_exposure_camera_stand": {
+      "type": "item",
+      "content": "exposure:camera_stand",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 180,
+      "weightMult": 1.25
+    },
+    "item_exposure_black_and_white_film": {
+      "type": "item",
+      "content": "exposure:black_and_white_film",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 480,
+      "weightMult": 1.25
+    },
+    "item_exposure_color_film": {
+      "type": "item",
+      "content": "exposure:color_film",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.25
+    },
+    "item_exposure_high_sensitivity_black_and_white_film": {
+      "type": "item",
+      "content": "exposure:high_sensitivity_black_and_white_film",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.25
+    },
+    "item_exposure_album": {
+      "type": "item",
+      "content": "exposure:album",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 320,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.25
+    },
+    "item_supplementaries_altimeter": {
+      "type": "item",
+      "content": "supplementaries:altimeter",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 410,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.25
+    },
+    "item_immersive_aircraft_telescope": {
+      "type": "item",
+      "content": "immersive_aircraft:telescope",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.25
+    },
+    "item_minecraft_compass": {
+      "type": "item",
+      "content": "minecraft:compass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 700,
+      "weightMult": 1.25
+    },
+    "item_minecraft_map": {
+      "type": "item",
+      "content": "minecraft:map",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "weightMult": 1.25
+    },
+    "item_minecraft_spyglass": {
+      "type": "item",
+      "content": "minecraft:spyglass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 200,
+      "weightMult": 1.25
+    },
+    "item_supplementaries_rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 12,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.8
+    },
+    "item_supplementaries_rope_arrow": {
+      "type": "item",
+      "content": "supplementaries:rope_arrow",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 65,
+      "weightMult": 0.8
+    },
+    "item_savage_and_ravage_mischief_arrow": {
+      "type": "item",
+      "content": "savage_and_ravage:mischief_arrow",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 35,
+      "weightMult": 0.8
+    },
+    "item_savage_and_ravage_spore_bomb": {
+      "type": "item",
+      "content": "savage_and_ravage:spore_bomb",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 380,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "item_windswept_frost_arrow": {
+      "type": "item",
+      "content": "windswept:frost_arrow",
+      "amount": {
+        "min": 12,
+        "max": 36
+      },
+      "unitWorth": 25,
+      "weightMult": 0.8
+    },
+    "item_mynethersdelight_powdery_torch": {
+      "type": "item",
+      "content": "mynethersdelight:powdery_torch",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 40,
+      "weightMult": 0.8
+    },
+    "item_mynethersdelight_hotdog": {
+      "type": "item",
+      "content": "mynethersdelight:hotdog",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 155,
+      "weightMult": 0.8
+    },
+    "item_farmersdelight_chicken_sandwich": {
+      "type": "item",
+      "content": "farmersdelight:chicken_sandwich",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 180,
+      "weightMult": 0.8
+    },
+    "item_farmersdelight_hamburger": {
+      "type": "item",
+      "content": "farmersdelight:hamburger",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 200,
+      "weightMult": 0.8
+    },
+    "item_farmersdelight_dumplings": {
+      "type": "item",
+      "content": "farmersdelight:dumplings",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 55,
+      "weightMult": 0.8
+    },
+    "item_brewinandchewin_jerky": {
+      "type": "item",
+      "content": "brewinandchewin:jerky",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 75,
+      "weightMult": 0.8
+    },
+    "item_oceansdelight_honey_fried_kelp": {
+      "type": "item",
+      "content": "oceansdelight:honey_fried_kelp",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 50,
+      "weightMult": 0.8
+    },
+    "item_minecraft_arrow": {
+      "type": "item",
+      "content": "minecraft:arrow",
+      "amount": {
+        "min": 12,
+        "max": 48
+      },
+      "unitWorth": 12,
+      "weightMult": 0.8
+    },
+    "item_friendsandfoes_barnacle_tooth": {
+      "type": "item",
+      "content": "friendsandfoes:barnacle_tooth",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 180,
+      "weightMult": 0.82353
+    },
+    "item_upgrade_aquatic_thrasher_tooth": {
+      "type": "item",
+      "content": "upgrade_aquatic:thrasher_tooth",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 140,
+      "weightMult": 0.82353
+    },
+    "item_windswept_frozen_branch": {
+      "type": "item",
+      "content": "windswept:frozen_branch",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 100,
+      "weightMult": 0.82353
+    },
+    "item_windswept_elder_feather": {
+      "type": "item",
+      "content": "windswept:elder_feather",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 220,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.82353
+    },
+    "item_savage_and_ravage_creeper_spores": {
+      "type": "item",
+      "content": "savage_and_ravage:creeper_spores",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.82353
+    },
+    "item_mynethersdelight_hoglin_hide": {
+      "type": "item",
+      "content": "mynethersdelight:hoglin_hide",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 140,
+      "weightMult": 0.82353
+    },
+    "item_endermanoverhaul_icy_pearl": {
+      "type": "item",
+      "content": "endermanoverhaul:icy_pearl",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 280,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.82353
+    },
+    "item_endermanoverhaul_bubble_pearl": {
+      "type": "item",
+      "content": "endermanoverhaul:bubble_pearl",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 280,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.82353
+    },
+    "item_autumnity_snail_shell_piece": {
+      "type": "item",
+      "content": "autumnity:snail_shell_piece",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.82353
+    },
+    "item_environmental_yak_hair": {
+      "type": "item",
+      "content": "environmental:yak_hair",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 55,
+      "weightMult": 0.82353
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "name": "Naturalist",
+  "objectives": [
+    "pp7_naturalist_objs"
+  ],
+  "rewards": [
+    "pp7_naturalist_rews",
+    "pp7_shared_rews"
+  ]
+}

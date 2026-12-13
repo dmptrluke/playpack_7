@@ -1,0 +1,13 @@
+{
+  "boardUpdateFrequency": 45,
+  "boardGenFrequency": 2,
+  "flatBonusTimePerBounty": 6000,
+  "shouldBountiesHaveTimersAndExpire": true,
+  "dataPackExclusions": [
+    "bounty_pools/.+",
+    "bounty_decrees/.+"
+  ],
+  "objectiveModifier": -20,
+  "maxNumRewards": 1,
+  "showCompletionToast": true
+}

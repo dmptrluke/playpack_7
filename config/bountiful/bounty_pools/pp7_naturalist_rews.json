@@ -1,0 +1,807 @@
+{
+  "replace": true,
+  "content": {
+    "item_atmospheric_aspen_sapling": {
+      "type": "item",
+      "content": "atmospheric:aspen_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_green_aspen_sapling": {
+      "type": "item",
+      "content": "atmospheric:green_aspen_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_grimwood_sapling": {
+      "type": "item",
+      "content": "atmospheric:grimwood_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_kousa_sapling": {
+      "type": "item",
+      "content": "atmospheric:kousa_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_laurel_sapling": {
+      "type": "item",
+      "content": "atmospheric:laurel_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_dry_laurel_sapling": {
+      "type": "item",
+      "content": "atmospheric:dry_laurel_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_morado_sapling": {
+      "type": "item",
+      "content": "atmospheric:morado_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_rosewood_sapling": {
+      "type": "item",
+      "content": "atmospheric:rosewood_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_yucca_sapling": {
+      "type": "item",
+      "content": "atmospheric:yucca_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_snowy_bamboo_sapling": {
+      "type": "item",
+      "content": "atmospheric:snowy_bamboo_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_environmental_willow_sapling": {
+      "type": "item",
+      "content": "environmental:willow_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_environmental_pine_sapling": {
+      "type": "item",
+      "content": "environmental:pine_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_environmental_blue_wisteria_sapling": {
+      "type": "item",
+      "content": "environmental:blue_wisteria_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_environmental_pink_wisteria_sapling": {
+      "type": "item",
+      "content": "environmental:pink_wisteria_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_environmental_purple_wisteria_sapling": {
+      "type": "item",
+      "content": "environmental:purple_wisteria_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_environmental_white_wisteria_sapling": {
+      "type": "item",
+      "content": "environmental:white_wisteria_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_windswept_chestnut_sapling": {
+      "type": "item",
+      "content": "windswept:chestnut_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_windswept_holly_sapling": {
+      "type": "item",
+      "content": "windswept:holly_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_windswept_pine_sapling": {
+      "type": "item",
+      "content": "windswept:pine_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_windswept_flowering_acacia_sapling": {
+      "type": "item",
+      "content": "windswept:flowering_acacia_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_autumnity_maple_sapling": {
+      "type": "item",
+      "content": "autumnity:maple_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_autumnity_orange_maple_sapling": {
+      "type": "item",
+      "content": "autumnity:orange_maple_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_autumnity_red_maple_sapling": {
+      "type": "item",
+      "content": "autumnity:red_maple_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_autumnity_yellow_maple_sapling": {
+      "type": "item",
+      "content": "autumnity:yellow_maple_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_upgrade_aquatic_river_sapling": {
+      "type": "item",
+      "content": "upgrade_aquatic:river_sapling",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "weightMult": 0.46602
+    },
+    "item_quark_blue_blossom_sapling": {
+      "type": "item",
+      "content": "quark:blue_blossom_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_quark_lavender_blossom_sapling": {
+      "type": "item",
+      "content": "quark:lavender_blossom_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_quark_orange_blossom_sapling": {
+      "type": "item",
+      "content": "quark:orange_blossom_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_quark_red_blossom_sapling": {
+      "type": "item",
+      "content": "quark:red_blossom_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_quark_yellow_blossom_sapling": {
+      "type": "item",
+      "content": "quark:yellow_blossom_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.46602
+    },
+    "item_thermal_rubberwood_sapling": {
+      "type": "item",
+      "content": "thermal:rubberwood_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 100,
+      "rarity": "RARE",
+      "weightMult": 0.46602
+    },
+    "item_atmospheric_yucca_flower": {
+      "type": "item",
+      "content": "atmospheric:yucca_flower",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 30,
+      "weightMult": 0.45455
+    },
+    "item_atmospheric_yellow_blossoms": {
+      "type": "item",
+      "content": "atmospheric:yellow_blossoms",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 30,
+      "weightMult": 0.45455
+    },
+    "item_atmospheric_aloe_kernels": {
+      "type": "item",
+      "content": "atmospheric:aloe_kernels",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45455
+    },
+    "item_environmental_cattail_sprout": {
+      "type": "item",
+      "content": "environmental:cattail_sprout",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 35,
+      "weightMult": 0.45455
+    },
+    "item_environmental_red_lotus_flower": {
+      "type": "item",
+      "content": "environmental:red_lotus_flower",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 35,
+      "weightMult": 0.45455
+    },
+    "item_environmental_white_lotus_flower": {
+      "type": "item",
+      "content": "environmental:white_lotus_flower",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 35,
+      "weightMult": 0.45455
+    },
+    "item_environmental_tasselflower": {
+      "type": "item",
+      "content": "environmental:tasselflower",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_environmental_pink_hibiscus": {
+      "type": "item",
+      "content": "environmental:pink_hibiscus",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 35,
+      "weightMult": 0.45455
+    },
+    "item_environmental_purple_hibiscus": {
+      "type": "item",
+      "content": "environmental:purple_hibiscus",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 35,
+      "weightMult": 0.45455
+    },
+    "item_environmental_orange_hibiscus": {
+      "type": "item",
+      "content": "environmental:orange_hibiscus",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 35,
+      "weightMult": 0.45455
+    },
+    "item_environmental_bluebell": {
+      "type": "item",
+      "content": "environmental:bluebell",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_environmental_violet": {
+      "type": "item",
+      "content": "environmental:violet",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_windswept_moss_campion": {
+      "type": "item",
+      "content": "windswept:moss_campion",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_windswept_lavender": {
+      "type": "item",
+      "content": "windswept:lavender",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 60,
+      "weightMult": 0.45455
+    },
+    "item_windswept_bluebells": {
+      "type": "item",
+      "content": "windswept:bluebells",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_windswept_lions_tail": {
+      "type": "item",
+      "content": "windswept:lions_tail",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_windswept_white_rose": {
+      "type": "item",
+      "content": "windswept:white_rose",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.45455
+    },
+    "item_autumnity_autumn_crocus": {
+      "type": "item",
+      "content": "autumnity:autumn_crocus",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 60,
+      "weightMult": 0.45455
+    },
+    "item_upgrade_aquatic_flowering_rush": {
+      "type": "item",
+      "content": "upgrade_aquatic:flowering_rush",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.45455
+    },
+    "item_upgrade_aquatic_pickerelweed": {
+      "type": "item",
+      "content": "upgrade_aquatic:pickerelweed",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.45455
+    },
+    "item_upgrade_aquatic_pink_searocket": {
+      "type": "item",
+      "content": "upgrade_aquatic:pink_searocket",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.45455
+    },
+    "item_friendsandfoes_buttercup": {
+      "type": "item",
+      "content": "friendsandfoes:buttercup",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 60,
+      "weightMult": 0.45455
+    },
+    "item_minecraft_spore_blossom": {
+      "type": "item",
+      "content": "minecraft:spore_blossom",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45455
+    },
+    "item_crittersandcompanions_sea_bunny_bucket": {
+      "type": "item",
+      "content": "crittersandcompanions:sea_bunny_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 400,
+      "rarity": "RARE",
+      "weightMult": 1.6
+    },
+    "item_crittersandcompanions_dumbo_octopus_bucket": {
+      "type": "item",
+      "content": "crittersandcompanions:dumbo_octopus_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 550,
+      "rarity": "RARE",
+      "weightMult": 1.6
+    },
+    "item_crittersandcompanions_koi_fish_bucket": {
+      "type": "item",
+      "content": "crittersandcompanions:koi_fish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 400,
+      "rarity": "RARE",
+      "weightMult": 1.6
+    },
+    "item_environmental_koi_bucket": {
+      "type": "item",
+      "content": "environmental:koi_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 400,
+      "rarity": "RARE",
+      "weightMult": 1.6
+    },
+    "item_atmospheric_tetra_bucket": {
+      "type": "item",
+      "content": "atmospheric:tetra_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "RARE",
+      "weightMult": 1.6
+    },
+    "item_upgrade_aquatic_perch_bucket": {
+      "type": "item",
+      "content": "upgrade_aquatic:perch_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "RARE",
+      "weightMult": 1.6
+    },
+    "item_supplementaries_flower_box": {
+      "type": "item",
+      "content": "supplementaries:flower_box",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 20,
+      "weightMult": 1.6
+    },
+    "item_supplementaries_planter": {
+      "type": "item",
+      "content": "supplementaries:planter",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.6
+    },
+    "item_minecraft_lead": {
+      "type": "item",
+      "content": "minecraft:lead",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60,
+      "weightMult": 1.6
+    },
+    "item_minecraft_moss_block": {
+      "type": "item",
+      "content": "minecraft:moss_block",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 12,
+      "weightMult": 1.6
+    },
+    "item_upgrade_aquatic_moss_coral": {
+      "type": "item",
+      "content": "upgrade_aquatic:moss_coral",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "weightMult": 0.56
+    },
+    "item_upgrade_aquatic_petal_coral": {
+      "type": "item",
+      "content": "upgrade_aquatic:petal_coral",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "weightMult": 0.56
+    },
+    "item_upgrade_aquatic_star_coral": {
+      "type": "item",
+      "content": "upgrade_aquatic:star_coral",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "weightMult": 0.56
+    },
+    "item_upgrade_aquatic_silk_coral": {
+      "type": "item",
+      "content": "upgrade_aquatic:silk_coral",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "weightMult": 0.56
+    },
+    "item_upgrade_aquatic_chrome_coral": {
+      "type": "item",
+      "content": "upgrade_aquatic:chrome_coral",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "weightMult": 0.56
+    },
+    "item_upgrade_aquatic_rock_coral": {
+      "type": "item",
+      "content": "upgrade_aquatic:rock_coral",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "weightMult": 0.56
+    },
+    "item_upgrade_aquatic_driftwood": {
+      "type": "item",
+      "content": "upgrade_aquatic:driftwood",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 15,
+      "weightMult": 0.56
+    },
+    "item_environmental_truffle": {
+      "type": "item",
+      "content": "environmental:truffle",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.56
+    },
+    "item_environmental_yak_hair": {
+      "type": "item",
+      "content": "environmental:yak_hair",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 55,
+      "weightMult": 0.56
+    },
+    "item_autumnity_snail_shell_piece": {
+      "type": "item",
+      "content": "autumnity:snail_shell_piece",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.56
+    },
+    "item_autumnity_snail_goo": {
+      "type": "item",
+      "content": "autumnity:snail_goo",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 45,
+      "weightMult": 0.56
+    },
+    "item_crittersandcompanions_silk_cocoon": {
+      "type": "item",
+      "content": "crittersandcompanions:silk_cocoon",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 70,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.56
+    },
+    "item_crittersandcompanions_clam": {
+      "type": "item",
+      "content": "crittersandcompanions:clam",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 90,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.56
+    },
+    "item_windswept_dry_moss_block": {
+      "type": "item",
+      "content": "windswept:dry_moss_block",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 15,
+      "weightMult": 0.56
+    }
+  }
+}

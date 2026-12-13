@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "name": "Artisan",
+  "objectives": [
+    "pp7_artisan_objs"
+  ],
+  "rewards": [
+    "pp7_artisan_rews",
+    "pp7_shared_rews"
+  ]
+}

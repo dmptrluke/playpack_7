@@ -1,0 +1,434 @@
+{
+  "replace": true,
+  "content": {
+    "item_farmersdelight_cabbage": {
+      "type": "item",
+      "content": "farmersdelight:cabbage",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage_seeds"
+        }
+      ]
+    },
+    "item_farmersdelight_tomato": {
+      "type": "item",
+      "content": "farmersdelight:tomato",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato_seeds"
+        }
+      ]
+    },
+    "item_farmersdelight_onion": {
+      "type": "item",
+      "content": "farmersdelight:onion",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30
+    },
+    "item_farmersdelight_rice": {
+      "type": "item",
+      "content": "farmersdelight:rice",
+      "amount": {
+        "min": 2,
+        "max": 48
+      },
+      "unitWorth": 25
+    },
+    "item_farmersdelight_rice_panicle": {
+      "type": "item",
+      "content": "farmersdelight:rice_panicle",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 35,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:rice"
+        }
+      ]
+    },
+    "item_farmersdelight_straw": {
+      "type": "item",
+      "content": "farmersdelight:straw",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 8
+    },
+    "item_farmersdelight_tree_bark": {
+      "type": "item",
+      "content": "farmersdelight:tree_bark",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 8,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "upgrade_aquatic:driftwood"
+        }
+      ]
+    },
+    "item_farmersdelight_organic_compost": {
+      "type": "item",
+      "content": "farmersdelight:organic_compost",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 80,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:bone_meal"
+        }
+      ]
+    },
+    "item_culturaldelights_cucumber": {
+      "type": "item",
+      "content": "culturaldelights:cucumber",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30
+    },
+    "item_culturaldelights_corn_cob": {
+      "type": "item",
+      "content": "culturaldelights:corn_cob",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30
+    },
+    "item_culturaldelights_corn_kernels": {
+      "type": "item",
+      "content": "culturaldelights:corn_kernels",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 10
+    },
+    "item_culturaldelights_eggplant": {
+      "type": "item",
+      "content": "culturaldelights:eggplant",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35
+    },
+    "item_culturaldelights_avocado": {
+      "type": "item",
+      "content": "culturaldelights:avocado",
+      "amount": {
+        "min": 1,
+        "max": 24
+      },
+      "unitWorth": 60
+    },
+    "item_culturaldelights_ginger": {
+      "type": "item",
+      "content": "culturaldelights:ginger",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35
+    },
+    "item_rusticdelight_bell_pepper_green": {
+      "type": "item",
+      "content": "rusticdelight:bell_pepper_green",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35
+    },
+    "item_rusticdelight_bell_pepper_red": {
+      "type": "item",
+      "content": "rusticdelight:bell_pepper_red",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35
+    },
+    "item_rusticdelight_bell_pepper_yellow": {
+      "type": "item",
+      "content": "rusticdelight:bell_pepper_yellow",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35
+    },
+    "item_rusticdelight_coffee_beans": {
+      "type": "item",
+      "content": "rusticdelight:coffee_beans",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 45
+    },
+    "item_rusticdelight_cotton_boll": {
+      "type": "item",
+      "content": "rusticdelight:cotton_boll",
+      "amount": {
+        "min": 3,
+        "max": 48
+      },
+      "unitWorth": 25
+    },
+    "item_rusticdelight_roasted_coffee_beans": {
+      "type": "item",
+      "content": "rusticdelight:roasted_coffee_beans",
+      "amount": {
+        "min": 1,
+        "max": 24
+      },
+      "unitWorth": 50,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "rusticdelight:coffee_beans"
+        }
+      ]
+    },
+    "item_neapolitan_strawberries": {
+      "type": "item",
+      "content": "neapolitan:strawberries",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35
+    },
+    "item_neapolitan_adzuki_beans": {
+      "type": "item",
+      "content": "neapolitan:adzuki_beans",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30
+    },
+    "item_neapolitan_banana": {
+      "type": "item",
+      "content": "neapolitan:banana",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 45
+    },
+    "item_neapolitan_mint_leaves": {
+      "type": "item",
+      "content": "neapolitan:mint_leaves",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 30
+    },
+    "item_neapolitan_vanilla_pods": {
+      "type": "item",
+      "content": "neapolitan:vanilla_pods",
+      "amount": {
+        "min": 1,
+        "max": 20
+      },
+      "unitWorth": 65
+    },
+    "item_neapolitan_dried_vanilla_pods": {
+      "type": "item",
+      "content": "neapolitan:dried_vanilla_pods",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 70,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "neapolitan:vanilla_pods"
+        }
+      ]
+    },
+    "item_environmental_cherries": {
+      "type": "item",
+      "content": "environmental:cherries",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 45
+    },
+    "item_environmental_plum": {
+      "type": "item",
+      "content": "environmental:plum",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 45
+    },
+    "item_environmental_duck_egg": {
+      "type": "item",
+      "content": "environmental:duck_egg",
+      "amount": {
+        "min": 1,
+        "max": 20
+      },
+      "unitWorth": 45
+    },
+    "item_autumnity_turkey_egg": {
+      "type": "item",
+      "content": "autumnity:turkey_egg",
+      "amount": {
+        "min": 1,
+        "max": 20
+      },
+      "unitWorth": 50
+    },
+    "item_autumnity_foul_berries": {
+      "type": "item",
+      "content": "autumnity:foul_berries",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 40
+    },
+    "item_autumnity_sap_bottle": {
+      "type": "item",
+      "content": "autumnity:sap_bottle",
+      "amount": {
+        "min": 1,
+        "max": 20
+      },
+      "unitWorth": 50
+    },
+    "item_autumnity_syrup_bottle": {
+      "type": "item",
+      "content": "autumnity:syrup_bottle",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 70
+    },
+    "item_supplementaries_flax": {
+      "type": "item",
+      "content": "supplementaries:flax",
+      "amount": {
+        "min": 3,
+        "max": 48
+      },
+      "unitWorth": 25
+    },
+    "item_windswept_ginger_root": {
+      "type": "item",
+      "content": "windswept:ginger_root",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 40
+    },
+    "item_windswept_chestnuts": {
+      "type": "item",
+      "content": "windswept:chestnuts",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 40
+    },
+    "item_mynethersdelight_bullet_pepper": {
+      "type": "item",
+      "content": "mynethersdelight:bullet_pepper",
+      "amount": {
+        "min": 1,
+        "max": 24
+      },
+      "unitWorth": 65
+    },
+    "item_minecraft_wheat": {
+      "type": "item",
+      "content": "minecraft:wheat",
+      "amount": {
+        "min": 3,
+        "max": 40
+      },
+      "unitWorth": 25
+    },
+    "item_minecraft_carrot": {
+      "type": "item",
+      "content": "minecraft:carrot",
+      "amount": {
+        "min": 3,
+        "max": 40
+      },
+      "unitWorth": 25
+    },
+    "item_minecraft_potato": {
+      "type": "item",
+      "content": "minecraft:potato",
+      "amount": {
+        "min": 3,
+        "max": 40
+      },
+      "unitWorth": 25
+    },
+    "item_minecraft_sugar_cane": {
+      "type": "item",
+      "content": "minecraft:sugar_cane",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 15
+    },
+    "item_minecraft_cocoa_beans": {
+      "type": "item",
+      "content": "minecraft:cocoa_beans",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 25
+    },
+    "item_minecraft_nether_wart": {
+      "type": "item",
+      "content": "minecraft:nether_wart",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 40
+    }
+  }
+}
