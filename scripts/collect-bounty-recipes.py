@@ -47,7 +47,7 @@ def download(file, cache):
     for attempt in range(3):
         try:
             url = urlsplit(file["url"])
-            encoded = urlunsplit(url._replace(path=quote(url.path, safe="/%:@!request = urllib.request.Request(file["url"], headers={"User-Agent": "PlayPack7-recipe-audit/1.0"})\'()*+,;=")))
+            encoded = urlunsplit(url._replace(path=quote(url.path, safe="/%:@!$&'()*+,;=")))
             request = urllib.request.Request(encoded, headers={"User-Agent": "PlayPack7-recipe-audit/1.0"})
             with urllib.request.urlopen(request, timeout=60) as response, tmp.open("wb") as stream:
                 while chunk := response.read(1024 * 1024):
