@@ -472,84 +472,89 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "farmersdelight:bacon_and_eggs": {
-      "worth": 120,
+      "worth": 130,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:beef_stew": {
-      "worth": 180,
+      "worth": 135,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Beef, carrot, potato, heat.",
+      "recipe": "farmersdelight:cooking/beef_stew"
     },
     "farmersdelight:chicken_soup": {
-      "worth": 140,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:fish_stew": {
-      "worth": 140,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:vegetable_soup": {
-      "worth": 100,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:fried_rice": {
-      "worth": 100,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:dumplings": {
-      "worth": 120,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:cabbage_rolls": {
-      "worth": 110,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:chicken_sandwich": {
-      "worth": 120,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:hamburger": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Chicken, carrot, salad ingredient, vegetable.",
+      "recipe": "farmersdelight:cooking/chicken_soup"
     },
-    "farmersdelight:pasta_with_meatballs": {
+    "farmersdelight:fish_stew": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:vegetable_soup": {
+      "worth": 115,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:fried_rice": {
+      "worth": 115,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:dumplings": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Two per batch, dough, cabbage, onion and interchangeable meat/mushroom; price low-cost route.",
+      "recipe": "farmersdelight:cooking/dumplings"
+    },
+    "farmersdelight:cabbage_rolls": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Cabbage plus broad filling alternatives; value against vegetable route.",
+      "recipe": "farmersdelight:cooking/cabbage_rolls"
+    },
+    "farmersdelight:chicken_sandwich": {
       "worth": 180,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:hamburger": {
+      "worth": 200,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:pasta_with_meatballs": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:pasta_with_mutton_chop": {
-      "worth": 170,
+      "worth": 175,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:fruit_salad": {
-      "worth": 100,
+      "worth": 140,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:mixed_salad": {
-      "worth": 80,
+      "worth": 95,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:mushroom_rice": {
-      "worth": 100,
+      "worth": 115,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:honey_cookie": {
-      "worth": 50,
+      "worth": 15,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "8 cookies from 2 wheat and honey; cheap batch food.",
+      "recipe": "farmersdelight:honey_cookie"
     },
     "farmersdelight:apple_cider": {
       "worth": 70,
@@ -562,29 +567,32 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "farmersdelight:bone_broth": {
-      "worth": 50,
+      "worth": 55,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:cooked_rice": {
-      "worth": 35,
+      "worth": 30,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "farmersdelight:pie_crust": {
-      "worth": 60,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:cooking_pot": {
-      "worth": 650,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "farmersdelight:cutting_board": {
       "worth": 80,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three flour plus 250mB milk; alternative wheat crafting.",
+      "recipe": "farmersdelight:integration/create/mixing/pie_crust"
+    },
+    "farmersdelight:cooking_pot": {
+      "worth": 850,
+      "tier": "early",
+      "rationale": "Five iron, two bricks, shovel and water, reusable bucket.",
+      "recipe": "farmersdelight:cooking_pot"
+    },
+    "farmersdelight:cutting_board": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Four planks and two sticks.",
+      "recipe": "farmersdelight:cutting_board"
     },
     "farmersdelight:iron_knife": {
       "worth": 200,
@@ -592,19 +600,21 @@
       "rationale": "One iron ingot plus stick and crafting/utility premium."
     },
     "culturaldelights:beef_burrito": {
-      "worth": 160,
+      "worth": 205,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Tortilla, cooked beef, avocado, cooked rice.",
+      "recipe": "culturaldelights:beef_burrito"
     },
     "culturaldelights:chicken_taco": {
-      "worth": 140,
+      "worth": 245,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Tortilla, cooked chicken, onion, tomato sauce, cucumber and corn.",
+      "recipe": "culturaldelights:chicken_taco"
     },
     "culturaldelights:fish_taco": {
-      "worth": 140,
+      "worth": 155,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "culturaldelights:eggplant_parmesan": {
       "worth": 140,
@@ -612,154 +622,171 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "culturaldelights:avocado_toast": {
-      "worth": 100,
+      "worth": 55,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four from two avocados and bread; not one per recipe.",
+      "recipe": "culturaldelights:avocado_toast"
     },
     "culturaldelights:elote": {
-      "worth": 80,
+      "worth": 65,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "culturaldelights:popcorn": {
-      "worth": 50,
+      "worth": 15,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One corn kernel plus heat.",
+      "recipe": "culturaldelights:smelting/popcorn"
     },
     "culturaldelights:tortilla": {
-      "worth": 35,
+      "worth": 30,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "culturaldelights:spicy_curry": {
-      "worth": 160,
+      "worth": 420,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Blaze powder, tomato sauce, rice, onion, chicken, milk; Nether ingredient.",
+      "recipe": "culturaldelights:cooking/spicy_curry"
     },
     "rusticdelight:coffee": {
-      "worth": 70,
+      "worth": 145,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three coffee ingredients and reusable bottle.",
+      "recipe": "rusticdelight:coffee"
     },
     "rusticdelight:honey_coffee": {
-      "worth": 85,
+      "worth": 210,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three coffee ingredients, milk and honey; reusable bottle.",
+      "recipe": "rusticdelight:honey_coffee"
     },
     "rusticdelight:coffee_pancake": {
-      "worth": 80,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "rusticdelight:coffee_braised_beef": {
-      "worth": 180,
+      "worth": 175,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "rusticdelight:fried_dumplings": {
-      "worth": 130,
+      "worth": 75,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two dumplings plus oil produce two; preserve directional exclusions.",
+      "recipe": "rusticdelight:fried_dumplings"
     },
     "rusticdelight:bell_pepper_pasta": {
-      "worth": 130,
+      "worth": 145,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "rusticdelight:cooking_oil": {
-      "worth": 35,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six eligible oil inputs produce two; validate cheapest tag member.",
+      "recipe": "rusticdelight:cooking/cooking_oil"
     },
     "rusticdelight:batter": {
       "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two batter from milk, egg and two wheat.",
+      "recipe": "rusticdelight:cooking/batter"
     },
     "neapolitan:banana_bread": {
-      "worth": 120,
+      "worth": 85,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "neapolitan:chocolate_bar": {
-      "worth": 60,
+      "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four from milk, two cocoa and sugar; similar Create chocolate route.",
+      "recipe": "neapolitan:chocolate/chocolate_bar"
     },
     "neapolitan:vanilla_pudding": {
-      "worth": 110,
+      "worth": 120,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Egg, dried vanilla and sugar; reusable bowl.",
+      "recipe": "neapolitan:vanilla/vanilla_pudding"
     },
     "neapolitan:strawberry_ice_cream": {
-      "worth": 100,
+      "worth": 105,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "neapolitan:banana_milkshake": {
-      "worth": 110,
+      "worth": 65,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three from banana ice cream and milk; bottles returned.",
+      "recipe": "neapolitan:banana/banana_milkshake"
     },
     "neapolitan:adzuki_stew": {
-      "worth": 140,
+      "worth": 155,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "neapolitan:mint_candies": {
-      "worth": 40,
+      "worth": 60,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Mint plus two sugar.",
+      "recipe": "neapolitan:mint/mint_candies"
     },
     "brewinandchewin:flaxen_cheese_wedge": {
-      "worth": 60,
+      "worth": 65,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four wedges per wheel; fermentation cost provisional.",
+      "recipe": "brewinandchewin:cutting/flaxen_cheese_wheel"
     },
     "brewinandchewin:scarlet_cheese_wedge": {
-      "worth": 80,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "brewinandchewin:kimchi": {
-      "worth": 75,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "brewinandchewin:jerky": {
-      "worth": 60,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "brewinandchewin:apple_jelly": {
-      "worth": 60,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "brewinandchewin:pizza_slice": {
       "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four wedges per wheel; fermentation cost provisional.",
+      "recipe": "brewinandchewin:cutting/scarlet_cheese_wheel"
+    },
+    "brewinandchewin:kimchi": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Two from cabbage, vegetable, kelp; fermentation premium.",
+      "recipe": "brewinandchewin:fermenting/kimchi"
+    },
+    "brewinandchewin:jerky": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Three from three raw meats; fermentation premium.",
+      "recipe": "brewinandchewin:fermenting/jerky"
+    },
+    "brewinandchewin:apple_jelly": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Three apples and sugar; reusable glass.",
+      "recipe": "brewinandchewin:cooking/apple_jelly"
+    },
+    "brewinandchewin:pizza_slice": {
+      "worth": 95,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "brewinandchewin:creamy_onion_soup": {
       "worth": 140,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "brewinandchewin:cheesy_pasta": {
-      "worth": 160,
+      "worth": 195,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "oceansdelight:honey_fried_kelp": {
-      "worth": 55,
+      "worth": 50,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "oceansdelight:squid_rings": {
       "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "oceansdelight:stuffed_cod": {
       "worth": 160,
@@ -767,9 +794,10 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "oceansdelight:seagrass_salad": {
-      "worth": 60,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One seagrass and bowl; low-cost garnish.",
+      "recipe": "oceansdelight:seagrass_salad"
     },
     "mynethersdelight:bullet_pepper": {
       "worth": 65,
@@ -779,12 +807,12 @@
     "mynethersdelight:spicy_hoglin_stew": {
       "worth": 210,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "mynethersdelight:hotdog": {
-      "worth": 140,
+      "worth": 155,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "mynethersdelight:ghasta": {
       "worth": 100,
@@ -792,19 +820,20 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "mynethersdelight:pepper_powder": {
-      "worth": 45,
+      "worth": 55,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One guaranteed and 25% additional powder per pepper.",
+      "recipe": "mynethersdelight:cutting/bullet_pepper"
     },
     "create:builders_tea": {
       "worth": 60,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "create:bar_of_chocolate": {
-      "worth": 60,
+      "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "create:iron_sheet": {
       "worth": 155,
@@ -2079,7 +2108,7 @@
     "brewinandchewin:pickled_pickles": {
       "worth": 75,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     },
     "supplementaries:brass_lantern": {
       "worth": 100,
@@ -2295,6 +2324,148 @@
       "worth": 100,
       "tier": "early",
       "rationale": "Renewable mushroom farming access; block candidate requires runtime item validation."
+    },
+    "minecraft:egg": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:porkchop": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:beef": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:chicken": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:cod": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:milk_bucket": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:sugar": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:bread": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:bowl": {
+      "worth": 6,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "minecraft:glass_bottle": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:tomato_sauce": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Two tomatoes plus heat; reusable bowl.",
+      "recipe": "farmersdelight:cooking/tomato_sauce"
+    },
+    "farmersdelight:raw_pasta": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Four from two wheat and egg, nominal 18.75 each plus cooking.",
+      "recipe": "culturaldelights:cooking/raw_pasta"
+    },
+    "farmersdelight:wheat_dough": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Three dough from three wheat and egg; check water-based alternative.",
+      "recipe": "farmersdelight:wheat_dough_from_egg"
+    },
+    "farmersdelight:smoked_ham": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "farmersdelight:skillet": {
+      "worth": 650,
+      "tier": "early",
+      "rationale": "Four iron and brick; useful kitchen equipment.",
+      "recipe": "farmersdelight:skillet"
+    },
+    "culturaldelights:corn_dough": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "rusticdelight:spring_rolls": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Oil, dough, salad and filling produce two.",
+      "recipe": "rusticdelight:cooking/spring_rolls"
+    },
+    "rusticdelight:coffee_cheesecake_slice": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "brewinandchewin:scarlet_pierogi": {
+      "worth": 230,
+      "tier": "mid",
+      "rationale": "Scarlet cheese, potato, dough, nether wart, filling.",
+      "recipe": "brewinandchewin:cooking/scarlet_pierogi"
+    },
+    "brewinandchewin:keg": {
+      "worth": 780,
+      "tier": "early",
+      "rationale": "Four iron, four planks and honeycomb.",
+      "recipe": "brewinandchewin:keg"
+    },
+    "oceansdelight:cooked_stuffed_cod": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Cook the stuffed cod (kelp, onion, tomato, mushroom, cod, rope).",
+      "recipe": "oceansdelight:cooked_stuffed_cod"
+    },
+    "mynethersdelight:nether_burger": {
+      "worth": 240,
+      "tier": "mid",
+      "rationale": "Bread, cooked hoglin loin, vines and fungi.",
+      "recipe": "mynethersdelight:crafting/nether_burger"
+    },
+    "abnormals_delight:duck_noodles": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Duck, pasta, carrot and vegetable.",
+      "recipe": "abnormals_delight:duck_noodles"
+    },
+    "abnormals_delight:yucca_gateau_slice": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Ten slices per gateau; full cake cost provisional.",
+      "recipe": "abnormals_delight:atmospheric/cutting/yucca_gateau"
+    },
+    "abnormals_delight:cherry_cookie": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Eight from one cherry and two wheat.",
+      "recipe": "abnormals_delight:environmental/cherry_cookie"
+    },
+    "abnormals_delight:maple_cookie": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
     }
   }
 }

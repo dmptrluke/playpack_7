@@ -1,0 +1,1061 @@
+{
+  "objectives": [
+    {
+      "id": "farmersdelight:bacon_and_eggs",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:egg",
+        "minecraft:porkchop"
+      ]
+    },
+    {
+      "id": "farmersdelight:beef_stew",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:beef",
+        "minecraft:carrot",
+        "minecraft:potato"
+      ]
+    },
+    {
+      "id": "farmersdelight:chicken_soup",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:chicken",
+        "minecraft:carrot",
+        "farmersdelight:cabbage"
+      ]
+    },
+    {
+      "id": "farmersdelight:vegetable_soup",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:carrot",
+        "minecraft:potato",
+        "farmersdelight:cabbage"
+      ]
+    },
+    {
+      "id": "farmersdelight:fried_rice",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:rice",
+        "minecraft:egg",
+        "minecraft:carrot",
+        "farmersdelight:onion"
+      ]
+    },
+    {
+      "id": "farmersdelight:dumplings",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:wheat_dough",
+        "farmersdelight:cabbage",
+        "farmersdelight:onion",
+        "minecraft:chicken",
+        "minecraft:porkchop",
+        "minecraft:beef"
+      ]
+    },
+    {
+      "id": "farmersdelight:cabbage_rolls",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:cabbage",
+        "minecraft:chicken",
+        "minecraft:porkchop",
+        "minecraft:beef",
+        "minecraft:cod"
+      ]
+    },
+    {
+      "id": "farmersdelight:chicken_sandwich",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:bread",
+        "minecraft:chicken",
+        "farmersdelight:cabbage",
+        "minecraft:carrot"
+      ]
+    },
+    {
+      "id": "farmersdelight:hamburger",
+      "amount": [
+        1,
+        10
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:bread",
+        "minecraft:beef",
+        "farmersdelight:cabbage",
+        "farmersdelight:tomato",
+        "farmersdelight:onion"
+      ]
+    },
+    {
+      "id": "farmersdelight:pasta_with_meatballs",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:beef",
+        "farmersdelight:raw_pasta",
+        "farmersdelight:tomato_sauce"
+      ]
+    },
+    {
+      "id": "farmersdelight:fruit_salad",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "neapolitan:strawberries",
+        "autumnity:foul_berries"
+      ]
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:tomato",
+        "farmersdelight:cabbage"
+      ]
+    },
+    {
+      "id": "farmersdelight:mushroom_rice",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:rice",
+        "minecraft:carrot",
+        "minecraft:potato"
+      ]
+    },
+    {
+      "id": "culturaldelights:beef_burrito",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "culturaldelights:tortilla",
+        "minecraft:beef",
+        "culturaldelights:avocado",
+        "farmersdelight:cooked_rice"
+      ]
+    },
+    {
+      "id": "culturaldelights:chicken_taco",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "culturaldelights:tortilla",
+        "minecraft:chicken",
+        "farmersdelight:onion",
+        "farmersdelight:tomato_sauce",
+        "culturaldelights:cucumber",
+        "culturaldelights:corn_cob"
+      ]
+    },
+    {
+      "id": "culturaldelights:fish_taco",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "culturaldelights:tortilla",
+        "minecraft:cod",
+        "farmersdelight:tomato",
+        "farmersdelight:cabbage"
+      ]
+    },
+    {
+      "id": "culturaldelights:avocado_toast",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "culturaldelights:avocado",
+        "minecraft:bread"
+      ]
+    },
+    {
+      "id": "rusticdelight:fried_dumplings",
+      "amount": [
+        2,
+        20
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:dumplings",
+        "rusticdelight:cooking_oil"
+      ]
+    },
+    {
+      "id": "rusticdelight:bell_pepper_pasta",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:raw_pasta",
+        "rusticdelight:bell_pepper_green",
+        "rusticdelight:bell_pepper_red",
+        "rusticdelight:bell_pepper_yellow"
+      ]
+    },
+    {
+      "id": "neapolitan:banana_bread",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "minecraft:wheat",
+        "neapolitan:banana",
+        "minecraft:sugar"
+      ]
+    },
+    {
+      "id": "neapolitan:adzuki_stew",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "neapolitan:adzuki_beans",
+        "farmersdelight:tomato"
+      ]
+    },
+    {
+      "id": "abnormals_delight:duck_noodles",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.9091,
+      "forbids": [
+        "farmersdelight:raw_pasta",
+        "minecraft:carrot"
+      ]
+    },
+    {
+      "id": "farmersdelight:bone_broth",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.3636
+    },
+    {
+      "id": "farmersdelight:cooked_rice",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "farmersdelight:rice",
+        "farmersdelight:rice_panicle"
+      ]
+    },
+    {
+      "id": "farmersdelight:pie_crust",
+      "amount": [
+        2,
+        20
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "minecraft:wheat"
+      ]
+    },
+    {
+      "id": "farmersdelight:tomato_sauce",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "farmersdelight:tomato"
+      ]
+    },
+    {
+      "id": "farmersdelight:raw_pasta",
+      "amount": [
+        2,
+        40
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "minecraft:wheat",
+        "minecraft:egg",
+        "farmersdelight:wheat_dough"
+      ]
+    },
+    {
+      "id": "farmersdelight:wheat_dough",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "minecraft:wheat",
+        "minecraft:egg"
+      ]
+    },
+    {
+      "id": "culturaldelights:tortilla",
+      "amount": [
+        2,
+        40
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "culturaldelights:corn_dough",
+        "culturaldelights:corn_kernels",
+        "culturaldelights:corn_cob"
+      ]
+    },
+    {
+      "id": "culturaldelights:corn_dough",
+      "amount": [
+        2,
+        40
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "culturaldelights:corn_kernels",
+        "culturaldelights:corn_cob"
+      ]
+    },
+    {
+      "id": "rusticdelight:cooking_oil",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "minecraft:wheat",
+        "culturaldelights:corn_kernels",
+        "supplementaries:flax",
+        "rusticdelight:cotton_seeds"
+      ]
+    },
+    {
+      "id": "rusticdelight:batter",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "minecraft:egg",
+        "minecraft:wheat"
+      ]
+    },
+    {
+      "id": "mynethersdelight:pepper_powder",
+      "amount": [
+        2,
+        20
+      ],
+      "weight": 1.3636,
+      "forbids": [
+        "mynethersdelight:bullet_pepper"
+      ]
+    },
+    {
+      "id": "brewinandchewin:flaxen_cheese_wedge",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1
+    },
+    {
+      "id": "brewinandchewin:scarlet_cheese_wedge",
+      "amount": [
+        2,
+        20
+      ],
+      "weight": 1
+    },
+    {
+      "id": "brewinandchewin:kimchi",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1,
+      "forbids": [
+        "farmersdelight:cabbage",
+        "minecraft:kelp"
+      ]
+    },
+    {
+      "id": "brewinandchewin:jerky",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1,
+      "forbids": [
+        "minecraft:beef",
+        "minecraft:porkchop",
+        "minecraft:chicken"
+      ]
+    },
+    {
+      "id": "brewinandchewin:apple_jelly",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 1
+    },
+    {
+      "id": "brewinandchewin:pickled_pickles",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 1
+    },
+    {
+      "id": "rusticdelight:roasted_coffee_beans",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1,
+      "forbids": [
+        "rusticdelight:coffee_beans"
+      ]
+    },
+    {
+      "id": "neapolitan:dried_vanilla_pods",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 1,
+      "forbids": [
+        "neapolitan:vanilla_pods"
+      ]
+    },
+    {
+      "id": "neapolitan:chocolate_bar",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1,
+      "forbids": [
+        "minecraft:cocoa_beans",
+        "minecraft:sugar"
+      ]
+    },
+    {
+      "id": "create:bar_of_chocolate",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1,
+      "forbids": [
+        "minecraft:cocoa_beans",
+        "minecraft:sugar"
+      ]
+    },
+    {
+      "id": "minecraft:egg",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.8333
+    },
+    {
+      "id": "minecraft:chicken",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 0.8333
+    },
+    {
+      "id": "minecraft:porkchop",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 0.8333
+    },
+    {
+      "id": "minecraft:beef",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 0.8333
+    },
+    {
+      "id": "minecraft:cod",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.8333
+    },
+    {
+      "id": "minecraft:sugar",
+      "amount": [
+        3,
+        48
+      ],
+      "weight": 0.8333
+    }
+  ],
+  "rewards": [
+    {
+      "id": "farmersdelight:beef_stew",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:chicken_soup",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:fish_stew",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:fried_rice",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:dumplings",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:cabbage_rolls",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:chicken_sandwich",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:hamburger",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:pasta_with_mutton_chop",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "farmersdelight:mushroom_rice",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "culturaldelights:fish_taco",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "culturaldelights:avocado_toast",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "culturaldelights:popcorn",
+      "amount": [
+        6,
+        16
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "rusticdelight:bell_pepper_pasta",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "rusticdelight:spring_rolls",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "brewinandchewin:creamy_onion_soup",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "brewinandchewin:cheesy_pasta",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "brewinandchewin:pizza_slice",
+      "amount": [
+        3,
+        8
+      ],
+      "weight": 0.7368
+    },
+    {
+      "id": "culturaldelights:beef_burrito",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "culturaldelights:chicken_taco",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "culturaldelights:spicy_curry",
+      "amount": [
+        2,
+        4
+      ],
+      "rarity": "RARE",
+      "weight": 1.1707
+    },
+    {
+      "id": "rusticdelight:honey_coffee",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "rusticdelight:coffee_braised_beef",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "rusticdelight:coffee_cheesecake_slice",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "neapolitan:vanilla_pudding",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "neapolitan:strawberry_ice_cream",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "neapolitan:banana_milkshake",
+      "amount": [
+        4,
+        12
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "neapolitan:mint_candies",
+      "amount": [
+        4,
+        12
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "brewinandchewin:scarlet_pierogi",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "oceansdelight:cooked_stuffed_cod",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "oceansdelight:squid_rings",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "oceansdelight:honey_fried_kelp",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 1.1707
+    },
+    {
+      "id": "mynethersdelight:spicy_hoglin_stew",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "RARE",
+      "weight": 1.1707
+    },
+    {
+      "id": "mynethersdelight:nether_burger",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "RARE",
+      "weight": 1.1707
+    },
+    {
+      "id": "mynethersdelight:hotdog",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "abnormals_delight:duck_noodles",
+      "amount": [
+        3,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "abnormals_delight:yucca_gateau_slice",
+      "amount": [
+        4,
+        12
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.1707
+    },
+    {
+      "id": "abnormals_delight:cherry_cookie",
+      "amount": [
+        6,
+        16
+      ],
+      "weight": 1.1707
+    },
+    {
+      "id": "farmersdelight:tomato_sauce",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "farmersdelight:raw_pasta",
+      "amount": [
+        6,
+        20
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "farmersdelight:bone_broth",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "farmersdelight:pie_crust",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "farmersdelight:wheat_dough",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "rusticdelight:cooking_oil",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "rusticdelight:batter",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "brewinandchewin:flaxen_cheese_wedge",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "brewinandchewin:scarlet_cheese_wedge",
+      "amount": [
+        4,
+        10
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.6667
+    },
+    {
+      "id": "brewinandchewin:kimchi",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "brewinandchewin:jerky",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "mynethersdelight:pepper_powder",
+      "amount": [
+        3,
+        10
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.6667
+    },
+    {
+      "id": "neapolitan:chocolate_bar",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.6667
+    },
+    {
+      "id": "farmersdelight:cooking_pot",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.7143
+    },
+    {
+      "id": "farmersdelight:cutting_board",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.7143
+    },
+    {
+      "id": "farmersdelight:skillet",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.7143
+    },
+    {
+      "id": "farmersdelight:iron_knife",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.7143
+    },
+    {
+      "id": "brewinandchewin:keg",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.7143
+    }
+  ]
+}
