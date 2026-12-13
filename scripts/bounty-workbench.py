@@ -183,11 +183,17 @@ def build(source, output, evidence=None, require_all=False):
     values = read(source / "values.json")
     entries = values["items"]
     professions = {}
-    for key in PROFESSIONS:
+    selection = source / "active.json"
+    active = read(selection) if selection.exists() else list(PROFESSIONS)
+    if (not isinstance(active, list) or not active
+            or any(not isinstance(key, str) or key not in PROFESSIONS for key in active)
+            or len(set(active)) != len(active)):
+        raise ValueError("Invalid active profession selection")
+    for key in active:
         p = source / (key + ".json")
         if p.exists():
             professions[key] = read(p)
-    if not professions or (require_all and set(professions) != set(PROFESSIONS)):
+    if not professions or ((selection.exists() or require_all) and set(professions) != set(active)):
         raise ValueError("Missing profession definitions")
     if output.exists() and any(output.iterdir()):
         raise ValueError("Use an empty staging directory; never overwrite live config")

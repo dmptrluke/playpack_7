@@ -34,5 +34,33 @@ class WorkbenchTest(unittest.TestCase):
             pool = w.read(out2 / "bounty_pools/pp7_engineer_objs.json")
             self.assertEqual(next(iter(pool["content"].values()))["forbids"], [{"type": "item", "content": "create:andesite_alloy"}])
 
+    def test_active_professions(self):
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            source, out = root / "source", root / "out"
+            w.write(source / "values.json", {"items": {
+                "minecraft:wheat": {"worth": 20, "tier": "early"},
+                "minecraft:bread": {"worth": 60, "tier": "early"},
+            }})
+            w.write(source / "farmer.json", {
+                "objectives": [{"id": "minecraft:wheat", "amount": [1, 8]}],
+                "rewards": [{"id": "minecraft:bread", "amount": [1, 2]}],
+            })
+            w.write(source / "engineer.json", {"inactive": True})
+            w.write(source / "active.json", ["farmer"])
+            w.build(source, out, require_all=True)
+            self.assertEqual(
+                sorted(p.stem for p in (out / "bounty_decrees").glob("*.json")),
+                ["pp7_farmer"],
+            )
+            self.assertEqual(
+                sorted(p.stem for p in (out / "bounty_pools").glob("*.json")),
+                ["pp7_farmer_objs", "pp7_farmer_rews"],
+            )
+            for invalid in ([], ["farmer", "farmer"], ["unknown"], ["farmer", "chef"]):
+                w.write(source / "active.json", invalid)
+                with self.assertRaises(ValueError):
+                    w.build(source, root / "invalid")
+
 if __name__ == "__main__":
     unittest.main()
