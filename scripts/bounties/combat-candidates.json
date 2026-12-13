@@ -1,0 +1,25 @@
+{
+  "adventurer": [
+    "friendsandfoes:mauler",
+    "friendsandfoes:wildfire",
+    "savage_and_ravage:griefer",
+    "savage_and_ravage:trickster",
+    "windswept:chilled",
+    "windswept:frostbiter",
+    "upgrade_aquatic:thrasher",
+    "creeperoverhaul:desert_creeper",
+    "creeperoverhaul:cave_creeper",
+    "creeperoverhaul:jungle_creeper",
+    "creeperoverhaul:snowy_creeper"
+  ],
+  "arcanist": [
+    "irons_spellbooks:catacombs_zombie",
+    "irons_spellbooks:cryomancer",
+    "irons_spellbooks:pyromancer",
+    "irons_spellbooks:magehunter_vindicator",
+    "irons_spellbooks:cultist",
+    "irons_spellbooks:ice_spider",
+    "savage_and_ravage:executioner",
+    "friendsandfoes:iceologer"
+  ]
+}

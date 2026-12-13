@@ -636,11 +636,6 @@
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
-    "culturaldelights:pickled_pickles": {
-      "worth": 75,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
     "rusticdelight:coffee": {
       "worth": 70,
       "tier": "early",
@@ -1366,11 +1361,6 @@
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
-    "supplementaries:lantern": {
-      "worth": 100,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
     "supplementaries:candle_holder": {
       "worth": 90,
       "tier": "early",
@@ -1453,11 +1443,6 @@
     },
     "clayworks:terracotta_bricks": {
       "worth": 35,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "clayworks:terracotta_brick": {
-      "worth": 12,
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
@@ -2006,11 +1991,6 @@
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
-    "environmental:wisteria_sapling": {
-      "worth": 120,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
     "environmental:pine_sapling": {
       "worth": 120,
       "tier": "early",
@@ -2081,23 +2061,8 @@
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
-    "upgrade_aquatic:driftwood_sapling": {
-      "worth": 120,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
     "upgrade_aquatic:river_sapling": {
       "worth": 120,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "upgrade_aquatic:kelp": {
-      "worth": 15,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "upgrade_aquatic:tooth": {
-      "worth": 100,
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
@@ -2110,6 +2075,151 @@
       "worth": 60,
       "tier": "early",
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:pickled_pickles": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:brass_lantern": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "clayworks:terracotta_brick_slab": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:blue_wisteria_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:purple_wisteria_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:kelp": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:thrasher_tooth": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "friendsandfoes:mauler": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "friendsandfoes:wildfire": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "savage_and_ravage:griefer": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "savage_and_ravage:trickster": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "windswept:chilled": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "windswept:frostbiter": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "upgrade_aquatic:thrasher": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "creeperoverhaul:desert_creeper": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "creeperoverhaul:cave_creeper": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "creeperoverhaul:jungle_creeper": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "creeperoverhaul:snowy_creeper": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "irons_spellbooks:catacombs_zombie": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "irons_spellbooks:cryomancer": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "irons_spellbooks:pyromancer": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "irons_spellbooks:magehunter_vindicator": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "irons_spellbooks:cultist": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "irons_spellbooks:ice_spider": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "savage_and_ravage:executioner": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "friendsandfoes:iceologer": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+    },
+    "numismatics:spur": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Provisional currency anchor; relative denomination ratios must be verified; reward only, not an objective."
+    },
+    "numismatics:bevel": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional currency anchor; relative denomination ratios must be verified; reward only, not an objective."
+    },
+    "numismatics:sprocket": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional currency anchor; relative denomination ratios must be verified; reward only, not an objective."
     }
   }
 }

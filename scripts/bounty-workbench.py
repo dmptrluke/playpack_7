@@ -95,6 +95,7 @@ def index(audit, output):
             if ID.fullmatch(ident):
                 key = ("entity/" if parts[0] == "entity" else "item/") + ident
                 names.setdefault(key, {"name": row["label"], "translation_kind": parts[0], "source": row["source"]})
+    input_evidence = defaultdict(set)
     raw = read(audit / "recipes.json")
     # Paxi/KubeJS files supersede matching JAR IDs in this static view.
     # Other overlapping resource IDs are deliberately retained as alternatives.
@@ -109,6 +110,9 @@ def index(audit, output):
             if any(x["item"] == "quark:blackstone_furnace" for x in outputs):
                 continue
             ingredients = sorted(set(ingredient_refs({k: data[k] for k in ("key", "ingredients", "ingredient", "input", "itemInput", "cast", "sequence") if k in data})))
+            for ingredient in ingredients:
+                if not ingredient.startswith("#"):
+                    input_evidence[ingredient].add(row["id"])
             for stack in outputs:
                 ident = stack["item"]
                 key = "item/" + ident
@@ -117,6 +121,11 @@ def index(audit, output):
                 reverse[ident].update(x for x in ingredients if x != ident)
     for row in read(audit / "item-tags.json"):
         tags[row["id"]].append(row)
+    # An input reference is weaker evidence than a registered item or output.
+    for ident, refs in input_evidence.items():
+        if "item/" + ident not in names:
+            names["item/" + ident] = {"name": ident, "translation_kind": "recipe_input_only",
+                                      "source": "recipe input reference", "recipe_inputs": sorted(refs)}
     write(output / "items.json", names)
     write(output / "recipes-by-output.json", recipes)
     write(output / "tags-by-id.json", tags)
@@ -150,11 +159,17 @@ def index(audit, output):
             shortlist = []
             for ident in ids:
                 evidence = names.get("item/" + ident)
-                if evidence is None and not ident.startswith("minecraft:"):
-                    missing.append({"profession": profession, "id": ident})
+                if (evidence is None and not ident.startswith("minecraft:")) or (evidence and evidence["translation_kind"] == "recipe_input_only"):
+                    missing.append({"profession": profession, "id": ident, "reason": "missing direct evidence" if evidence is None else "recipe input only"})
                 shortlist.append({"id": ident, "value": anchors[ident],
                                   "evidence": evidence, "recipe_ids": sorted({x["id"] for x in recipes[ident]})})
             write(output / "shortlists" / (profession + ".json"), shortlist)
+        for profession, ids in read(shortlist_path.with_name("combat-candidates.json")).items():
+            rows = [{"id": ident, "type": "entity", "value": anchors[ident], "evidence": names.get("entity/" + ident)} for ident in ids]
+            write(output / "shortlists" / (profession + "-combat.json"), rows)
+            missing.extend({"profession": profession, "id": r["id"], "reason": "missing entity evidence"} for r in rows if r["evidence"] is None)
+        shared = read(shortlist_path.with_name("shared-candidates.json"))
+        write(output / "shortlists" / "shared.json", [{"id": ident, "value": anchors[ident], "evidence": names.get("item/" + ident)} for ident in shared])
         write(output / "shortlist-unverified.json", missing)
         print("Shortlist IDs needing confirmation:", len(missing))
     summary = {"candidate_ids": len(names), "recipe_outputs": len(recipes),
