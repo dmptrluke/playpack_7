@@ -1,0 +1,15 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna",
+    "terralith:arid_highlands",
+    "terralith:ashen_savanna",
+    "terralith:brushland",
+    "terralith:fractured_savanna",
+    "terralith:hot_shrubland",
+    "terralith:savanna_slopes",
+    "windswept:flowering_savanna"
+  ]
+}

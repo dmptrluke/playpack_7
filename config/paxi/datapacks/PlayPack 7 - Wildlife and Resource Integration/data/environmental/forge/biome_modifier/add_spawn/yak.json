@@ -1,0 +1,24 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:stony_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "terralith:alpine_highlands",
+    "terralith:granite_cliffs",
+    "terralith:haze_mountain",
+    "terralith:mountain_steppe",
+    "terralith:rocky_mountains",
+    "terralith:stony_spires",
+    "terralith:windswept_spires",
+    "terralith:yosemite_cliffs",
+    "windswept:snowy_pine_barrens"
+  ],
+  "spawners": {
+    "type": "environmental:yak",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 8
+  }
+}

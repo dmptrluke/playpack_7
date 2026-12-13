@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:marsh",
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp",
+    "terralith:orchid_swamp"
+  ]
+}

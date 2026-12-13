@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "atmospheric:grimwoods",
+    "environmental:blossom_woods"
+  ],
+  "features": "playpack:wildlife/environmental/flower_bluebell",
+  "step": "vegetal_decoration"
+}

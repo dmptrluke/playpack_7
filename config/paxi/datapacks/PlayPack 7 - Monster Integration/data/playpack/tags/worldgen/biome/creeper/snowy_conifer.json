@@ -1,0 +1,12 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:snowy_old_growth_pine_barrens",
+    "environmental:snowy_pine_barrens",
+    "minecraft:snowy_taiga",
+    "terralith:alpine_grove",
+    "terralith:siberian_grove",
+    "terralith:wintry_forest",
+    "windswept:snowy_pine_barrens"
+  ]
+}

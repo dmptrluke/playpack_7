@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "atmospheric:rainforest_basin",
+    "atmospheric:sparse_rainforest_basin",
+    "terralith:warm_river"
+  ],
+  "features": "playpack:wildlife/farmersdelight/patch_wild_rice",
+  "step": "vegetal_decoration"
+}

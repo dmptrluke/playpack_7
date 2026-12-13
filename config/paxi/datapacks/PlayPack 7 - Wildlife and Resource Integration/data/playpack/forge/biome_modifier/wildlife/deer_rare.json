@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "terralith:blooming_plateau",
+    "terralith:blooming_valley"
+  ],
+  "spawners": {
+    "type": "environmental:deer",
+    "weight": 1,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:snowy_pine_barrens",
+    "terralith:siberian_grove",
+    "terralith:snowy_maple_forest",
+    "terralith:snowy_shield",
+    "terralith:wintry_forest",
+    "terralith:wintry_lowlands",
+    "windswept:tundra"
+  ],
+  "features": "playpack:wildlife/windswept/wild_berry_bush",
+  "step": "vegetal_decoration"
+}

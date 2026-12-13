@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#playpack:habitat/savanna",
+  "spawners": {
+    "type": "creeperoverhaul:savannah_creeper",
+    "weight": 75,
+    "minCount": 2,
+    "maxCount": 2
+  }
+}

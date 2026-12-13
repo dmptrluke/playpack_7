@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": {
+    "treeplacer:all_biomes": [
+      {
+        "feature": "playpack:trees/growth/maple_highland",
+        "weight": 35
+      },
+      {
+        "feature": "playpack:trees/growth/maple_compact",
+        "weight": 15
+      },
+      {
+        "feature": "playpack:trees/growth/maple_branching",
+        "weight": 50
+      }
+    ]
+  }
+}

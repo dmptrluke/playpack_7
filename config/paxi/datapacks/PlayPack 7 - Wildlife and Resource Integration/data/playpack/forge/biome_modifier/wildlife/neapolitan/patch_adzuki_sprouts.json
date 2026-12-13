@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "autumnity:maple_forest",
+    "terralith:forested_highlands",
+    "terralith:sakura_grove",
+    "terralith:shield",
+    "terralith:yosemite_lowlands",
+    "windswept:chestnut_forest"
+  ],
+  "features": "playpack:wildlife/neapolitan/patch_adzuki_sprouts",
+  "step": "vegetal_decoration"
+}

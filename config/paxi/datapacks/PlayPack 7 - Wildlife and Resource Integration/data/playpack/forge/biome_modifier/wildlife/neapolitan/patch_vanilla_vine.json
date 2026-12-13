@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:arid_highlands",
+    "terralith:ashen_savanna",
+    "terralith:brushland",
+    "terralith:hot_shrubland"
+  ],
+  "features": "playpack:wildlife/neapolitan/patch_vanilla_vine",
+  "step": "vegetal_decoration"
+}

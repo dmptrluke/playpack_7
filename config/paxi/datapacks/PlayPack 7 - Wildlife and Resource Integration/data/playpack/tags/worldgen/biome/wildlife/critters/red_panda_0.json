@@ -1,0 +1,17 @@
+{
+  "replace": true,
+  "values": [
+    "atmospheric:rainforest",
+    "atmospheric:rainforest_basin",
+    "atmospheric:sparse_rainforest",
+    "atmospheric:sparse_rainforest_basin",
+    "minecraft:bamboo_jungle",
+    "minecraft:jungle",
+    "minecraft:sparse_jungle",
+    "terralith:amethyst_canyon",
+    "terralith:amethyst_rainforest",
+    "terralith:jungle_mountains",
+    "terralith:rocky_jungle",
+    "terralith:tropical_jungle"
+  ]
+}

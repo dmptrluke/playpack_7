@@ -1,0 +1,18 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:stony_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "terralith:caldera",
+    "terralith:granite_cliffs",
+    "terralith:haze_mountain",
+    "terralith:mountain_steppe",
+    "terralith:scarlet_mountains",
+    "terralith:stony_spires",
+    "terralith:windswept_spires",
+    "terralith:yosemite_cliffs",
+    "windswept:lavender_hills"
+  ]
+}

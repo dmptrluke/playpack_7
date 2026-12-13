@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:marsh",
+    "terralith:orchid_swamp",
+    "terralith:warm_river"
+  ],
+  "features": "playpack:wildlife/environmental/cattails",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:blossom_valleys",
+    "minecraft:meadow",
+    "minecraft:sunflower_plains",
+    "terralith:blooming_plateau",
+    "terralith:blooming_valley",
+    "windswept:lavender_fields"
+  ],
+  "features": "playpack:wildlife/friendsandfoes/buttercup_patch",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:deep_dark",
+    "minecraft:mushroom_fields",
+    "terralith:alpha_islands",
+    "terralith:alpha_islands_winter",
+    "terralith:mirage_isles"
+  ]
+}

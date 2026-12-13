@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:warm_river"
+  ],
+  "features": "playpack:wildlife/upgrade_aquatic/patch_flowering_rush",
+  "step": "vegetal_decoration"
+}

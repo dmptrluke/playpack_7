@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:siberian_grove"
+  ],
+  "features": "playpack:wildlife/environmental/patch_cup_lichen_taiga",
+  "step": "vegetal_decoration"
+}

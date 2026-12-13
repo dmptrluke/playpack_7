@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:blossom_valleys",
+    "environmental:blossom_woods",
+    "minecraft:cherry_grove",
+    "minecraft:flower_forest",
+    "minecraft:meadow",
+    "minecraft:sunflower_plains",
+    "terralith:blooming_plateau",
+    "terralith:blooming_valley",
+    "terralith:lavender_forest",
+    "terralith:lavender_valley",
+    "terralith:sakura_grove",
+    "terralith:sakura_valley",
+    "windswept:lavender_fields",
+    "windswept:lavender_hills"
+  ]
+}

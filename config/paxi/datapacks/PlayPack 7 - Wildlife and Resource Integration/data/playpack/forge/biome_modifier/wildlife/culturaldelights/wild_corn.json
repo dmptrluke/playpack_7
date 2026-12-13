@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:blossom_valleys",
+    "terralith:highlands",
+    "terralith:steppe",
+    "terralith:temperate_highlands",
+    "terralith:valley_clearing",
+    "windswept:flowering_savanna"
+  ],
+  "features": "playpack:wildlife/culturaldelights/wild_corn",
+  "step": "vegetal_decoration"
+}

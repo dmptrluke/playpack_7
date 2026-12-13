@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "atmospheric:aspen_parkland",
+    "environmental:blossom_woods",
+    "terralith:birch_taiga"
+  ],
+  "features": "playpack:wildlife/buzzier_bees/flower_pink_clover",
+  "step": "vegetal_decoration"
+}

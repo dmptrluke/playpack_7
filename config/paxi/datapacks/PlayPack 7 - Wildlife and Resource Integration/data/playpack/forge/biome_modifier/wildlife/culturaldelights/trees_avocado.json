@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "atmospheric:rainforest",
+    "atmospheric:rainforest_basin",
+    "terralith:tropical_jungle"
+  ],
+  "features": "playpack:wildlife/culturaldelights/trees_avocado",
+  "step": "vegetal_decoration"
+}

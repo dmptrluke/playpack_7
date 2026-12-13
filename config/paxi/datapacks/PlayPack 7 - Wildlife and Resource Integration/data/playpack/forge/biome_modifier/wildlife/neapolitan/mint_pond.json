@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:alpine_highlands",
+    "terralith:highlands",
+    "terralith:mountain_steppe"
+  ],
+  "features": "playpack:wildlife/neapolitan/mint_pond",
+  "step": "vegetal_decoration"
+}

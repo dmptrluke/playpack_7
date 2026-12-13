@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:marsh",
+    "terralith:orchid_swamp"
+  ],
+  "features": "playpack:wildlife/culturaldelights/wild_cucumbers",
+  "step": "vegetal_decoration"
+}

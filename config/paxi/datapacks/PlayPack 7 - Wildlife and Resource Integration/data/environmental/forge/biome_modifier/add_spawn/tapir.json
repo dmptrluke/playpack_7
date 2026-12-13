@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "atmospheric:rainforest",
+    "atmospheric:rainforest_basin",
+    "minecraft:bamboo_jungle",
+    "minecraft:jungle",
+    "terralith:amethyst_rainforest",
+    "terralith:rocky_jungle",
+    "terralith:tropical_jungle"
+  ],
+  "spawners": {
+    "type": "environmental:tapir",
+    "maxCount": 2,
+    "minCount": 2,
+    "weight": 10
+  }
+}

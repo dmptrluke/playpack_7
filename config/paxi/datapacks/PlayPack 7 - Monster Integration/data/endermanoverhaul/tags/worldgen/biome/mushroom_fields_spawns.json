@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:mushroom_fields",
+    "quark:glimmering_weald",
+    "terralith:cave/fungal_caves",
+    "terralith:mirage_isles"
+  ]
+}

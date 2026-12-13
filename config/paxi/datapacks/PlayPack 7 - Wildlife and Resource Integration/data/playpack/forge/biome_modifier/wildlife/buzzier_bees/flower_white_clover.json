@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "autumnity:maple_forest",
+    "terralith:forested_highlands",
+    "terralith:temperate_highlands",
+    "terralith:yosemite_lowlands"
+  ],
+  "features": "playpack:wildlife/buzzier_bees/flower_white_clover",
+  "step": "vegetal_decoration"
+}

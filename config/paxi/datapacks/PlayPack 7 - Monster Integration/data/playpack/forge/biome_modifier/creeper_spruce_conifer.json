@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#playpack:creeper/snowy_conifer",
+  "spawners": {
+    "type": "creeperoverhaul:spruce_creeper",
+    "weight": 25,
+    "minCount": 2,
+    "maxCount": 2
+  }
+}

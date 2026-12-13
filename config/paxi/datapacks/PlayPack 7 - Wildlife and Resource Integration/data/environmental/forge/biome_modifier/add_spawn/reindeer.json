@@ -1,0 +1,36 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "environmental:old_growth_pine_barrens",
+    "environmental:pine_barrens",
+    "environmental:snowy_old_growth_pine_barrens",
+    "environmental:snowy_pine_barrens",
+    "minecraft:grove",
+    "minecraft:ice_spikes",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_taiga",
+    "minecraft:taiga",
+    "terralith:birch_taiga",
+    "terralith:forested_highlands",
+    "terralith:shield",
+    "terralith:siberian_grove",
+    "terralith:siberian_taiga",
+    "terralith:snowy_maple_forest",
+    "terralith:snowy_shield",
+    "terralith:wintry_forest",
+    "terralith:wintry_lowlands",
+    "terralith:yellowstone",
+    "windswept:pine_barrens",
+    "windswept:snowy_chestnut_forest",
+    "windswept:snowy_pine_barrens",
+    "windswept:tundra"
+  ],
+  "spawners": {
+    "type": "environmental:reindeer",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 10
+  }
+}

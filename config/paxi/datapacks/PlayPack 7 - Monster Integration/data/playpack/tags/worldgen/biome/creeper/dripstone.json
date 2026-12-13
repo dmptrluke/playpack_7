@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:dripstone_caves",
+    "minecraft:lush_caves",
+    "terralith:cave/crystal_caves"
+  ]
+}

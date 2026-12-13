@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "nullscape:crystal_peaks",
+    "nullscape:shadowlands"
+  ],
+  "features": "playpack:wildlife/ends_delight/chorus_succulent",
+  "step": "vegetal_decoration"
+}

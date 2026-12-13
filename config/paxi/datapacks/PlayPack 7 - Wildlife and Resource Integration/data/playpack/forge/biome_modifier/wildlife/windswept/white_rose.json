@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:sakura_grove",
+    "terralith:snowy_cherry_grove",
+    "terralith:snowy_maple_forest"
+  ],
+  "features": "playpack:wildlife/windswept/white_rose",
+  "step": "vegetal_decoration"
+}

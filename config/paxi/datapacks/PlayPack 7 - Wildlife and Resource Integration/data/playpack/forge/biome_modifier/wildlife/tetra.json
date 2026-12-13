@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "terralith:amethyst_rainforest",
+    "terralith:tropical_jungle",
+    "terralith:warm_river"
+  ],
+  "spawners": {
+    "type": "atmospheric:tetra",
+    "weight": 10,
+    "minCount": 3,
+    "maxCount": 12
+  }
+}

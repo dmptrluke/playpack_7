@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:old_growth_pine_barrens",
+    "terralith:forested_highlands",
+    "terralith:yellowstone"
+  ],
+  "features": "playpack:wildlife/windswept/yellow_rose",
+  "step": "vegetal_decoration"
+}

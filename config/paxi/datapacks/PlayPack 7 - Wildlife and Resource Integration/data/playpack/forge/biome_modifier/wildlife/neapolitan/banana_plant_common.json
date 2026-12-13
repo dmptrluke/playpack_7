@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:amethyst_rainforest",
+    "terralith:rocky_jungle",
+    "terralith:tropical_jungle"
+  ],
+  "features": "playpack:wildlife/neapolitan/banana_plant_common",
+  "step": "vegetal_decoration"
+}

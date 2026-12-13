@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#playpack:creeper/spruce",
+  "spawners": {
+    "type": "creeperoverhaul:spruce_creeper",
+    "weight": 75,
+    "minCount": 2,
+    "maxCount": 2
+  }
+}

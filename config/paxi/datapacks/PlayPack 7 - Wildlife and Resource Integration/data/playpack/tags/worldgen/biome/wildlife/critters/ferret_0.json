@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:blossom_valleys",
+    "minecraft:plains",
+    "neapolitan:strawberry_fields",
+    "terralith:alpine_highlands",
+    "terralith:blooming_valley",
+    "terralith:highlands",
+    "terralith:steppe",
+    "terralith:valley_clearing",
+    "windswept:lavender_fields"
+  ]
+}

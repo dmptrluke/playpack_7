@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "atmospheric:dunes",
+    "atmospheric:flourishing_dunes",
+    "atmospheric:petrified_dunes",
+    "atmospheric:rocky_dunes",
+    "atmospheric:scrubland",
+    "atmospheric:spiny_thicket",
+    "minecraft:desert",
+    "terralith:ancient_sands",
+    "terralith:desert_canyon",
+    "terralith:desert_oasis",
+    "terralith:desert_spires",
+    "terralith:lush_desert",
+    "terralith:red_oasis",
+    "terralith:sandstone_valley"
+  ]
+}

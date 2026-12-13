@@ -1,0 +1,20 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:old_growth_pine_barrens",
+    "environmental:pine_barrens",
+    "environmental:pine_slopes",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:taiga",
+    "terralith:birch_taiga",
+    "terralith:cloud_forest",
+    "terralith:forested_highlands",
+    "terralith:lush_valley",
+    "terralith:shield",
+    "terralith:siberian_taiga",
+    "terralith:yellowstone",
+    "terralith:yosemite_lowlands",
+    "windswept:pine_barrens"
+  ]
+}

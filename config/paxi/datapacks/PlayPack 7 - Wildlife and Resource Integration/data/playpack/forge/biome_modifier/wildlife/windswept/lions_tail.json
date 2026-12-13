@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:arid_highlands",
+    "terralith:brushland",
+    "terralith:hot_shrubland"
+  ],
+  "features": "playpack:wildlife/windswept/lions_tail",
+  "step": "vegetal_decoration"
+}

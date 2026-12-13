@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "terralith:alpha_islands",
+    "terralith:alpha_islands_winter",
+    "terralith:alpine_highlands",
+    "terralith:ashen_savanna",
+    "terralith:blooming_valley",
+    "terralith:highlands",
+    "terralith:mountain_steppe",
+    "terralith:savanna_badlands",
+    "terralith:shield_clearing",
+    "terralith:shrubland",
+    "terralith:steppe",
+    "terralith:temperate_highlands",
+    "terralith:valley_clearing"
+  ]
+}

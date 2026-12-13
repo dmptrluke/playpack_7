@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:gravel_beach"
+  ],
+  "features": "playpack:wildlife/upgrade_aquatic/patch_searocket",
+  "step": "vegetal_decoration"
+}

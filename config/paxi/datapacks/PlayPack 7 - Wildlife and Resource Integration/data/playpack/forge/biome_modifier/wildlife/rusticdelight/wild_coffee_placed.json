@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "atmospheric:rainforest",
+    "atmospheric:rainforest_basin",
+    "atmospheric:sparse_rainforest",
+    "atmospheric:sparse_rainforest_basin"
+  ],
+  "features": "playpack:wildlife/rusticdelight/wild_coffee_placed",
+  "step": "vegetal_decoration"
+}

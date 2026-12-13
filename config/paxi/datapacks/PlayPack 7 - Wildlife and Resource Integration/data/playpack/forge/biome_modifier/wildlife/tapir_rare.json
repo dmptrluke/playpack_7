@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "atmospheric:sparse_rainforest",
+    "atmospheric:sparse_rainforest_basin",
+    "terralith:amethyst_canyon",
+    "terralith:jungle_mountains"
+  ],
+  "spawners": {
+    "type": "environmental:tapir",
+    "weight": 4,
+    "minCount": 2,
+    "maxCount": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "replace": true,
+  "values": [
+    "atmospheric:snowy_scrubland",
+    "minecraft:ice_spikes",
+    "minecraft:snowy_plains",
+    "terralith:cold_shrubland",
+    "terralith:frozen_cliffs",
+    "terralith:glacial_chasm",
+    "terralith:gravel_desert",
+    "terralith:skylands_winter",
+    "terralith:snowy_badlands",
+    "terralith:wintry_lowlands",
+    "windswept:tundra"
+  ]
+}

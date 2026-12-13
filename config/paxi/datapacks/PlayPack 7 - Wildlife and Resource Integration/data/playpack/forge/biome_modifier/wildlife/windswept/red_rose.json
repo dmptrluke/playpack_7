@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:birch_taiga",
+    "terralith:shield",
+    "terralith:siberian_taiga"
+  ],
+  "features": "playpack:wildlife/windswept/red_rose",
+  "step": "vegetal_decoration"
+}

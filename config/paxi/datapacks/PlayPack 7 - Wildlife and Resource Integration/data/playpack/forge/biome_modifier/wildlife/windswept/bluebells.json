@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "atmospheric:aspen_parkland",
+    "atmospheric:laurel_forest",
+    "terralith:birch_taiga"
+  ],
+  "features": "playpack:wildlife/windswept/bluebells",
+  "step": "vegetal_decoration"
+}

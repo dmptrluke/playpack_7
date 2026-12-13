@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:blooming_valley",
+    "terralith:highlands",
+    "terralith:temperate_highlands",
+    "terralith:valley_clearing"
+  ],
+  "features": "playpack:wildlife/neapolitan/patch_strawberry_bush",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "terralith:amethyst_canyon",
+    "terralith:jungle_mountains"
+  ],
+  "features": "playpack:wildlife/neapolitan/banana_plant_uncommon",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "environmental:pine_slopes",
+    "terralith:alpine_grove",
+    "terralith:siberian_grove",
+    "terralith:siberian_taiga"
+  ],
+  "features": "playpack:wildlife/environmental/flower_violet",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "terralith:skylands_autumn",
+    "terralith:snowy_maple_forest"
+  ],
+  "spawners": {
+    "type": "autumnity:turkey",
+    "weight": 4,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}
