@@ -1,0 +1,637 @@
+{
+  "replace": true,
+  "content": {
+    "item_plushie_buddies_plushie_allay": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_allay",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_axolotl": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_axolotl",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_bee": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_cat": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_cat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_chicken": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_chicken",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_cow": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_cow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_creeper": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_creeper",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_dolphin": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_dolphin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_enderman": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_enderman",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_fox": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_fox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_frog": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_frog",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_mooshroom": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_mooshroom",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_panda": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_panda",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_pig": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_pig",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_rabbit": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_rabbit",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_sniffer": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_sniffer",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_wolf": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_wolf",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_warden": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_warden",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.73143
+    },
+    "item_plushie_buddies_plushie_enderdragon": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_enderdragon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.73143
+    },
+    "item_berry_good_music_disc_fox": {
+      "type": "item",
+      "content": "berry_good:music_disc_fox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_environmental_music_disc_leaving_home": {
+      "type": "item",
+      "content": "environmental:music_disc_leaving_home",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_environmental_music_disc_slabrave": {
+      "type": "item",
+      "content": "environmental:music_disc_slabrave",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_friendsandfoes_music_disc_around_the_corner": {
+      "type": "item",
+      "content": "friendsandfoes:music_disc_around_the_corner",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_neapolitan_music_disc_hullabaloo": {
+      "type": "item",
+      "content": "neapolitan:music_disc_hullabaloo",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_supplementaries_music_disc_heave_ho": {
+      "type": "item",
+      "content": "supplementaries:music_disc_heave_ho",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_upgrade_aquatic_music_disc_atlantis": {
+      "type": "item",
+      "content": "upgrade_aquatic:music_disc_atlantis",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_windswept_music_disc_bumblebee": {
+      "type": "item",
+      "content": "windswept:music_disc_bumblebee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_windswept_music_disc_rain": {
+      "type": "item",
+      "content": "windswept:music_disc_rain",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_windswept_music_disc_snow": {
+      "type": "item",
+      "content": "windswept:music_disc_snow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.17647
+    },
+    "item_quark_music_disc_rain": {
+      "type": "item",
+      "content": "quark:music_disc_rain",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "weightMult": 1.17647
+    },
+    "item_quark_music_disc_ocean": {
+      "type": "item",
+      "content": "quark:music_disc_ocean",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "weightMult": 1.17647
+    },
+    "item_quark_music_disc_crickets": {
+      "type": "item",
+      "content": "quark:music_disc_crickets",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "weightMult": 1.17647
+    },
+    "item_idas_music_disc_calidum": {
+      "type": "item",
+      "content": "idas:music_disc_calidum",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "RARE",
+      "weightMult": 1.17647
+    },
+    "item_idas_music_disc_slither": {
+      "type": "item",
+      "content": "idas:music_disc_slither",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "RARE",
+      "weightMult": 1.17647
+    },
+    "item_etched_blank_music_disc": {
+      "type": "item",
+      "content": "etched:blank_music_disc",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 330,
+      "weightMult": 1.33333
+    },
+    "item_etched_music_label": {
+      "type": "item",
+      "content": "etched:music_label",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 50,
+      "weightMult": 1.33333
+    },
+    "item_etched_album_cover": {
+      "type": "item",
+      "content": "etched:album_cover",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 150,
+      "weightMult": 1.33333
+    },
+    "item_etched_radio": {
+      "type": "item",
+      "content": "etched:radio",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 520,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.33333
+    },
+    "item_etched_boombox": {
+      "type": "item",
+      "content": "etched:boombox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 1.33333
+    },
+    "item_etched_etching_table": {
+      "type": "item",
+      "content": "etched:etching_table",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1500,
+      "rarity": "RARE",
+      "weightMult": 1.33333
+    },
+    "item_etched_album_jukebox": {
+      "type": "item",
+      "content": "etched:album_jukebox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2300,
+      "rarity": "RARE",
+      "weightMult": 1.33333
+    },
+    "item_etched_jukebox_minecart": {
+      "type": "item",
+      "content": "etched:jukebox_minecart",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2150,
+      "rarity": "RARE",
+      "weightMult": 1.33333
+    },
+    "item_exposure_camera": {
+      "type": "item",
+      "content": "exposure:camera",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 980,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85714
+    },
+    "item_exposure_camera_stand": {
+      "type": "item",
+      "content": "exposure:camera_stand",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 180,
+      "weightMult": 0.85714
+    },
+    "item_exposure_photograph_frame": {
+      "type": "item",
+      "content": "exposure:photograph_frame",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "weightMult": 0.85714
+    },
+    "item_exposure_glass_photograph_frame": {
+      "type": "item",
+      "content": "exposure:glass_photograph_frame",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 145,
+      "weightMult": 0.85714
+    },
+    "item_exposure_black_and_white_film": {
+      "type": "item",
+      "content": "exposure:black_and_white_film",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 480,
+      "weightMult": 0.85714
+    },
+    "item_exposure_color_film": {
+      "type": "item",
+      "content": "exposure:color_film",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85714
+    },
+    "item_exposure_high_sensitivity_black_and_white_film": {
+      "type": "item",
+      "content": "exposure:high_sensitivity_black_and_white_film",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85714
+    },
+    "item_exposure_high_sensitivity_color_film": {
+      "type": "item",
+      "content": "exposure:high_sensitivity_color_film",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85714
+    },
+    "item_exposure_album": {
+      "type": "item",
+      "content": "exposure:album",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 320,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85714
+    },
+    "item_exposure_lightroom": {
+      "type": "item",
+      "content": "exposure:lightroom",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 240,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85714
+    },
+    "item_plushie_buddies_workbench": {
+      "type": "item",
+      "content": "plushie_buddies:workbench",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1500,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.48889
+    },
+    "item_minecraft_painting": {
+      "type": "item",
+      "content": "minecraft:painting",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 60,
+      "weightMult": 0.48889
+    },
+    "item_supplementaries_globe": {
+      "type": "item",
+      "content": "supplementaries:globe",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 500,
+      "rarity": "RARE",
+      "weightMult": 0.48889
+    },
+    "item_supplementaries_globe_sepia": {
+      "type": "item",
+      "content": "supplementaries:globe_sepia",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 540,
+      "rarity": "RARE",
+      "weightMult": 0.48889
+    },
+    "item_supplementaries_antique_ink": {
+      "type": "item",
+      "content": "supplementaries:antique_ink",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 140,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.48889
+    },
+    "item_supplementaries_pedestal": {
+      "type": "item",
+      "content": "supplementaries:pedestal",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 25,
+      "weightMult": 0.48889
+    },
+    "item_supplementaries_clock_block": {
+      "type": "item",
+      "content": "supplementaries:clock_block",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.48889
+    },
+    "item_create_cuckoo_clock": {
+      "type": "item",
+      "content": "create:cuckoo_clock",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1080,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.48889
+    }
+  }
+}

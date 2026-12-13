@@ -556,27 +556,6 @@
       "rarity": "UNCOMMON",
       "weightMult": 0.75472
     },
-    "item_exposure_glass_photograph_frame": {
-      "type": "item",
-      "content": "exposure:glass_photograph_frame",
-      "amount": {
-        "min": 2,
-        "max": 8
-      },
-      "unitWorth": 145,
-      "weightMult": 0.75472
-    },
-    "item_exposure_album": {
-      "type": "item",
-      "content": "exposure:album",
-      "amount": {
-        "min": 1,
-        "max": 2
-      },
-      "unitWorth": 320,
-      "rarity": "UNCOMMON",
-      "weightMult": 0.75472
-    },
     "item_supplementaries_soap": {
       "type": "item",
       "content": "supplementaries:soap",
