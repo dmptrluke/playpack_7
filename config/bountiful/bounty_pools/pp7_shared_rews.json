@@ -9,7 +9,7 @@
         "max": 36
       },
       "unitWorth": 10,
-      "weightMult": 1.089727
+      "weightMult": 1.101986
     },
     "numismatics_bevel": {
       "type": "item",
@@ -19,7 +19,7 @@
         "max": 5
       },
       "unitWorth": 80,
-      "weightMult": 1.089727
+      "weightMult": 1.101986
     },
     "numismatics_sprocket": {
       "type": "item",
@@ -30,7 +30,7 @@
       },
       "unitWorth": 160,
       "rarity": "UNCOMMON",
-      "weightMult": 1.089727
+      "weightMult": 1.101986
     }
   }
 }

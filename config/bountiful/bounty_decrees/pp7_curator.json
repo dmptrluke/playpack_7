@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "name": "Curator",
+  "objectives": [
+    "pp7_curator_objs"
+  ],
+  "rewards": [
+    "pp7_curator_rews",
+    "pp7_shared_rews"
+  ]
+}
