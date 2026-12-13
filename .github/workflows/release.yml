@@ -1,0 +1,138 @@
+name: Build and release
+
+on:
+  push:
+    branches:
+      - main
+      - work/release-pipeline
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      version: ${{ steps.metadata.outputs.version }}
+      channel: ${{ steps.metadata.outputs.channel }}
+      minecraft: ${{ steps.metadata.outputs.minecraft }}
+      loader: ${{ steps.metadata.outputs.loader }}
+      notes: ${{ steps.metadata.outputs.notes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Prepare pack metadata
+        id: metadata
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import uuid
+          from pathlib import Path
+
+          path = Path("pakku.json")
+          config = json.loads(path.read_text())
+          lock = json.loads(Path("pakku-lock.json").read_text())
+          version = config["version"]
+          channel = "release"
+          notes = ""
+          if os.environ["GITHUB_REF_TYPE"] == "tag":
+              tag = os.environ["GITHUB_REF_NAME"]
+              match = re.fullmatch(r"v(\d+\.\d+\.\d+(?:-(alpha|beta|rc)\.\d+)?)", tag)
+              if not match:
+                  raise SystemExit(f"Invalid release tag: {tag}")
+              version, suffix = match.groups()
+              channel = "beta" if suffix == "rc" else suffix or "release"
+              config["version"] = version
+              path.write_text(json.dumps(config, indent=2) + "\n")
+              ref = os.environ["GITHUB_REF"]
+              if subprocess.check_output(["git", "cat-file", "-t", ref], text=True).strip() == "tag":
+                  notes = subprocess.check_output(
+                      ["git", "for-each-ref", "--format=%(contents)", ref], text=True
+                  ).strip()
+          loader, = lock["loaders"]
+          minecraft, = lock["mc_versions"]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"version={version}", f"channel={channel}", f"minecraft={minecraft}",
+                    f"loader={loader}", sep="\n", file=output)
+              delimiter = uuid.uuid4().hex
+              print(f"notes<<{delimiter}\n{notes}\n{delimiter}", file=output)
+          PY
+
+      - name: Download Pakku 1.6.0
+        run: |
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/juraj-hrivnak/Pakku/releases/download/v1.6.0/pakku.jar \
+            --output "$RUNNER_TEMP/pakku.jar"
+          java -jar "$RUNNER_TEMP/pakku.jar" --version
+
+      - name: Export
+        env:
+          CF_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+        run: |
+          if [[ -n "$CF_API_KEY" ]]; then
+            java -jar "$RUNNER_TEMP/pakku.jar" credentials set --cf-api-key "$CF_API_KEY"
+          fi
+          java -jar "$RUNNER_TEMP/pakku.jar" export
+          git diff --exit-code -- pakku-lock.json
+
+      - name: Validate archive
+        run: |
+          shopt -s nullglob
+          packs=(build/modrinth/*.mrpack)
+          [[ ${#packs[@]} -eq 1 ]] || { echo "Expected exactly one .mrpack"; exit 1; }
+          python3 scripts/validate-pack.py "${packs[0]}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PlayPack-7
+          path: build/modrinth/*.mrpack
+          if-no-files-found: error
+
+  publish:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: PlayPack-7
+          path: dist
+
+      - name: Check publishing credentials
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: |
+          [[ -n "$MODRINTH_TOKEN" ]] || { echo "Missing MODRINTH_TOKEN"; exit 1; }
+
+      - name: Publish to Modrinth and GitHub
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          modrinth-id: 1cv1l7h6
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          github-tag: ${{ github.ref_name }}
+          files: dist/*.mrpack
+          name: PlayPack 7 ${{ needs.build.outputs.version }}
+          version: ${{ needs.build.outputs.version }}
+          version-type: ${{ needs.build.outputs.channel }}
+          changelog: ${{ needs.build.outputs.notes }}
+          loaders: ${{ needs.build.outputs.loader }}
+          game-versions: ${{ needs.build.outputs.minecraft }}
+          fail-mode: fail
