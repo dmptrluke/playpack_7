@@ -40,6 +40,18 @@
       "amount": [
         4,
         64
+      ],
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:machine_pulverizer"
       ]
     },
     {
@@ -47,6 +59,18 @@
       "amount": [
         4,
         64
+      ],
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:machine_pulverizer"
       ]
     },
     {
@@ -75,6 +99,18 @@
       "amount": [
         4,
         64
+      ],
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:machine_pulverizer"
       ]
     },
     {
