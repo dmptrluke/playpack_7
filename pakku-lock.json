@@ -6290,6 +6290,46 @@
             ]
         },
         {
+            "pakku_id": "MekGenTh4Czz4N01",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "mekanism-generators"
+            },
+            "name": {
+                "modrinth": "Mekanism Generators"
+            },
+            "id": {
+                "modrinth": "OFVYKsAk"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "MekanismGenerators-1.20.1-10.4.16.80.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/Th4Czz4N/MekanismGenerators-1.20.1-10.4.16.80.jar",
+                    "id": "Th4Czz4N",
+                    "parent_id": "OFVYKsAk",
+                    "hashes": {
+                        "sha512": "f377ddd719cc5df6b09c81b16467da5ca6645237270c6f81556304585ebaee79030613783418a7b100ed6695857d17ce2d83ecfd123abf309e78ea3c0c2d1d12",
+                        "sha1": "53fa707fd204ca1dd099a08995c2197145ff9a36"
+                    },
+                    "required_dependencies": [
+                        "Ce6I4WUE"
+                    ],
+                    "size": 1054586,
+                    "date_published": "2025-05-21T00:00:00Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "KNhlIZXvynXFb3Ry",
             "type": "MOD",
             "side": "BOTH",
