@@ -24,6 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: ${{ github.ref_type == 'tag' && github.ref || github.sha }}
           fetch-depth: 0
           persist-credentials: false
 
@@ -43,6 +44,13 @@ jobs:
           import uuid
           from pathlib import Path
 
+          head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          expected = subprocess.check_output(
+              ["git", "rev-parse", os.environ["GITHUB_SHA"] + "^{commit}"], text=True
+          ).strip()
+          if head != expected:
+              raise SystemExit("Checked-out commit does not match the triggering commit")
+
           path = Path("pakku.json")
           config = json.loads(path.read_text())
           lock = json.loads(Path("pakku-lock.json").read_text())
@@ -59,10 +67,11 @@ jobs:
               config["version"] = version
               path.write_text(json.dumps(config, indent=2) + "\n")
               ref = os.environ["GITHUB_REF"]
-              if subprocess.check_output(["git", "cat-file", "-t", ref], text=True).strip() == "tag":
-                  notes = subprocess.check_output(
-                      ["git", "for-each-ref", "--format=%(contents)", ref], text=True
-                  ).strip()
+              if subprocess.check_output(["git", "cat-file", "-t", ref], text=True).strip() != "tag":
+                  raise SystemExit(f"Release tag must be annotated: {tag}")
+              notes = subprocess.check_output(
+                  ["git", "for-each-ref", "--format=%(contents)", ref], text=True
+              ).strip()
           loader, = lock["loaders"]
           minecraft, = lock["mc_versions"]
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
