@@ -595,6 +595,17 @@
       "unitWorth": 780,
       "rarity": "RARE",
       "weightMult": 1.7143
+    },
+    "item_windswept_delights_mimosa_soup": {
+      "type": "item",
+      "content": "windswept_delights:mimosa_soup",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 155,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1707
     }
   }
 }
