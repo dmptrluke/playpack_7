@@ -8,8 +8,14 @@
     },
     "bad-wither-no-cookie": {
         "side": "CLIENT"
+    },
+    "fancymenu": {
+        "side": "CLIENT"
+    },
+    "extreme_sound_muffler": {
+        "side": "CLIENT"
     }
-},
+  },
   "overrides": [
     "config",
     "defaultconfigs",
