@@ -222,9 +222,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "farmersdelight:rice_panicle": {
-      "worth": 30,
+      "worth": 35,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Rice and straw are co-products of cutting or Create milling. 25 + 8 plus processing; no price premium for rice alone."
     },
     "farmersdelight:straw": {
       "worth": 8,
@@ -234,12 +234,12 @@
     "farmersdelight:organic_compost": {
       "worth": 80,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Dirt, straw, bones and bark/flesh; renewable byproducts, rich soil production input."
     },
     "farmersdelight:rich_soil": {
-      "worth": 120,
+      "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Organic compost plus time or Slice & Dice fertilizer; useful farm expansion but renewable."
     },
     "farmersdelight:horse_feed": {
       "worth": 60,
@@ -267,9 +267,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "culturaldelights:corn_kernels": {
-      "worth": 25,
+      "worth": 10,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Cutting a 30-worth cob gives 2.5 kernels on average plus straw. Cheap processing byproduct."
     },
     "culturaldelights:eggplant": {
       "worth": 35,
@@ -307,9 +307,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "rusticdelight:bell_pepper_seeds": {
-      "worth": 50,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Pepper slices can be crafted into seeds; crop access rarity separate from cost."
     },
     "rusticdelight:coffee_beans": {
       "worth": 45,
@@ -332,9 +332,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "neapolitan:strawberry_pips": {
-      "worth": 50,
+      "worth": 30,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One strawberry crafts to one pip; initial access useful but repeat production cheap."
     },
     "neapolitan:adzuki_beans": {
       "worth": 30,
@@ -357,9 +357,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "neapolitan:mint_sprout": {
-      "worth": 60,
+      "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One mint leaf crafts to one sprout; no premium above leaves."
     },
     "neapolitan:vanilla_pods": {
       "worth": 65,
@@ -392,9 +392,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "autumnity:foul_berry_pips": {
-      "worth": 60,
+      "worth": 35,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One foul berry crafts to one pip; no premium above berries."
     },
     "autumnity:sap_bottle": {
       "worth": 50,
@@ -589,7 +589,7 @@
     "farmersdelight:iron_knife": {
       "worth": 200,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One iron ingot plus stick and crafting/utility premium."
     },
     "culturaldelights:beef_burrito": {
       "worth": 160,
@@ -2102,9 +2102,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "minecraft:kelp": {
-      "worth": 15,
+      "worth": 5,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Very cheap renewable crop."
     },
     "upgrade_aquatic:thrasher_tooth": {
       "worth": 100,
@@ -2220,6 +2220,81 @@
       "worth": 160,
       "tier": "early",
       "rationale": "Provisional currency anchor; relative denomination ratios must be verified; reward only, not an objective."
+    },
+    "farmersdelight:tree_bark": {
+      "worth": 8,
+      "tier": "early",
+      "rationale": "Renewable co-product of stripping logs on cutting board."
+    },
+    "farmersdelight:rope": {
+      "worth": 5,
+      "tier": "early",
+      "rationale": "Two straw craft into four ropes; alternative yak hair route. Cheap processed crop."
+    },
+    "neapolitan:dried_vanilla_pods": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Vanilla pod processing; initial conservative value."
+    },
+    "rusticdelight:roasted_coffee_beans": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Coffee bean plus heat; agricultural processing, not prepared meal."
+    },
+    "mynethersdelight:letios_compost": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Soul soil/sand, bone meal, roots, rotten flesh and straw or roots; Nether crop infrastructure."
+    },
+    "create:tree_fertilizer": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Two flowers, coral and bone meal produce two fertilizer; initial coral scarcity adjustment."
+    },
+    "sliceanddice:sprinkler": {
+      "worth": 170,
+      "tier": "early",
+      "rationale": "Four copper sheets, iron bars and fluid pipe make three sprinklers; approximate 170 per output including processing."
+    },
+    "supplementaries:planter": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Seven bricks, bone meal and rich soil in compatibility recipe; conservative useful finished block."
+    },
+    "rusticdelight:dark_bell_pepper_seeds": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional crop variant; seed scarcity represented by rarity rather than high price."
+    },
+    "rusticdelight:pale_bell_pepper_seeds": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional crop variant; seed scarcity represented by rarity rather than high price."
+    },
+    "minecraft:bone_meal": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Cheap renewable agricultural input; used for compost and fertilizer."
+    },
+    "minecraft:cocoa_beans": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Renewable crop; minor vanilla supplement."
+    },
+    "minecraft:nether_wart": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable but initially Nether access; minor vanilla supplement."
+    },
+    "farmersdelight:brown_mushroom_colony": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Renewable mushroom farming access; block candidate requires runtime item validation."
+    },
+    "farmersdelight:red_mushroom_colony": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Renewable mushroom farming access; block candidate requires runtime item validation."
     }
   }
 }
