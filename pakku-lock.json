@@ -3676,40 +3676,39 @@
             ]
         },
         {
-            "pakku_id": "ka5BEeqUMjj3vrgC",
+            "pakku_id": "w46Tzs7J3TrebNP4",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
-                "modrinth": "etched"
+                "curseforge": "re-etched"
             },
             "name": {
-                "modrinth": "Etched"
+                "curseforge": "Re-Etched"
             },
             "id": {
-                "modrinth": "zi3Fnfmc"
+                "curseforge": "1740768"
             },
             "files": [
                 {
-                    "type": "modrinth",
-                    "file_name": "etched-3.0.4.jar",
+                    "type": "curseforge",
+                    "file_name": "re-etched-4.3.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
                     "loaders": [
-                        "forge",
-                        "neoforge"
+                        "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/zi3Fnfmc/versions/k1G15lhE/etched-3.0.4.jar",
-                    "id": "k1G15lhE",
-                    "parent_id": "zi3Fnfmc",
+                    "url": "https://edge.forgecdn.net/files/9596/887/re-etched-4.3.1.jar",
+                    "id": "9596887",
+                    "parent_id": "1740768",
                     "hashes": {
-                        "sha512": "8025690b553805941f5b05acbecd3c0c73a48f679dc3f554a1952d2c97da359068e434c5cfdc1e3a58f1780656251a4a7938cba7cab68bf18cf13632167c684b",
-                        "sha1": "6400697aa955f12542e314a3318fa9b428dbe037"
+                        "sha1": "781369a6ad82d37897c67e5393638af61098f8ba",
+                        "md5": "c8fbc5b844be99bdf7d80f3bc2a51503"
                     },
                     "required_dependencies": [],
-                    "size": 611145,
-                    "date_published": "2026-02-28T13:50:49.506673Z"
+                    "size": 1601658,
+                    "date_published": "2026-11-13T18:46:17.487Z"
                 }
             ]
         },

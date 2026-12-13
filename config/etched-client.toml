@@ -5,3 +5,6 @@
 	#Always plays tracks in stereo even when in-world
 	"Force Stereo" = false
 
+[Radio]
+	#Allows radio URLs to access private network addresses. Enable only for trusted servers.
+	"Allow Private Network Stations" = false
