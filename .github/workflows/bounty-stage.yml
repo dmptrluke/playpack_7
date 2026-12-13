@@ -1,0 +1,77 @@
+name: Stage production bounty configuration
+
+on:
+  push:
+    branches:
+      - work/bountiful-v2
+    paths:
+      - '.github/workflows/bounty-stage.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/work/bountiful-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v6
+        with:
+          name: bounty-catalogue
+          run-id: 49153069863
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/catalogue
+      - name: Verify and stage production configuration
+        run: |
+          python3 scripts/test-bounty-workbench.py
+          python3 scripts/bounty-workbench.py build scripts/bounties "$RUNNER_TEMP/production" --evidence "$RUNNER_TEMP/catalogue/evidence" --require-all
+          python3 - "$RUNNER_TEMP/production" <<'PY'
+          import json, sys
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          names = {"pp7_" + p for p in ("farmer", "chef", "artisan", "adventurer", "naturalist")}
+          decrees = {p.stem: json.loads(p.read_text()) for p in (root / "bounty_decrees").glob("*.json")}
+          pools = {p.stem: json.loads(p.read_text()) for p in (root / "bounty_pools").glob("*.json")}
+          assert set(decrees) == names
+          assert set(pools) == {n + s for n in names for s in ("_objs", "_rews")} | {"pp7_shared_rews"}
+          for name, decree in decrees.items():
+              assert decree["replace"] and decree["objectives"] == [name + "_objs"]
+              assert decree["rewards"] == [name + "_rews", "pp7_shared_rews"]
+          # Drop exclusions against inactive rewards. This cannot change eligibility
+          # in the five active pools, and keeps the shipped configuration clean.
+          rewards = {entry["content"] for n, pool in pools.items() if n.endswith("_rews") for entry in pool["content"].values()}
+          objects = {entry["content"] for n, pool in pools.items() if n.endswith("_objs") for entry in pool["content"].values()}
+          active = rewards | objects
+          removed = 0
+          for n, pool in pools.items():
+              assert pool["replace"] and pool["content"]
+              for entry in pool["content"].values():
+                  if "forbids" in entry:
+                      old = entry["forbids"]
+                      new = [f for f in old if f["type"] != "item" or f["content"] in active]
+                      removed += len(old) - len(new)
+                      if new:
+                          entry["forbids"] = new
+                      else:
+                          del entry["forbids"]
+              (root / "bounty_pools" / (n + ".json")).write_text(json.dumps(pool, indent=2, ensure_ascii=False) + "\n")
+          print("Pruned", removed, "inactive literal exclusion references")
+          print("Production counts:", {n: len(p["content"]) for n, p in pools.items()})
+          assert sum(len(p["content"]) for n,p in pools.items() if n.endswith("_objs")) == 232
+          assert sum(len(p["content"]) for n,p in pools.items() if n.endswith("_rews")) == 282
+          settings = json.loads((root / "bountiful.json").read_text())
+          assert settings["dataPackExclusions"] == ["bounty_pools/.+", "bounty_decrees/.+"]
+          assert settings["objectiveModifier"] == -20 and settings["maxNumRewards"] == 1
+          PY
+          rm -rf config/bountiful
+          cp -r "$RUNNER_TEMP/production" config/bountiful
+          git add -A config/bountiful
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Stage five production bounty professions"
+          git push origin HEAD:refs/heads/work/bountiful-v2
