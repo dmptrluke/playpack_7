@@ -2161,9 +2161,9 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "upgrade_aquatic:driftwood": {
-      "worth": 35,
+      "worth": 15,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Crafting yields three driftwood; cheap renewable wood-related resource."
     },
     "upgrade_aquatic:river_sapling": {
       "worth": 120,
@@ -2208,7 +2208,7 @@
     "minecraft:kelp": {
       "worth": 5,
       "tier": "early",
-      "rationale": "Very cheap renewable crop."
+      "rationale": "Renewable aquatic vegetation."
     },
     "upgrade_aquatic:thrasher_tooth": {
       "worth": 140,
@@ -3453,6 +3453,441 @@
       "worth": 60,
       "tier": "early",
       "rationale": "Ocean guardian drop; renewable."
+    },
+    "atmospheric:aspen_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "atmospheric:grimwood_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "atmospheric:kousa_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "atmospheric:laurel_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "atmospheric:morado_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "atmospheric:rosewood_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "atmospheric:yucca_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log, anchored to four plank-equivalent building materials; initial exploration required."
+    },
+    "environmental:willow_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "environmental:pine_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "environmental:wisteria_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "windswept:chestnut_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "windswept:holly_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "windswept:pine_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "autumnity:maple_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "upgrade_aquatic:river_log": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Renewable regional log; four plank-equivalent materials."
+    },
+    "atmospheric:green_aspen_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Regional planting stock; novelty premium, not industrial output valuation."
+    },
+    "atmospheric:dry_laurel_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Regional planting stock; novelty premium, not industrial output valuation."
+    },
+    "atmospheric:snowy_bamboo_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Regional planting stock; novelty premium, not industrial output valuation."
+    },
+    "environmental:pink_wisteria_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Regional planting stock; novelty premium."
+    },
+    "environmental:white_wisteria_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Regional planting stock; novelty premium."
+    },
+    "windswept:flowering_acacia_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Regional planting stock; novelty premium."
+    },
+    "quark:blue_blossom_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Blossom Trees enabled in pack; renewable ornamental planting stock."
+    },
+    "quark:lavender_blossom_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Blossom Trees enabled in pack; renewable ornamental planting stock."
+    },
+    "quark:orange_blossom_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Blossom Trees enabled in pack; renewable ornamental planting stock."
+    },
+    "quark:red_blossom_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Blossom Trees enabled in pack; renewable ornamental planting stock."
+    },
+    "quark:yellow_blossom_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Blossom Trees enabled in pack; renewable ornamental planting stock."
+    },
+    "atmospheric:passion_vine": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Eight vines unpack from one coil; renewable plant."
+    },
+    "atmospheric:yucca_flower": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional ornamental vegetation; modest foraging value."
+    },
+    "atmospheric:yellow_blossoms": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional ornamental vegetation; modest foraging value."
+    },
+    "environmental:bluebell": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Biome placements enabled by PlayPack wildlife integration; renewable decorative vegetation."
+    },
+    "environmental:violet": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Biome placements enabled by PlayPack wildlife integration; renewable decorative vegetation."
+    },
+    "environmental:tasselflower": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Biome placements enabled by PlayPack wildlife integration; renewable decorative vegetation."
+    },
+    "environmental:cup_lichen": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Biome placements enabled by PlayPack wildlife integration; renewable decorative vegetation."
+    },
+    "environmental:red_lotus_flower": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Ornamental flora; regional acquisition premium."
+    },
+    "environmental:white_lotus_flower": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Ornamental flora; regional acquisition premium."
+    },
+    "environmental:pink_hibiscus": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Ornamental flora; regional acquisition premium."
+    },
+    "environmental:purple_hibiscus": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Ornamental flora; regional acquisition premium."
+    },
+    "environmental:orange_hibiscus": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Ornamental flora; regional acquisition premium."
+    },
+    "environmental:cattail_sprout": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Planting stock, distinct from harvested cattail fluff."
+    },
+    "environmental:pinecone": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional forest resource, separate from Windswept pinecone."
+    },
+    "windswept:pinecone": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Renewable forest resource; nine unpack from block."
+    },
+    "windswept:moss_campion": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional flowers; several have PlayPack wildlife placed-feature integration."
+    },
+    "windswept:bluebells": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional flowers; several have PlayPack wildlife placed-feature integration."
+    },
+    "windswept:red_rose": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional flowers; several have PlayPack wildlife placed-feature integration."
+    },
+    "windswept:white_rose": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional flowers; several have PlayPack wildlife placed-feature integration."
+    },
+    "windswept:yellow_rose": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional flowers; several have PlayPack wildlife placed-feature integration."
+    },
+    "windswept:lions_tail": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Regional flowers; several have PlayPack wildlife placed-feature integration."
+    },
+    "windswept:dry_moss_block": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Low-value renewable landscape material."
+    },
+    "upgrade_aquatic:pickerelweed": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional shoreline vegetation; PlayPack adds worldgen placements for these families."
+    },
+    "upgrade_aquatic:flowering_rush": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional shoreline vegetation; PlayPack adds worldgen placements for these families."
+    },
+    "upgrade_aquatic:pink_searocket": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional shoreline vegetation; PlayPack adds worldgen placements for these families."
+    },
+    "upgrade_aquatic:white_searocket": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Regional shoreline vegetation; PlayPack adds worldgen placements for these families."
+    },
+    "upgrade_aquatic:acan_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:branch_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:chrome_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:finger_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:moss_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:petal_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:pillow_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:rock_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:silk_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:star_coral": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Ornamental living coral; keep waterlogged when placed, acquisition via exploration."
+    },
+    "upgrade_aquatic:perch_bucket": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Rare live aquatic animal reward; literal bucket item, not spawn egg; runtime default data must be tested."
+    },
+    "atmospheric:tetra_bucket": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Rare live aquatic animal reward; runtime default data must be tested."
+    },
+    "environmental:koi_bucket": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Rare live aquatic animal reward; distinct from Critters and Companions koi; runtime default data must be tested."
+    },
+    "crittersandcompanions:koi_fish_bucket": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Live aquatic animal reward; custom pack spawn rules verified; runtime default bucket data must be tested."
+    },
+    "crittersandcompanions:sea_bunny_bucket": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Live aquatic animal reward; custom pack spawn rules verified; runtime default bucket data must be tested."
+    },
+    "crittersandcompanions:dumbo_octopus_bucket": {
+      "worth": 550,
+      "tier": "early",
+      "rationale": "Live aquatic animal reward; less common ocean spawn in pack; runtime default bucket data must be tested."
+    },
+    "crittersandcompanions:snail_slime_bottle": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Noncombat-themed wildlife resource; actual acquisition frequency provisional."
+    },
+    "crittersandcompanions:silk_cocoon": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Wildlife resource reward; acquisition rate provisional."
+    },
+    "crittersandcompanions:clam": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Aquatic resource reward; acquisition frequency provisional."
+    },
+    "atmospheric:arid_sand": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Regional sand; renewable milling route from sandstone."
+    },
+    "atmospheric:red_arid_sand": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Regional sand; renewable milling route from sandstone."
+    },
+    "quark:permafrost": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Enabled Quark regional geology; inexpensive bulk resource."
+    },
+    "quark:shale": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Enabled Quark regional geology; inexpensive bulk resource."
+    },
+    "create:limestone": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Decorative geology, excludes ore-bearing decorative stones."
+    },
+    "create:scoria": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Decorative geology, excludes ore-bearing decorative stones."
+    },
+    "minecraft:calcite": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Geological resource; no ore reward."
+    },
+    "minecraft:moss_block": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Renewable landscape material."
+    },
+    "minecraft:glow_lichen": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Renewable plant-like decorative material."
+    },
+    "minecraft:brown_mushroom": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Renewable fungi; ordinary forage."
+    },
+    "minecraft:red_mushroom": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Renewable fungi; ordinary forage."
+    },
+    "minecraft:spore_blossom": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Quark renewable spore blossoms enabled; decorative plant."
+    },
+    "minecraft:lead": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Two leads per four string and slimeball; habitat tool."
+    },
+    "minecraft:sea_pickle": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Renewable aquatic vegetation."
+    },
+    "minecraft:clay_ball": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Common clay resource; renewable routes."
+    },
+    "minecraft:snow_block": {
+      "worth": 5,
+      "tier": "early",
+      "rationale": "Renewable snow; inexpensive construction material."
     }
   }
 }

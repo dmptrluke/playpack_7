@@ -609,14 +609,6 @@
       "rarity": "UNCOMMON"
     },
     {
-      "id": "thermal:rubberwood_sapling",
-      "amount": [
-        1,
-        3
-      ],
-      "rarity": "RARE"
-    },
-    {
       "id": "mynethersdelight:letios_compost",
       "amount": [
         2,
