@@ -25,8 +25,12 @@ jobs:
           persist-credentials: false
       - name: Simulator self-tests
         run: node scripts/simulate-bounties.mjs --self-test
+      - name: Workbench tests
+        run: python3 scripts/test-bounty-workbench.py
       - name: Collect locked recipe evidence
         run: python3 scripts/collect-bounty-recipes.py --cache "$RUNNER_TEMP/mods" --output "$RUNNER_TEMP/catalogue"
+      - name: Build profession evidence index
+        run: python3 scripts/bounty-workbench.py index "$RUNNER_TEMP/catalogue" "$RUNNER_TEMP/catalogue/evidence"
       - name: Simulate current configuration against locked JAR
         if: always()
         run: |
