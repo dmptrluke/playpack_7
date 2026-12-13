@@ -7,6 +7,7 @@ import json
 import re
 import time
 import urllib.request
+from urllib.parse import quote, urlsplit, urlunsplit
 from collections import Counter
 from pathlib import Path
 from zipfile import ZipFile
@@ -45,7 +46,9 @@ def download(file, cache):
     tmp = path.with_suffix(".part")
     for attempt in range(3):
         try:
-            request = urllib.request.Request(file["url"], headers={"User-Agent": "PlayPack7-recipe-audit/1.0"})
+            url = urlsplit(file["url"])
+            encoded = urlunsplit(url._replace(path=quote(url.path, safe="/%:@!request = urllib.request.Request(file["url"], headers={"User-Agent": "PlayPack7-recipe-audit/1.0"})\'()*+,;=")))
+            request = urllib.request.Request(encoded, headers={"User-Agent": "PlayPack7-recipe-audit/1.0"})
             with urllib.request.urlopen(request, timeout=60) as response, tmp.open("wb") as stream:
                 while chunk := response.read(1024 * 1024):
                     stream.write(chunk)
@@ -85,7 +88,7 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     lock = json.loads(Path("pakku-lock.json").read_text())
     files = [f for p in lock["projects"] if p["type"] == "MOD" for f in p["files"]]
-    records, tags, names, errors, sources = [], [], [], [], []
+    records, tags, names, errors, sources, disabled = [], [], [], [], [], []
 
     def obtain(file):
         if args.local_only and not (args.cache / file["file_name"]).is_file():
@@ -120,9 +123,14 @@ def main():
                     for name in jar.namelist():
                         if DATA.fullmatch(name) or LANG.fullmatch(name):
                             try:
-                                ingest(name, json.loads(jar.read(name)), path.name)
+                                raw = jar.read(name)
+                                if not raw.strip() and DATA.fullmatch(name) and "/recipes/" in name:
+                                    disabled.append({"source": path.name, "path": name, "reason": "empty recipe resource; no recipe JSON"})
+                                    continue
+                                ingest(name, json.loads(raw), path.name)
                             except (ValueError, TypeError) as exc:
-                                errors.append({"source": path.name, "path": name, "error": str(exc)})
+                                errors.append({"source": path.name, "path": name, "error": str(exc),
+                                               "preview": raw[:160].decode("utf-8", errors="replace")})
                 sources.append(path.name)
             except Exception as exc:
                 errors.append({"source": f["file_name"], "error": str(exc)})
@@ -160,7 +168,9 @@ def main():
     summary = {"locked_mods": len(files), "verified_jars": len(sources), "recipes": len(records),
                "item_tags": len(tags), "translation_candidates": len(names), "pack_overrides": len(overrides),
                "recipe_types": dict(Counter(r["data"].get("type", "unknown") for r in records)),
-               "verified_sources": sorted(sources), "errors": sorted(errors, key=lambda e: (e["source"], e.get("path", "")))}
+               "verified_sources": sorted(sources),
+               "empty_recipe_resources": sorted(disabled, key=lambda e: (e["source"], e["path"])),
+               "errors": sorted(errors, key=lambda e: (e["source"], e.get("path", "")))}
     save("summary.json", summary)
     print(json.dumps({k: v for k, v in summary.items() if k not in {"verified_sources", "recipe_types"}}, indent=2))
     print("Focused recipe evidence:")
