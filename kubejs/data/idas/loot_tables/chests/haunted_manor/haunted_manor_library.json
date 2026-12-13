@@ -1,0 +1,344 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"\u00a7lEntry #1: The Meeting\n\\\"},\r\n                {\\\"text\\\":\\\"I just met an amazing woman! She\u2019s beautiful, in her bright red obi.\\\"},\r\n                {\\\"text\\\":\\\"Plus, hearing about the wonderful scenes she\u2019s seen has inspired me to learn the skills I need to explore. I\u2019d love to visit her home someday.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Haunted Manor\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Mysterious Journal #1",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"\u00a7lEntry #2: Remodeling\n\\\"},\r\n                {\\\"text\\\":\\\"It\u2019s been a few weeks now, and things are going swimmingly. Can\u2019t be happier! She gets along well with all of my servants.\\\"}\r\n              ]\",\r\n              \"[\r\n                {\\\"text\\\":\\\"My cat\u2019s still a little bit scared of her, but he\u2019s always been timid. My love has even asked for a room to remodel! I can\u2019t wait to see what she does with it.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Haunted Manor\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Mysterious Journal #1",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"\u00a7lEntry #3: The Screaming\n\\\"},\r\n                {\\\"text\\\":\\\"It's been a few days now, but the screaming won\u2019t stop.\\\"}\r\n              ]\",\r\n              \"[\r\n                {\\\"text\\\":\\\"I don\u2019t want to go down and see what\u2019s happening. I don\u2019t want to know. She says everything is alright. I\u2019ll trust her.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Haunted Manor\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Mysterious Journal #3",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"\u00a7lEntry #4: I'm Sorry\n\\\"},\r\n                {\\\"text\\\":\\\"I\u2019m sorry, I\u2019m sorry, I\u2019m sorry. I let a monster into our house. Delivered my own men to it on a silver platter.\\\"}\r\n              ]\",\r\n              \"[\r\n                {\\\"text\\\":\\\"It gave me a gift the other day. Dennis\u2019s head, wrapped in a present. I had to swallow my own vomit.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Haunted Manor\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Mysterious Journal #4",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"\u00a7lEntry #5: Trapped\n\\\"},\r\n                {\\\"text\\\":\\\"I told it to follow me to the basement. That more of my servants were there. I don\u2019t know why it listened. I don\u2019t know why it followed me. But I caught it. I trapped it.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Haunted Manor\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Mysterious Journal #5",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"\u00a7lEntry #6: The End\n\\\"},\r\n                {\\\"text\\\":\\\"I\u2019ve had to dig so many graves over the past week. With each one, I feel like there is one more soul dragging at my back.\\\"}\r\n              ]\",\r\n              \"[\r\n                {\\\"text\\\":\\\"I can\u2019t sleep these days. And sometimes, I swear I can see her face, it\u2019s beautiful and monstrous face through my window. I\u2019m sure she\u2019s cursing me, from her own hell. Don\u2019t worry. I\u2019ll join soon.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Haunted Manor\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Mysterious Journal #6",
+              "add": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 10
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 550,
+          "name": "minecraft:book",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 550,
+          "name": "minecraft:paper",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 7
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:compass",
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1500,
+          "name": "minecraft:book",
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": 20
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 500,
+          "name": "minecraft:book",
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": 30,
+              "treasure": true
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:antique_ink",
+          "weight": 975,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "atmospheric:grimwood_bookshelf",
+          "weight": 325
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:candle_holder_black",
+          "weight": 650
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 1950
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 1
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 2000
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 200,
+          "name": "minecraft:writable_book",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 1
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "create:crafting_blueprint",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "minecraft:painting",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 1
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "quark:abacus",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 1
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:hourglass",
+          "weight": 858
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:globe_sepia",
+          "weight": 571
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:urn",
+          "weight": 571
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "irons_spellbooks:arcane_essence",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_spellbooks:common_ink",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

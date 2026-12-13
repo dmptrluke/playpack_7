@@ -1,0 +1,227 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 5.0,
+        "max": 7.0
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create:andesite_alloy",
+          "weight": 600,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 4.0
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:shaft",
+          "weight": 600,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 5.0
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:cogwheel",
+          "weight": 500,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 3.0
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:large_cogwheel",
+          "weight": 350,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 2.0
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:andesite_casing",
+          "weight": 450,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 3.0
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:whisk",
+          "weight": 500
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:mechanical_saw",
+          "weight": 200
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:millstone",
+          "weight": 200
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:hand_crank",
+          "weight": 300
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:wrench",
+          "weight": 400
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:clipboard",
+          "weight": 500
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 400,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Kinetic Basics\",author:\"Orin Vale\",pages:['{\"text\":\"Start simple: shafts, cogwheels, casing, and a hand crank if all else fails.\"}','{\"text\":\"Do not chase fancy metal before learning the humble machine. A millstone used well earns more than a complicated contraption built poorly.\"}','{\"text\":\"If it spins and screams, slow it down. If it spins and works, pretend you meant it that way.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:iron_sheet",
+          "weight": 682,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tconstruct:grout",
+          "weight": 682,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tconstruct:seared_bricks",
+          "weight": 682,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thermal:tin_gear",
+          "weight": 454,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.05
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create:mechanical_press",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "create:mechanical_mixer",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thermal:machine_pulverizer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mekanism:enrichment_chamber",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tconstruct:seared_melter",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

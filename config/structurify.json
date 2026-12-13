@@ -1,0 +1,740 @@
+{
+  "config_version": "2.0.43",
+  "general": {
+    "prevent_structure_overlap": true,
+    "overlap_padding": 0,
+    "enable_global_spacing_and_separation_modifier": false,
+    "global_spacing_and_separation_modifier": 1.0
+  },
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "ae2:meteorite",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "atmospheric:village_scrubland",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "betterdeserttemples:desert_temple",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "betterfortresses:fortress",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "betterjungletemples:jungle_temple",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "betterstrongholds:stronghold",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "formationsnether:large_house",
+      "is_disabled": true
+    },
+    {
+      "name": "formationsnether:ore_shard",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "friendsandfoes:illusioner_training_grounds",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:abandoned_vineyard",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:apothecary_abode",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:ars_nouveau/archmages_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "idas:bazaar",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "MANUAL",
+      "flatness_check_max_height_difference": 40
+    },
+    {
+      "name": "idas:bearclaw_inn",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:beekeepers_house",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:botanist",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:brickhouse",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:castle",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "MANUAL",
+      "flatness_check_max_height_difference": 40
+    },
+    {
+      "name": "idas:collectors_museum",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "idas:desert_pyramid",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "idas:enchantingtower",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:farmhouse",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:haunted_manor",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "idas:iceandfire/dread_citadel",
+      "is_disabled": true
+    },
+    {
+      "name": "idas:iceandfire/sirens_cove",
+      "is_disabled": true
+    },
+    {
+      "name": "idas:mason_house",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:pillager_fortress",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "MANUAL",
+      "flatness_check_max_height_difference": 40
+    },
+    {
+      "name": "idas:redhorn_guild",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:ruined_church",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:ruined_fort",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:tinkers_citadel",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "MANUAL",
+      "flatness_check_max_height_difference": 48
+    },
+    {
+      "name": "idas:tinkers_workshop",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "idas:tree_of_wisdom",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2
+    },
+    {
+      "name": "idas:treetop_tavern",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:tudor_pub",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:wacky_wares",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "idas:windswept_shrine",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2
+    },
+    {
+      "name": "idas:wizard_tower",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "irons_spellbooks:ancient_battleground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:catacombs",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:citadel",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:evoker_fort",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:ice_spider_den",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:impaled_icebreaker",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:mangrove_hut",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:mountain_tower",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:pyromancer_tower",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ancient_city",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:bastion_remnant",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:buried_treasure",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:end_city",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:fortress",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:mansion",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 2
+    },
+    {
+      "name": "minecraft:nether_fossil",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:pillager_outpost",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "minecraft:stronghold",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:village_desert",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "minecraft:village_plains",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "minecraft:village_savanna",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "minecraft:village_snowy",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "minecraft:village_taiga",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "supplementaries:way_sign",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "tconstruct:blood_island",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "tconstruct:clay_island",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "tconstruct:earth_slime_island",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "tconstruct:end_slime_island",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "tconstruct:ocean_skyslime_island",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "tconstruct:sky_slime_island",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:fortified_desert_village",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "terralith:fortified_village",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    },
+    {
+      "name": "terralith:rubble_desert",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:rubble_forest",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:rubble_jungle",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:rubble_mesa",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:rubble_mountain",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:rubble_taiga",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "windswept:pine_totem",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "windswept:snowy_pine_totem",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "windswept:village_frozen",
+      "override_global_overlap_padding": true,
+      "overlap_padding": 1
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "ae2:meteorite",
+      "frequency": 0.7,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "betterdungeons:small_nether_dungeons",
+      "spacing": 25,
+      "separation": 16,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "formationsnether:common",
+      "spacing": 16,
+      "separation": 6,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "formationsnether:large_house": 0
+      }
+    },
+    {
+      "name": "formationsnether:ore_shards",
+      "spacing": 13,
+      "separation": 3,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "formationsnether:rare",
+      "spacing": 30,
+      "separation": 20,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "friendsandfoes:citadel",
+      "spacing": 25,
+      "separation": 12,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "friendsandfoes:iceologer_cabin",
+      "spacing": 46,
+      "separation": 12,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "friendsandfoes:illusioner_shack",
+      "spacing": 46,
+      "separation": 12,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "friendsandfoes:illusioner_training_grounds",
+      "spacing": 57,
+      "separation": 14,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "idas:idas_nether",
+      "spacing": 55,
+      "separation": 31,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "idas:idas_ocean",
+      "spacing": 39,
+      "separation": 32,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "idas:iceandfire/sirens_cove": 0
+      }
+    },
+    {
+      "name": "idas:idas_rare",
+      "frequency": 1,
+      "structure_weights": {
+        "idas:ars_nouveau/archmages_tower": 0,
+        "idas:iceandfire/dread_citadel": 0
+      }
+    },
+    {
+      "name": "idas:idas_small",
+      "spacing": 27,
+      "separation": 21,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "idas:idas_small_nether",
+      "spacing": 35,
+      "separation": 29,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "idas:idas_underground",
+      "spacing": 31,
+      "separation": 19,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "idas:idas_underground_rare",
+      "spacing": 65,
+      "separation": 43,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "incendium:greater_structures",
+      "spacing": 37,
+      "separation": 20,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "incendium:lesser_structures",
+      "spacing": 22,
+      "separation": 13,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "irons_spellbooks:mangrove_hut",
+      "spacing": 32,
+      "separation": 23,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:astral_hideaway",
+      "spacing": 50,
+      "separation": 30,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:astral_meteorite",
+      "spacing": 42,
+      "separation": 25,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:ender_spire",
+      "spacing": 50,
+      "separation": 30,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:enderbloom_grove",
+      "spacing": 42,
+      "separation": 25,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:enderkeep_courtyard",
+      "spacing": 50,
+      "separation": 40,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:enderpin_spikes",
+      "spacing": 22,
+      "separation": 14,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:enderskog",
+      "spacing": 50,
+      "separation": 30,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:enderwatch_tower",
+      "spacing": 60,
+      "separation": 24,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:endscraps",
+      "spacing": 42,
+      "separation": 25,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:manuscript_shrine",
+      "spacing": 50,
+      "separation": 30,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship",
+      "spacing": 122,
+      "separation": 24,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_basic",
+      "spacing": 126,
+      "separation": 94,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_crashed",
+      "spacing": 119,
+      "separation": 73,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_crashed_2",
+      "spacing": 114,
+      "separation": 76,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_crashed_deepslate",
+      "spacing": 125,
+      "separation": 82,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_deepslate",
+      "spacing": 139,
+      "separation": 103,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_deepslate_2",
+      "spacing": 130,
+      "separation": 73,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mega_ship_deepslate_3",
+      "spacing": 133,
+      "separation": 82,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:monolith",
+      "spacing": 70,
+      "separation": 40,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:mythic_garden",
+      "spacing": 42,
+      "separation": 34,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:phantom_citadel",
+      "spacing": 70,
+      "separation": 40,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:placid_prairie",
+      "spacing": 42,
+      "separation": 25,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:ruined_pillar",
+      "spacing": 17,
+      "separation": 12,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "mes:starlight_voyager",
+      "spacing": 70,
+      "separation": 40,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:nether_fossils",
+      "spacing": 3,
+      "separation": 2,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:ocean_ruins",
+      "spacing": 22,
+      "separation": 9,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:ruined_portals",
+      "spacing": 46,
+      "separation": 17,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:shipwrecks",
+      "spacing": 27,
+      "separation": 4,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "minecraft:villages",
+      "spacing": 38,
+      "separation": 9,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "terralith:mage",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:rare_village",
+      "spacing": 57,
+      "separation": 22,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "terralith:regular",
+      "spacing": 35,
+      "separation": 19,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "terralith:rubble",
+      "spacing": 22,
+      "separation": 15,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "terralith:underground",
+      "spacing": 12,
+      "separation": 3,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "windswept:chestnut_weathered_house",
+      "spacing": 32,
+      "separation": 9,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "windswept:frozen_villages",
+      "spacing": 31,
+      "separation": 9,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "windswept:grove_weathered_house",
+      "spacing": 28,
+      "separation": 7,
+      "override_global_spacing_and_separation_modifier": true
+    }
+  ],
+  "structure_template_pools": []
+}

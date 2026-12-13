@@ -1,0 +1,235 @@
+{
+  "content": {
+    "pp7_exposure_black_and_white_film": {
+      "type": "item",
+      "content": "exposure:black_and_white_film",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "exposure:black_and_white_film"
+        }
+      ]
+    },
+    "pp7_exposure_color_film": {
+      "type": "item",
+      "content": "exposure:color_film",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "exposure:color_film"
+        }
+      ]
+    },
+    "pp7_farmersdelight_beef_stew": {
+      "type": "item",
+      "content": "farmersdelight:beef_stew",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 320,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:beef_stew"
+        }
+      ]
+    },
+    "pp7_farmersdelight_barbecue_stick": {
+      "type": "item",
+      "content": "farmersdelight:barbecue_stick",
+      "amount": {
+        "min": 4,
+        "max": 10
+      },
+      "unitWorth": 200,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:barbecue_stick"
+        }
+      ]
+    },
+    "pp7_farmersdelight_melon_juice": {
+      "type": "item",
+      "content": "farmersdelight:melon_juice",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 140,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:melon_juice"
+        }
+      ]
+    },
+    "pp7_supplementaries_rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 90,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:string"
+        },
+        {
+          "type": "item",
+          "content": "supplementaries:flax"
+        },
+        {
+          "type": "item",
+          "content": "supplementaries:rope"
+        }
+      ]
+    },
+    "pp7_farmersdelight_safety_net": {
+      "type": "item",
+      "content": "farmersdelight:safety_net",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 280,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:canvas"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:safety_net"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:straw"
+        }
+      ]
+    },
+    "pp7_minecraft_golden_carrot": {
+      "type": "item",
+      "content": "minecraft:golden_carrot",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 350,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:gold_nugget"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:golden_carrot"
+        }
+      ]
+    },
+    "pp7_minecraft_ender_pearl": {
+      "type": "item",
+      "content": "minecraft:ender_pearl",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 600,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:ender_pearl"
+        }
+      ]
+    },
+    "pp7_minecraft_firework_rocket": {
+      "type": "item",
+      "content": "minecraft:firework_rocket",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 150,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:firework_rocket"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:gunpowder"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:paper"
+        }
+      ]
+    },
+    "pp7_minecraft_emerald": {
+      "type": "item",
+      "content": "minecraft:emerald",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1000,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:emerald"
+        }
+      ]
+    },
+    "pp7_exposure_camera": {
+      "type": "item",
+      "content": "exposure:camera",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3200,
+      "rarity": "RARE",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "exposure:camera"
+        }
+      ]
+    },
+    "pp7_naturescompass_naturescompass": {
+      "type": "item",
+      "content": "naturescompass:naturescompass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2600,
+      "rarity": "RARE",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "naturescompass:naturescompass"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "content": {
+    "pp7_minecraft_bricks": {
+      "type": "item",
+      "content": "minecraft:bricks",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 65
+    },
+    "pp7_minecraft_terracotta": {
+      "type": "item",
+      "content": "minecraft:terracotta",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 45
+    },
+    "pp7_minecraft_glass": {
+      "type": "item",
+      "content": "minecraft:glass",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 35
+    },
+    "pp7_minecraft_calcite": {
+      "type": "item",
+      "content": "minecraft:calcite",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 45
+    },
+    "pp7_minecraft_quartz_block": {
+      "type": "item",
+      "content": "minecraft:quartz_block",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 180
+    },
+    "pp7_minecraft_smooth_stone": {
+      "type": "item",
+      "content": "minecraft:smooth_stone",
+      "amount": {
+        "min": 16,
+        "max": 64
+      },
+      "unitWorth": 25
+    },
+    "pp7_minecraft_lantern": {
+      "type": "item",
+      "content": "minecraft:lantern",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 180
+    },
+    "pp7_minecraft_chain": {
+      "type": "item",
+      "content": "minecraft:chain",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 240
+    },
+    "pp7_minecraft_oak_planks": {
+      "type": "item",
+      "content": "minecraft:oak_planks",
+      "amount": {
+        "min": 24,
+        "max": 64
+      },
+      "unitWorth": 25
+    },
+    "pp7_create_cut_andesite": {
+      "type": "item",
+      "content": "create:cut_andesite",
+      "amount": {
+        "min": 16,
+        "max": 64
+      },
+      "unitWorth": 30
+    },
+    "pp7_supplementaries_rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 60
+    },
+    "pp7_farmersdelight_canvas": {
+      "type": "item",
+      "content": "farmersdelight:canvas",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 110
+    },
+    "pp7_tconstruct_seared_bricks": {
+      "type": "item",
+      "content": "tconstruct:seared_bricks",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 180
+    },
+    "pp7_minecraft_bookshelf": {
+      "type": "item",
+      "content": "minecraft:bookshelf",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 250
+    }
+  }
+}

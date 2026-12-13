@@ -1,0 +1,21 @@
+{
+  "name": "PlayPack 7",
+  "version": "0.60.0",
+  "description": "More integration tweaks",
+  "projects": {
+    "yeetus-experimentus": {
+        "side": "CLIENT"
+    },
+    "bad-wither-no-cookie": {
+        "side": "CLIENT"
+    }
+},
+  "overrides": [
+    "config",
+    "defaultconfigs",
+    "kubejs"
+  ],
+  "client_overrides": [],
+  "server_overrides": [],
+  "export_server_side_projects_to_client": true
+}

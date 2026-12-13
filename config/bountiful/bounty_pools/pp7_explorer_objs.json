@@ -1,0 +1,170 @@
+{
+  "content": {
+    "pp7_minecraft_rotten_flesh": {
+      "type": "item",
+      "content": "minecraft:rotten_flesh",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 25
+    },
+    "pp7_minecraft_spider_eye": {
+      "type": "item",
+      "content": "minecraft:spider_eye",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 50
+    },
+    "pp7_minecraft_bone": {
+      "type": "item",
+      "content": "minecraft:bone",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 40
+    },
+    "pp7_minecraft_gunpowder": {
+      "type": "item",
+      "content": "minecraft:gunpowder",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 55
+    },
+    "pp7_minecraft_prismarine_shard": {
+      "type": "item",
+      "content": "minecraft:prismarine_shard",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_minecraft_nautilus_shell": {
+      "type": "item",
+      "content": "minecraft:nautilus_shell",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_minecraft_echo_shard": {
+      "type": "item",
+      "content": "minecraft:echo_shard",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1100,
+      "rarity": "RARE"
+    },
+    "pp7_minecraft_ghast_tear": {
+      "type": "item",
+      "content": "minecraft:ghast_tear",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 550,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_minecraft_slime_ball": {
+      "type": "item",
+      "content": "minecraft:slime_ball",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 65
+    },
+    "pp7_minecraft_amethyst_shard": {
+      "type": "item",
+      "content": "minecraft:amethyst_shard",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 45
+    },
+    "pp7_minecraft_husk": {
+      "type": "entity",
+      "content": "minecraft:husk",
+      "amount": {
+        "min": 3,
+        "max": 16
+      },
+      "unitWorth": 180,
+      "timeMult": 1.5
+    },
+    "pp7_minecraft_stray": {
+      "type": "entity",
+      "content": "minecraft:stray",
+      "amount": {
+        "min": 3,
+        "max": 16
+      },
+      "unitWorth": 200,
+      "rarity": "UNCOMMON",
+      "timeMult": 1.5
+    },
+    "pp7_minecraft_pillager": {
+      "type": "entity",
+      "content": "minecraft:pillager",
+      "amount": {
+        "min": 3,
+        "max": 16
+      },
+      "unitWorth": 200,
+      "timeMult": 1.5
+    },
+    "pp7_minecraft_blaze": {
+      "type": "entity",
+      "content": "minecraft:blaze",
+      "amount": {
+        "min": 3,
+        "max": 16
+      },
+      "unitWorth": 220,
+      "rarity": "UNCOMMON",
+      "timeMult": 1.5
+    },
+    "pp7_minecraft_drowned": {
+      "type": "entity",
+      "content": "minecraft:drowned",
+      "amount": {
+        "min": 3,
+        "max": 16
+      },
+      "unitWorth": 160,
+      "timeMult": 1.5
+    },
+    "pp7_minecraft_phantom": {
+      "type": "entity",
+      "content": "minecraft:phantom",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 180,
+      "rarity": "UNCOMMON",
+      "timeMult": 1.5
+    },
+    "pp7_irons_spellbooks_arcane_essence": {
+      "type": "item",
+      "content": "irons_spellbooks:arcane_essence",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 100
+    }
+  }
+}

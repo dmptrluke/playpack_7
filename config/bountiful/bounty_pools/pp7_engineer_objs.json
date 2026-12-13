@@ -1,0 +1,152 @@
+{
+  "content": {
+    "pp7_create_andesite_alloy": {
+      "type": "item",
+      "content": "create:andesite_alloy",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 90
+    },
+    "pp7_create_cogwheel": {
+      "type": "item",
+      "content": "create:cogwheel",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 65
+    },
+    "pp7_create_large_cogwheel": {
+      "type": "item",
+      "content": "create:large_cogwheel",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 100
+    },
+    "pp7_create_shaft": {
+      "type": "item",
+      "content": "create:shaft",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 35
+    },
+    "pp7_create_iron_sheet": {
+      "type": "item",
+      "content": "create:iron_sheet",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 250
+    },
+    "pp7_create_copper_sheet": {
+      "type": "item",
+      "content": "create:copper_sheet",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 115
+    },
+    "pp7_create_brass_sheet": {
+      "type": "item",
+      "content": "create:brass_sheet",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 300,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_create_electron_tube": {
+      "type": "item",
+      "content": "create:electron_tube",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 300,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_create_whisk": {
+      "type": "item",
+      "content": "create:whisk",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_mekanism_alloy_infused": {
+      "type": "item",
+      "content": "mekanism:alloy_infused",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 230,
+      "rarity": "UNCOMMON"
+    },
+    "pp7_thermal_cured_rubber": {
+      "type": "item",
+      "content": "thermal:cured_rubber",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 70
+    },
+    "pp7_ae2_quartz_fiber": {
+      "type": "item",
+      "content": "ae2:quartz_fiber",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 110
+    },
+    "pp7_tconstruct_grout": {
+      "type": "item",
+      "content": "tconstruct:grout",
+      "amount": {
+        "min": 16,
+        "max": 64
+      },
+      "unitWorth": 40
+    },
+    "pp7_minecraft_redstone": {
+      "type": "item",
+      "content": "minecraft:redstone",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 70
+    },
+    "pp7_minecraft_glass": {
+      "type": "item",
+      "content": "minecraft:glass",
+      "amount": {
+        "min": 12,
+        "max": 64
+      },
+      "unitWorth": 35
+    },
+    "pp7_minecraft_quartz": {
+      "type": "item",
+      "content": "minecraft:quartz",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 80
+    }
+  }
+}

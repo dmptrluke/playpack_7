@@ -1,0 +1,142 @@
+{
+  "content": {
+    "pp7_farmersdelight_hamburger": {
+      "type": "item",
+      "content": "farmersdelight:hamburger",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 280,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:hamburger"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:minced_beef"
+        }
+      ]
+    },
+    "pp7_farmersdelight_bacon_sandwich": {
+      "type": "item",
+      "content": "farmersdelight:bacon_sandwich",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 260,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:bacon"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:bacon_sandwich"
+        }
+      ]
+    },
+    "pp7_farmersdelight_chicken_sandwich": {
+      "type": "item",
+      "content": "farmersdelight:chicken_sandwich",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 240,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:chicken_cuts"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:chicken_sandwich"
+        }
+      ]
+    },
+    "pp7_farmersdelight_stuffed_potato": {
+      "type": "item",
+      "content": "farmersdelight:stuffed_potato",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 240,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:stuffed_potato"
+        }
+      ]
+    },
+    "pp7_farmersdelight_apple_pie": {
+      "type": "item",
+      "content": "farmersdelight:apple_pie",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 850,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:apple_pie"
+        }
+      ]
+    },
+    "pp7_farmersdelight_chocolate_pie": {
+      "type": "item",
+      "content": "farmersdelight:chocolate_pie",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:chocolate_pie"
+        }
+      ]
+    },
+    "pp7_farmersdelight_cooked_rice": {
+      "type": "item",
+      "content": "farmersdelight:cooked_rice",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 110,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cooked_rice"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:rice"
+        }
+      ]
+    },
+    "pp7_farmersdelight_melon_juice": {
+      "type": "item",
+      "content": "farmersdelight:melon_juice",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 140,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:melon_juice"
+        }
+      ]
+    }
+  }
+}

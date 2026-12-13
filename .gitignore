@@ -1,0 +1,17 @@
+# Downloaded content and local development state
+.env
+/mods/
+/shaderpacks/
+/resourcepacks/
+/build/
+/logs/
+/crash-reports/
+/saves/
+/screenshots/
+pakku.jar
+/options.txt
+/servers.dat
+/.pakku/*
+!/.pakku/overrides/
+!/.pakku/client-overrides/
+!/.pakku/server-overrides/

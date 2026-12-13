@@ -1,0 +1,436 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 1
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"The airspeed velocity of an unladen swallow \\\"},\r\n                {\\\"text\\\":\\\"is roughly 20.1 miles per hour.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 1",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"The entwives are at\\\"},\r\n                {\\\"text\\\":\\\" your mom's house.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 2",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"The key to understanding Tenet \\\"},\r\n                {\\\"text\\\":\\\"is to watch it inverted.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 3",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"Craisin will stop drying cranberries when \\\"},\r\n                {\\\"text\\\":\\\"he hits 1 million subs on YouTube.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 4",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"Hermitcraft Season 89 will be the last.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 5",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"If you squint hard enoguh \\\"},\r\n                {\\\"text\\\":\\\"everything looks the same.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 6",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"McDonalds chicken nuggets \\\"},\r\n                {\\\"text\\\":\\\"are made of hamsters.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 7",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"You will die at age \\\"},\r\n                {\\\"text\\\":\\\"\u00a7k999\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 8",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"Next year twitter will be renamed to \\\"},\r\n                {\\\"text\\\":\\\"\u00a7kZ\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 9",
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "set_nbt",
+              "tag": "{\r\n          pages:[\r\n              \"[\r\n                \\\"\\\",\r\n                {\\\"text\\\":\\\"Eating cheetos with chopsticks \\\"},\r\n                {\\\"text\\\":\\\"prevents cheesy hands.\\\"}\r\n              ]\"\r\n            ],\r\n            title:Journal,\r\n            author:Unknown,\r\n            display:{Lore:[\"Found in the Tree of Wisdom\"]}\r\n            }"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Wisdom 10",
+              "add": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "minecraft:golden_apple",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "minecraft:gunpowder",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "minecraft:apple",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "minecraft:glowstone_dust",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "quark:moss_paste",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "minecraft:brown_mushroom",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "minecraft:red_mushroom",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "minecraft:warped_fungus",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "minecraft:crimson_fungus",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "minecraft:string",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "minecraft:nether_wart",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "quark:green_corundum_cluster",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 100,
+          "name": "quark:ancient_fruit",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 18,
+          "name": "minecraft:slime_ball",
+          "functions": [
+            {
+              "function": "minecraft:limit_count",
+              "limit": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "environmental:truffle",
+          "weight": 144,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "environmental:purple_wisteria_sapling",
+          "weight": 48
+        },
+        {
+          "type": "minecraft:item",
+          "name": "autumnity:maple_sapling",
+          "weight": 48
+        },
+        {
+          "type": "minecraft:item",
+          "name": "neapolitan:mint_leaves",
+          "weight": 144,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "windswept:chestnuts",
+          "weight": 143,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "atmospheric:currant_seedling",
+          "weight": 47
+        }
+      ]
+    }
+  ]
+}
