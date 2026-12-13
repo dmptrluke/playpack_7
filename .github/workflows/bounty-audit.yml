@@ -6,6 +6,7 @@ on:
       - work/bountiful-v2
     paths:
       - 'scripts/bount*'
+      - 'scripts/bounties/**'
       - 'scripts/collect-bounty-recipes.py'
       - 'scripts/simulate-bounties.mjs'
       - 'config/bountiful/**'
