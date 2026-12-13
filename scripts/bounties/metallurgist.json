@@ -1,0 +1,1201 @@
+{
+  "objectives": [
+    {
+      "id": "create:zinc_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "create:crushed_raw_zinc",
+        "createaddition:zinc_sheet"
+      ]
+    },
+    {
+      "id": "thermal:tin_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:tin_dust",
+        "thermal:tin_gear",
+        "thermal:tin_plate"
+      ]
+    },
+    {
+      "id": "thermal:lead_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "thermal:lead_dust",
+        "thermal:lead_gear",
+        "thermal:lead_plate"
+      ]
+    },
+    {
+      "id": "thermal:nickel_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:nickel_dust",
+        "thermal:nickel_gear",
+        "thermal:nickel_plate"
+      ]
+    },
+    {
+      "id": "thermal:silver_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:silver_dust",
+        "thermal:silver_gear",
+        "thermal:silver_plate"
+      ]
+    },
+    {
+      "id": "mekanism:ingot_osmium",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "mekanism:dust_osmium"
+      ]
+    },
+    {
+      "id": "create:crushed_raw_iron",
+      "amount": [
+        1,
+        32
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:iron_sheet",
+        "createaddition:iron_rod",
+        "createaddition:iron_wire",
+        "mekanism:dust_iron",
+        "minecraft:iron_ingot",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate"
+      ]
+    },
+    {
+      "id": "create:crushed_raw_copper",
+      "amount": [
+        1,
+        40
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:copper_sheet",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate"
+      ]
+    },
+    {
+      "id": "create:crushed_raw_gold",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:golden_sheet",
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "createaddition:gold_rod",
+        "createaddition:gold_wire",
+        "mekanism:dust_gold",
+        "minecraft:gold_ingot",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate"
+      ]
+    },
+    {
+      "id": "create:crushed_raw_zinc",
+      "amount": [
+        1,
+        32
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:zinc_ingot",
+        "createaddition:zinc_sheet"
+      ]
+    },
+    {
+      "id": "create:iron_sheet",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "createaddition:iron_rod",
+        "createaddition:iron_wire",
+        "mekanism:dust_iron",
+        "minecraft:iron_ingot",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate"
+      ]
+    },
+    {
+      "id": "create:copper_sheet",
+      "amount": [
+        1,
+        32
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate"
+      ]
+    },
+    {
+      "id": "create:brass_sheet",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:brass_ingot",
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "create:crushed_raw_zinc",
+        "create:zinc_ingot",
+        "createaddition:brass_rod",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "createaddition:zinc_sheet",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot"
+      ]
+    },
+    {
+      "id": "create:golden_sheet",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_gold",
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "createaddition:gold_rod",
+        "createaddition:gold_wire",
+        "mekanism:dust_gold",
+        "minecraft:gold_ingot",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate"
+      ]
+    },
+    {
+      "id": "thermal:tin_dust",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:tin_gear",
+        "thermal:tin_ingot",
+        "thermal:tin_plate"
+      ]
+    },
+    {
+      "id": "thermal:lead_dust",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "thermal:lead_gear",
+        "thermal:lead_ingot",
+        "thermal:lead_plate"
+      ]
+    },
+    {
+      "id": "thermal:nickel_dust",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:nickel_gear",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate"
+      ]
+    },
+    {
+      "id": "thermal:silver_dust",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:silver_gear",
+        "thermal:silver_ingot",
+        "thermal:silver_plate"
+      ]
+    },
+    {
+      "id": "thermal:bronze_gear",
+      "amount": [
+        1,
+        6
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:tin_dust",
+        "thermal:tin_gear",
+        "thermal:tin_ingot",
+        "thermal:tin_plate"
+      ]
+    },
+    {
+      "id": "thermal:tin_plate",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:tin_dust",
+        "thermal:tin_gear",
+        "thermal:tin_ingot"
+      ]
+    },
+    {
+      "id": "thermal:lead_plate",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "thermal:lead_dust",
+        "thermal:lead_gear",
+        "thermal:lead_ingot"
+      ]
+    },
+    {
+      "id": "mekanism:dust_osmium",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "mekanism:ingot_osmium"
+      ]
+    },
+    {
+      "id": "mekanism:dust_iron",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "create:iron_sheet",
+        "createaddition:iron_rod",
+        "createaddition:iron_wire",
+        "minecraft:iron_ingot",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate"
+      ]
+    },
+    {
+      "id": "mekanism:dust_copper",
+      "amount": [
+        1,
+        32
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate"
+      ]
+    },
+    {
+      "id": "mekanism:dust_gold",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_gold",
+        "create:golden_sheet",
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "createaddition:gold_rod",
+        "createaddition:gold_wire",
+        "minecraft:gold_ingot",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate"
+      ]
+    },
+    {
+      "id": "createaddition:copper_wire",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate"
+      ]
+    },
+    {
+      "id": "createaddition:iron_wire",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "create:iron_sheet",
+        "createaddition:iron_rod",
+        "mekanism:dust_iron",
+        "minecraft:iron_ingot",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate"
+      ]
+    },
+    {
+      "id": "createaddition:copper_rod",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate"
+      ]
+    },
+    {
+      "id": "createaddition:iron_rod",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.6522,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "create:iron_sheet",
+        "createaddition:iron_wire",
+        "mekanism:dust_iron",
+        "minecraft:iron_ingot",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate"
+      ]
+    },
+    {
+      "id": "create:brass_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.0833,
+      "forbids": [
+        "create:brass_sheet",
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "create:crushed_raw_zinc",
+        "create:zinc_ingot",
+        "createaddition:brass_rod",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "createaddition:zinc_sheet",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot"
+      ]
+    },
+    {
+      "id": "thermal:bronze_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.0833,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_plate",
+        "thermal:tin_dust",
+        "thermal:tin_gear",
+        "thermal:tin_ingot",
+        "thermal:tin_plate"
+      ]
+    },
+    {
+      "id": "thermal:constantan_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 2.0833,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "minecraft:copper_ingot",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_plate",
+        "thermal:nickel_dust",
+        "thermal:nickel_gear",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate"
+      ]
+    },
+    {
+      "id": "thermal:invar_ingot",
+      "amount": [
+        1,
+        20
+      ],
+      "weight": 2.0833,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "create:iron_sheet",
+        "createaddition:iron_rod",
+        "createaddition:iron_wire",
+        "mekanism:dust_iron",
+        "minecraft:iron_ingot",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_plate",
+        "thermal:nickel_dust",
+        "thermal:nickel_gear",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate"
+      ]
+    },
+    {
+      "id": "thermal:electrum_ingot",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 2.0833,
+      "forbids": [
+        "create:crushed_raw_gold",
+        "create:golden_sheet",
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "createaddition:gold_rod",
+        "createaddition:gold_wire",
+        "mekanism:dust_gold",
+        "minecraft:gold_ingot",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_plate",
+        "thermal:silver_dust",
+        "thermal:silver_gear",
+        "thermal:silver_ingot",
+        "thermal:silver_plate"
+      ]
+    },
+    {
+      "id": "thermal:steel_ingot",
+      "amount": [
+        1,
+        20
+      ],
+      "weight": 2.0833,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "create:iron_sheet",
+        "createaddition:iron_rod",
+        "createaddition:iron_wire",
+        "mekanism:dust_iron",
+        "minecraft:iron_ingot",
+        "thermal:steel_dust",
+        "thermal:steel_gear",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "thermal:sulfur",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.5556,
+      "forbids": [
+        "mekanism:dust_sulfur"
+      ]
+    },
+    {
+      "id": "thermal:niter",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.5556
+    },
+    {
+      "id": "thermal:apatite",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.5556
+    },
+    {
+      "id": "thermal:cinnabar",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.5556
+    },
+    {
+      "id": "thermal:coal_coke",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.5556
+    },
+    {
+      "id": "mekanism:fluorite_gem",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.5556
+    },
+    {
+      "id": "tconstruct:seared_brick",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.5556,
+      "forbids": [
+        "tconstruct:grout"
+      ]
+    },
+    {
+      "id": "tconstruct:scorched_brick",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.5556
+    },
+    {
+      "id": "tconstruct:grout",
+      "amount": [
+        4,
+        40
+      ],
+      "weight": 0.5556,
+      "forbids": [
+        "tconstruct:seared_brick"
+      ]
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "amount": [
+        1,
+        24
+      ],
+      "weight": 0.8333,
+      "forbids": [
+        "create:crushed_raw_iron",
+        "create:iron_sheet",
+        "createaddition:iron_rod",
+        "createaddition:iron_wire",
+        "mekanism:dust_iron",
+        "thermal:invar_dust",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate"
+      ]
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "amount": [
+        1,
+        32
+      ],
+      "weight": 0.8333,
+      "forbids": [
+        "create:copper_sheet",
+        "create:crushed_raw_copper",
+        "createaddition:copper_rod",
+        "createaddition:copper_wire",
+        "mekanism:dust_copper",
+        "thermal:bronze_dust",
+        "thermal:bronze_gear",
+        "thermal:bronze_ingot",
+        "thermal:bronze_plate",
+        "thermal:constantan_dust",
+        "thermal:constantan_gear",
+        "thermal:constantan_ingot",
+        "thermal:constantan_plate"
+      ]
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "amount": [
+        1,
+        16
+      ],
+      "weight": 0.8333,
+      "forbids": [
+        "create:crushed_raw_gold",
+        "create:golden_sheet",
+        "createaddition:electrum_rod",
+        "createaddition:electrum_wire",
+        "createaddition:gold_rod",
+        "createaddition:gold_wire",
+        "mekanism:dust_gold",
+        "thermal:electrum_dust",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate"
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "id": "create:zinc_ingot",
+      "amount": [
+        3,
+        12
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "thermal:tin_ingot",
+      "amount": [
+        3,
+        12
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "thermal:lead_ingot",
+      "amount": [
+        3,
+        12
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "thermal:nickel_ingot",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "thermal:silver_ingot",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "mekanism:ingot_osmium",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "amount": [
+        3,
+        10
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 1.3333
+    },
+    {
+      "id": "create:brass_ingot",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 3
+    },
+    {
+      "id": "thermal:bronze_ingot",
+      "amount": [
+        6,
+        24
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 3
+    },
+    {
+      "id": "thermal:constantan_ingot",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 3
+    },
+    {
+      "id": "thermal:invar_ingot",
+      "amount": [
+        4,
+        16
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 3
+    },
+    {
+      "id": "thermal:electrum_ingot",
+      "amount": [
+        3,
+        12
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 3
+    },
+    {
+      "id": "thermal:steel_ingot",
+      "amount": [
+        4,
+        16
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 3
+    },
+    {
+      "id": "create:iron_sheet",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "create:copper_sheet",
+      "amount": [
+        6,
+        24
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "create:brass_sheet",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "create:golden_sheet",
+      "amount": [
+        3,
+        12
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "createaddition:zinc_sheet",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "createaddition:copper_wire",
+      "amount": [
+        8,
+        32
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "createaddition:iron_wire",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "createaddition:electrum_wire",
+      "amount": [
+        6,
+        24
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.4848
+    },
+    {
+      "id": "createaddition:copper_rod",
+      "amount": [
+        6,
+        24
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "createaddition:iron_rod",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:tin_plate",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:lead_plate",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:nickel_plate",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:bronze_plate",
+      "amount": [
+        6,
+        24
+      ],
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:invar_plate",
+      "amount": [
+        4,
+        16
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:electrum_plate",
+      "amount": [
+        4,
+        12
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:steel_plate",
+      "amount": [
+        4,
+        16
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:bronze_gear",
+      "amount": [
+        2,
+        6
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:invar_gear",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "RARE",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:electrum_gear",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "RARE",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:lead_gear",
+      "amount": [
+        2,
+        6
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.4848
+    },
+    {
+      "id": "thermal:sulfur",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.625
+    },
+    {
+      "id": "thermal:niter",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.625
+    },
+    {
+      "id": "thermal:cinnabar",
+      "amount": [
+        2,
+        8
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.625
+    },
+    {
+      "id": "thermal:apatite",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.625
+    },
+    {
+      "id": "thermal:coal_coke",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.625
+    },
+    {
+      "id": "thermal:ruby",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.625
+    },
+    {
+      "id": "thermal:sapphire",
+      "amount": [
+        2,
+        5
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.625
+    },
+    {
+      "id": "mekanism:fluorite_gem",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.625
+    },
+    {
+      "id": "tconstruct:seared_brick",
+      "amount": [
+        8,
+        32
+      ],
+      "weight": 0.625
+    },
+    {
+      "id": "tconstruct:scorched_brick",
+      "amount": [
+        8,
+        24
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.625
+    }
+  ]
+}

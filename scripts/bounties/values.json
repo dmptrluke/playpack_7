@@ -10,17 +10,17 @@
     "minecraft:iron_ingot": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Refined metal anchor; ore multiplication and farms need later review"
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "minecraft:copper_ingot": {
       "worth": 75,
       "tier": "early",
-      "rationale": "Abundant refined metal anchor"
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "minecraft:gold_ingot": {
       "worth": 250,
       "tier": "early",
-      "rationale": "Refined metal anchor; renewable via mob farms"
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "minecraft:redstone": {
       "worth": 100,
@@ -50,32 +50,32 @@
     "#forge:ingots/zinc": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional common metal anchor"
+      "rationale": "Valuation alias for create:zinc_ingot; not a literal reward ID."
     },
     "#forge:ingots/tin": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional common metal anchor"
+      "rationale": "Valuation alias for thermal:tin_ingot; not a literal reward ID."
     },
     "#forge:ingots/nickel": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional common metal anchor"
+      "rationale": "Valuation alias for thermal:nickel_ingot; not a literal reward ID."
     },
     "#forge:ingots/silver": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional common metal anchor"
+      "rationale": "Valuation alias for thermal:silver_ingot; not a literal reward ID."
     },
     "#forge:ingots/osmium": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional common metal anchor"
+      "rationale": "Valuation alias for mekanism:ingot_osmium; not a literal reward ID."
     },
     "#forge:ingots/steel": {
       "worth": 200,
       "tier": "mid",
-      "rationale": "Iron plus processing premium; validate cheapest steel routes"
+      "rationale": "Valuation alias for thermal:steel_ingot; not a literal reward ID."
     },
     "#forge:nuggets/iron": {
       "worth": 17,
@@ -90,17 +90,17 @@
     "#forge:plates/iron": {
       "worth": 155,
       "tier": "early",
-      "rationale": "Provisional one ingot plus processing"
+      "rationale": "Valuation alias for create:iron_sheet; not a literal reward ID."
     },
     "#forge:plates/copper": {
       "worth": 80,
       "tier": "early",
-      "rationale": "Provisional one ingot plus processing"
+      "rationale": "Valuation alias for create:copper_sheet; not a literal reward ID."
     },
     "#forge:plates/gold": {
       "worth": 255,
       "tier": "early",
-      "rationale": "Provisional one ingot plus processing"
+      "rationale": "Valuation alias for create:golden_sheet; not a literal reward ID."
     },
     "ae2:charged_certus_quartz_crystal": {
       "worth": 200,
@@ -164,19 +164,19 @@
     "#forge:ingots/bronze": {
       "worth": 90,
       "tier": "early",
-      "rationale": "(3 copper + 1 tin)/4 plus processing",
+      "rationale": "Valuation alias for thermal:bronze_ingot; not a literal reward ID.",
       "recipe": "thermal:machines/smelter/smelter_alloy_bronze"
     },
     "#forge:ingots/invar": {
       "worth": 165,
       "tier": "mid",
-      "rationale": "(2 iron + 1 nickel)/3 plus processing",
+      "rationale": "Valuation alias for thermal:invar_ingot; not a literal reward ID.",
       "recipe": "thermal:machines/smelter/smelter_alloy_invar"
     },
     "#forge:ingots/electrum": {
       "worth": 215,
       "tier": "mid",
-      "rationale": "(gold + silver)/2 plus processing",
+      "rationale": "Valuation alias for thermal:electrum_ingot; not a literal reward ID.",
       "recipe": "thermal:machines/smelter/smelter_alloy_electrum"
     },
     "mekanism:basic_universal_cable": {
@@ -838,17 +838,17 @@
     "create:iron_sheet": {
       "worth": 155,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "create:copper_sheet": {
       "worth": 80,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "create:brass_sheet": {
-      "worth": 170,
-      "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 105,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "create:brass_hand": {
       "worth": 240,
@@ -933,7 +933,8 @@
     "createaddition:copper_wire": {
       "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/copper_plate"
     },
     "createaddition:copper_spool": {
       "worth": 220,
@@ -943,17 +944,20 @@
     "createaddition:iron_wire": {
       "worth": 85,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/iron_plate"
     },
     "createaddition:iron_rod": {
       "worth": 80,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/iron_ingot"
     },
     "createaddition:copper_rod": {
       "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/copper_ingot"
     },
     "createaddition:connector": {
       "worth": 180,
@@ -1133,12 +1137,14 @@
     "tconstruct:grout": {
       "worth": 30,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two per clay ball, sand and gravel.",
+      "recipe": "tconstruct:smeltery/seared/grout"
     },
     "tconstruct:seared_brick": {
-      "worth": 45,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Molten grout yields 500mB seared stone; casting a brick uses 250mB. Two bricks per grout, not merely one via smelting.",
+      "recipe": "tconstruct:smeltery/casting/seared/brick_gold_cast"
     },
     "xnet:netcable": {
       "worth": 80,
@@ -1173,187 +1179,197 @@
     "create:zinc_ingot": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "create:brass_ingot": {
-      "worth": 160,
-      "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Batch alloy cost per ingot plus processing; input materials copper, zinc. Reversible alloys must not buy constituent metal forms.",
+      "recipe": "create:mixing/brass_ingot"
     },
     "create:golden_sheet": {
       "worth": 255,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "create:crushed_raw_iron": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Create crushing gives one crushed raw material; washing returns nine nuggets plus occasional byproduct."
     },
     "create:crushed_raw_copper": {
       "worth": 75,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Create crushing gives one crushed raw material; washing returns nine nuggets plus occasional byproduct."
     },
     "create:crushed_raw_gold": {
       "worth": 250,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Create crushing gives one crushed raw material; washing returns nine nuggets plus occasional byproduct."
     },
     "create:crushed_raw_zinc": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Create crushing gives one crushed raw material; washing returns nine nuggets plus occasional byproduct."
     },
     "thermal:tin_ingot": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "thermal:lead_ingot": {
       "worth": 110,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "thermal:nickel_ingot": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "thermal:silver_ingot": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "thermal:bronze_ingot": {
       "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Batch alloy cost per ingot plus processing; input materials copper, tin. Reversible alloys must not buy constituent metal forms.",
+      "recipe": "thermal:machines/smelter/smelter_alloy_bronze"
     },
     "thermal:invar_ingot": {
       "worth": 165,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Batch alloy cost per ingot plus processing; input materials iron, nickel. Reversible alloys must not buy constituent metal forms.",
+      "recipe": "thermal:machines/smelter/smelter_alloy_invar"
     },
     "thermal:electrum_ingot": {
       "worth": 215,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Batch alloy cost per ingot plus processing; input materials gold, silver. Reversible alloys must not buy constituent metal forms.",
+      "recipe": "thermal:machines/smelter/smelter_alloy_electrum"
     },
     "thermal:steel_ingot": {
       "worth": 200,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Batch alloy cost per ingot plus processing; input materials iron. Reversible alloys must not buy constituent metal forms.",
+      "recipe": "thermal:machines/smelter/smelter_alloy_steel"
     },
     "thermal:constantan_ingot": {
       "worth": 125,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Batch alloy cost per ingot plus processing; input materials copper, nickel. Reversible alloys must not buy constituent metal forms.",
+      "recipe": "thermal:machines/smelter/smelter_alloy_constantan"
     },
     "thermal:bronze_gear": {
       "worth": 380,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_bronze_ingot_to_gear"
     },
     "thermal:invar_gear": {
-      "worth": 690,
+      "worth": 680,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_invar_ingot_to_gear"
     },
     "thermal:electrum_gear": {
-      "worth": 890,
+      "worth": 880,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_electrum_ingot_to_gear"
     },
     "thermal:tin_dust": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "thermal:nickel_dust": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "thermal:silver_dust": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "thermal:lead_dust": {
       "worth": 110,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "thermal:bronze_plate": {
       "worth": 95,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "thermal:invar_plate": {
       "worth": 170,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "thermal:electrum_plate": {
       "worth": 220,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One ingot per sheet or plate; modest processing premium."
     },
     "thermal:ruby": {
       "worth": 220,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Gemstone anchor; review ore yields."
     },
     "thermal:sapphire": {
       "worth": 220,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Gemstone anchor; review ore yields."
     },
     "mekanism:ingot_osmium": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Refined material anchor; all equivalent forms priced consistently. Ore yields and renewable sources inform provisional anchor."
     },
     "mekanism:ingot_steel": {
       "worth": 200,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Equivalent material form; prefer thermal:steel_ingot under current unification assumptions."
     },
     "mekanism:dust_osmium": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "mekanism:dust_iron": {
       "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "mekanism:dust_gold": {
       "worth": 250,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "mekanism:dust_copper": {
       "worth": 75,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
     },
     "mekanism:dust_sulfur": {
-      "worth": 45,
+      "worth": 35,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Sulfur dust and crystallized sulfur interconvert."
     },
     "mekanism:fluorite_gem": {
       "worth": 60,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Industrial fluorite; common multi-drop ore."
     },
     "createaddition:electrum_wire": {
       "worth": 115,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/electrum_plate"
     },
     "supplementaries:ash": {
       "worth": 5,
@@ -2466,6 +2482,449 @@
       "worth": 20,
       "tier": "early",
       "rationale": "Provisional culinary value, accounting for batch yield, reusable containers and processing; review effective recipes and food effects."
+    },
+    "#forge:ingots/iron": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Valuation alias for minecraft:iron_ingot; not a literal reward ID."
+    },
+    "#forge:dusts/iron": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Valuation alias for mekanism:dust_iron; not a literal reward ID."
+    },
+    "#forge:rods/iron": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:iron_rod; not a literal reward ID."
+    },
+    "#forge:wires/iron": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:iron_wire; not a literal reward ID."
+    },
+    "#forge:ingots/copper": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Valuation alias for minecraft:copper_ingot; not a literal reward ID."
+    },
+    "#forge:dusts/copper": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Valuation alias for mekanism:dust_copper; not a literal reward ID."
+    },
+    "#forge:rods/copper": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:copper_rod; not a literal reward ID."
+    },
+    "#forge:wires/copper": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:copper_wire; not a literal reward ID."
+    },
+    "createaddition:gold_rod": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/gold_ingot"
+    },
+    "createaddition:gold_wire": {
+      "worth": 135,
+      "tier": "early",
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/gold_plate"
+    },
+    "#forge:ingots/gold": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Valuation alias for minecraft:gold_ingot; not a literal reward ID."
+    },
+    "#forge:dusts/gold": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Valuation alias for mekanism:dust_gold; not a literal reward ID."
+    },
+    "#forge:rods/gold": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:gold_rod; not a literal reward ID."
+    },
+    "#forge:wires/gold": {
+      "worth": 135,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:gold_wire; not a literal reward ID."
+    },
+    "createaddition:zinc_sheet": {
+      "worth": 105,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "#forge:plates/zinc": {
+      "worth": 105,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:zinc_sheet; not a literal reward ID."
+    },
+    "thermal:tin_plate": {
+      "worth": 105,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "thermal:tin_gear": {
+      "worth": 420,
+      "tier": "early",
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_tin_ingot_to_gear"
+    },
+    "#forge:dusts/tin": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:tin_dust; not a literal reward ID."
+    },
+    "#forge:plates/tin": {
+      "worth": 105,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:tin_plate; not a literal reward ID."
+    },
+    "#forge:gears/tin": {
+      "worth": 420,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:tin_gear; not a literal reward ID."
+    },
+    "thermal:lead_plate": {
+      "worth": 115,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "thermal:lead_gear": {
+      "worth": 460,
+      "tier": "early",
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_lead_ingot_to_gear"
+    },
+    "#forge:ingots/lead": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:lead_ingot; not a literal reward ID."
+    },
+    "#forge:dusts/lead": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:lead_dust; not a literal reward ID."
+    },
+    "#forge:plates/lead": {
+      "worth": 115,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:lead_plate; not a literal reward ID."
+    },
+    "#forge:gears/lead": {
+      "worth": 460,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:lead_gear; not a literal reward ID."
+    },
+    "thermal:nickel_plate": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "thermal:nickel_gear": {
+      "worth": 620,
+      "tier": "early",
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_nickel_ingot_to_gear"
+    },
+    "#forge:dusts/nickel": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:nickel_dust; not a literal reward ID."
+    },
+    "#forge:plates/nickel": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:nickel_plate; not a literal reward ID."
+    },
+    "#forge:gears/nickel": {
+      "worth": 620,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:nickel_gear; not a literal reward ID."
+    },
+    "thermal:silver_plate": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "thermal:silver_gear": {
+      "worth": 620,
+      "tier": "early",
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_silver_ingot_to_gear"
+    },
+    "#forge:dusts/silver": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:silver_dust; not a literal reward ID."
+    },
+    "#forge:plates/silver": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:silver_plate; not a literal reward ID."
+    },
+    "#forge:gears/silver": {
+      "worth": 620,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:silver_gear; not a literal reward ID."
+    },
+    "#forge:dusts/osmium": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Valuation alias for mekanism:dust_osmium; not a literal reward ID."
+    },
+    "createaddition:brass_rod": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/brass_ingot"
+    },
+    "#forge:ingots/brass": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Valuation alias for create:brass_ingot; not a literal reward ID."
+    },
+    "#forge:plates/brass": {
+      "worth": 105,
+      "tier": "early",
+      "rationale": "Valuation alias for create:brass_sheet; not a literal reward ID."
+    },
+    "#forge:rods/brass": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Valuation alias for createaddition:brass_rod; not a literal reward ID."
+    },
+    "thermal:bronze_dust": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
+    },
+    "#forge:dusts/bronze": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:bronze_dust; not a literal reward ID."
+    },
+    "#forge:plates/bronze": {
+      "worth": 95,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:bronze_plate; not a literal reward ID."
+    },
+    "#forge:gears/bronze": {
+      "worth": 380,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:bronze_gear; not a literal reward ID."
+    },
+    "thermal:constantan_dust": {
+      "worth": 125,
+      "tier": "early",
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
+    },
+    "thermal:constantan_plate": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "thermal:constantan_gear": {
+      "worth": 520,
+      "tier": "early",
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_constantan_ingot_to_gear"
+    },
+    "#forge:ingots/constantan": {
+      "worth": 125,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:constantan_ingot; not a literal reward ID."
+    },
+    "#forge:dusts/constantan": {
+      "worth": 125,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:constantan_dust; not a literal reward ID."
+    },
+    "#forge:plates/constantan": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:constantan_plate; not a literal reward ID."
+    },
+    "#forge:gears/constantan": {
+      "worth": 520,
+      "tier": "early",
+      "rationale": "Valuation alias for thermal:constantan_gear; not a literal reward ID."
+    },
+    "thermal:invar_dust": {
+      "worth": 165,
+      "tier": "mid",
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
+    },
+    "#forge:dusts/invar": {
+      "worth": 165,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:invar_dust; not a literal reward ID."
+    },
+    "#forge:plates/invar": {
+      "worth": 170,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:invar_plate; not a literal reward ID."
+    },
+    "#forge:gears/invar": {
+      "worth": 680,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:invar_gear; not a literal reward ID."
+    },
+    "thermal:electrum_dust": {
+      "worth": 215,
+      "tier": "mid",
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
+    },
+    "createaddition:electrum_rod": {
+      "worth": 115,
+      "tier": "mid",
+      "rationale": "Rolling yields two items from one input.",
+      "recipe": "createaddition:rolling/electrum_ingot"
+    },
+    "#forge:dusts/electrum": {
+      "worth": 215,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:electrum_dust; not a literal reward ID."
+    },
+    "#forge:plates/electrum": {
+      "worth": 220,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:electrum_plate; not a literal reward ID."
+    },
+    "#forge:gears/electrum": {
+      "worth": 880,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:electrum_gear; not a literal reward ID."
+    },
+    "#forge:rods/electrum": {
+      "worth": 115,
+      "tier": "mid",
+      "rationale": "Valuation alias for createaddition:electrum_rod; not a literal reward ID."
+    },
+    "#forge:wires/electrum": {
+      "worth": 115,
+      "tier": "mid",
+      "rationale": "Valuation alias for createaddition:electrum_wire; not a literal reward ID."
+    },
+    "thermal:steel_dust": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "One-to-one refined dust and ingot conversion; not an additional ore multiplier."
+    },
+    "thermal:steel_plate": {
+      "worth": 205,
+      "tier": "mid",
+      "rationale": "One ingot per sheet or plate; modest processing premium."
+    },
+    "thermal:steel_gear": {
+      "worth": 820,
+      "tier": "mid",
+      "rationale": "Four ingots per press gear; crafting adds iron nugget.",
+      "recipe": "thermal:machines/press/press_steel_ingot_to_gear"
+    },
+    "#forge:dusts/steel": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:steel_dust; not a literal reward ID."
+    },
+    "#forge:plates/steel": {
+      "worth": 205,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:steel_plate; not a literal reward ID."
+    },
+    "#forge:gears/steel": {
+      "worth": 820,
+      "tier": "mid",
+      "rationale": "Valuation alias for thermal:steel_gear; not a literal reward ID."
+    },
+    "thermal:cinnabar": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Useful ore-processing flux; chance byproduct of gold processing; avoid generous bulk objectives."
+    },
+    "thermal:niter": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Common industrial mineral with several secondary production routes."
+    },
+    "thermal:sulfur": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Multiple plentiful processing routes, including coal and blaze rods; modest order sizes."
+    },
+    "thermal:apatite": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Fertilizer mineral; byproduct and mining routes."
+    },
+    "thermal:coal_coke": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Coal or bitumen pyrolysis produces coke plus recoverable byproducts.",
+      "recipe": "thermal:machines/pyrolyzer/pyrolyzer_coal"
+    },
+    "tconstruct:nether_grout": {
+      "worth": 60,
+      "tier": "mid",
+      "rationale": "Magma, soul soil or sand, gravel; two grout per standard recipe.",
+      "recipe": "tconstruct:smeltery/scorched/nether_grout"
+    },
+    "tconstruct:scorched_brick": {
+      "worth": 35,
+      "tier": "mid",
+      "rationale": "Molten nether grout yields 500mB; each brick uses 250mB; two per grout.",
+      "recipe": "tconstruct:smeltery/casting/scorched/brick_gold_cast"
+    },
+    "mekanism:dust_steel": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Equivalent material form; prefer thermal:steel_dust under current unification assumptions."
+    },
+    "mekanism:ingot_bronze": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Equivalent material form; prefer thermal:bronze_ingot under current unification assumptions."
+    },
+    "mekanism:ingot_tin": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Equivalent material form; prefer thermal:tin_ingot under current unification assumptions."
+    },
+    "mekanism:ingot_lead": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Equivalent material form; prefer thermal:lead_ingot under current unification assumptions."
+    },
+    "createaddition:electrum_ingot": {
+      "worth": 215,
+      "tier": "mid",
+      "rationale": "Equivalent material form; prefer thermal:electrum_ingot under current unification assumptions."
+    },
+    "createaddition:electrum_sheet": {
+      "worth": 220,
+      "tier": "mid",
+      "rationale": "Equivalent material form; prefer thermal:electrum_plate under current unification assumptions."
+    },
+    "thermal:iron_dust": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Equivalent material form; prefer mekanism:dust_iron under current unification assumptions."
+    },
+    "thermal:copper_dust": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Equivalent material form; prefer mekanism:dust_copper under current unification assumptions."
+    },
+    "thermal:gold_dust": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Equivalent material form; prefer mekanism:dust_gold under current unification assumptions."
     }
   }
 }
