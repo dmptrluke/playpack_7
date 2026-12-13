@@ -1,0 +1,2375 @@
+{
+  "objectives": [
+    {
+      "id": "clayworks:terracotta_bricks",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:terracotta",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "clayworks:white_terracotta_bricks",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "clayworks:red_terracotta_bricks",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "woodworks:oak_boards",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "woodworks:spruce_boards",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "atmospheric:aspen_boards",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "atmospheric:rosewood_boards",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "environmental:willow_boards",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "windswept:chestnut_boards",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:ash_bricks",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "supplementaries:ash",
+        "supplementaries:ash_brick",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:daub",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "farmersdelight:straw",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:gravel_bricks",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "quark:andesite_bricks",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "quark:calcite_bricks",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "buzzier_bees:honeycomb_bricks",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 1,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:ash_brick",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "supplementaries:ash",
+        "supplementaries:ash_bricks",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:rope",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "supplementaries:flax",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:soap",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:porkchop",
+        "supplementaries:ash",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:timber_frame",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "farmersdelight:canvas",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "farmersdelight:canvas_rug",
+        "farmersdelight:straw",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "rusticdelight:cotton_boll",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "farmersdelight:canvas_rug",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "farmersdelight:canvas",
+        "farmersdelight:straw",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "farmersdelight:tatami",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "farmersdelight:canvas",
+        "farmersdelight:straw",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "create:cardboard",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "quark:rope",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "labels:label",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "farmersdelight:oak_cabinet",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "farmersdelight:spruce_cabinet",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "valhelsia_furniture:oak_chair",
+      "amount": [
+        4,
+        24
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "valhelsia_furniture:spruce_table",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "valhelsia_furniture:oak_desk_drawer",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "valhelsia_furniture:cherry_chair",
+      "amount": [
+        4,
+        24
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "interiors:red_cushion",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "interiors:wall_mounted_table",
+      "amount": [
+        8,
+        64
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:item_shelf",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 1.11111,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:jar",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:glass",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:candle_holder",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:candle",
+        "minecraft:iron_ingot",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:blackboard",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:flower_box",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:sign_post_oak",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:sconce",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:iron_ingot",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "supplementaries:daub_frame",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "farmersdelight:straw",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "supplementaries:daub",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "quark:paper_lantern",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:paper",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "exposure:photograph_frame",
+      "amount": [
+        1,
+        12
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "create:red_seat",
+      "amount": [
+        2,
+        24
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "mcwbridges:rope_oak_bridge",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.90909,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "minecraft:brick",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.5,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "minecraft:glass",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.5,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "minecraft:terracotta",
+      "amount": [
+        4,
+        48
+      ],
+      "weight": 0.5,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "minecraft:paper",
+      "amount": [
+        4,
+        64
+      ],
+      "weight": 0.5,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "farmersdelight:tree_bark",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "minecraft:sugar_cane",
+        "rusticdelight:cotton_boll",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    },
+    {
+      "id": "minecraft:candle",
+      "amount": [
+        2,
+        32
+      ],
+      "weight": 0.5,
+      "forbids": [
+        "ae2:calculation_processor",
+        "ae2:logic_processor",
+        "create:mechanical_mixer",
+        "create:mechanical_press",
+        "create:precision_mechanism",
+        "createaddition:electrum_wire",
+        "mekanism:basic_control_circuit",
+        "mekanism:enrichment_chamber",
+        "mekanism:ingot_osmium",
+        "mekanism:metallurgic_infuser",
+        "mekanism:steel_casing",
+        "thermal:cinnabar",
+        "thermal:electrum_gear",
+        "thermal:electrum_ingot",
+        "thermal:electrum_plate",
+        "thermal:invar_gear",
+        "thermal:invar_ingot",
+        "thermal:invar_plate",
+        "thermal:machine_pulverizer",
+        "thermal:nickel_ingot",
+        "thermal:nickel_plate",
+        "thermal:ruby",
+        "thermal:sapphire",
+        "thermal:silver_ingot",
+        "thermal:steel_ingot",
+        "thermal:steel_plate"
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "id": "clayworks:terracotta_bricks",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "clayworks:blue_terracotta_bricks",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "clayworks:green_terracotta_bricks",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "clayworks:chiseled_terracotta_bricks",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "clayworks:chiseled_bricks",
+      "amount": [
+        12,
+        32
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "atmospheric:aspen_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "atmospheric:rosewood_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "atmospheric:yucca_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "atmospheric:morado_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "environmental:wisteria_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "environmental:willow_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "windswept:chestnut_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "windswept:holly_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "autumnity:maple_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "autumnity:snail_shell_bricks",
+      "amount": [
+        16,
+        48
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "upgrade_aquatic:driftwood_boards",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "upgrade_aquatic:coralstone",
+      "amount": [
+        12,
+        32
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.39216
+    },
+    {
+      "id": "upgrade_aquatic:tooth_bricks",
+      "amount": [
+        16,
+        48
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "quark:tuff_bricks",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "quark:framed_glass",
+      "amount": [
+        8,
+        24
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "buzzier_bees:honeycomb_tiles",
+      "amount": [
+        8,
+        32
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "bellsandwhistles:metro_panel",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "bellsandwhistles:metro_window",
+      "amount": [
+        8,
+        32
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "bellsandwhistles:station_platform",
+      "amount": [
+        16,
+        64
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "mcwbridges:balustrade_stone_bricks_bridge",
+      "amount": [
+        12,
+        48
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "mcwbridges:rope_oak_bridge",
+      "amount": [
+        12,
+        48
+      ],
+      "weight": 0.39216
+    },
+    {
+      "id": "valhelsia_furniture:oak_chair",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "valhelsia_furniture:oak_table",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "valhelsia_furniture:spruce_chair",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "valhelsia_furniture:cherry_table",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "valhelsia_furniture:spruce_desk_drawer",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "valhelsia_furniture:blue_upholstered_oak_chair",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "valhelsia_furniture:pink_curtain",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "interiors:red_cushion",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "interiors:blue_floor_chair",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "interiors:kelp_chair",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "interiors:wall_mounted_table",
+      "amount": [
+        8,
+        24
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "woodworks:cherry_bookshelf",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "woodworks:chiseled_spruce_bookshelf",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "farmersdelight:spruce_cabinet",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "create:blue_seat",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.66667
+    },
+    {
+      "id": "supplementaries:jar",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:candle_holder",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:blackboard",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:wind_vane",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:hourglass",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:globe",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:flower_box",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:notice_board",
+      "amount": [
+        1,
+        4
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:sconce",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:stone_lamp",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:pedestal",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:doormat",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "valhelsia_furniture:white_fabric_desk_lamp",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "buzzier_bees:honey_lamp",
+      "amount": [
+        2,
+        6
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.75472
+    },
+    {
+      "id": "exposure:glass_photograph_frame",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.75472
+    },
+    {
+      "id": "exposure:album",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.75472
+    },
+    {
+      "id": "supplementaries:soap",
+      "amount": [
+        6,
+        24
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "supplementaries:sack",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "supplementaries:lunch_basket",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "storagedrawers:oak_full_drawers_1",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "storagedrawers:oak_full_drawers_2",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "storagedrawers:oak_full_drawers_4",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "create:brown_toolbox",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.73684
+    },
+    {
+      "id": "labels:label",
+      "amount": [
+        8,
+        32
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "farmersdelight:canvas",
+      "amount": [
+        4,
+        16
+      ],
+      "weight": 0.73684
+    },
+    {
+      "id": "supplementaries:rope",
+      "amount": [
+        8,
+        32
+      ],
+      "weight": 0.73684
+    }
+  ]
+}

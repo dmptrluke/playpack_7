@@ -1422,19 +1422,19 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "supplementaries:ash_brick": {
-      "worth": 25,
+      "worth": 6,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Smelt one renewable ash; also unpack four from ash bricks."
     },
     "supplementaries:soap": {
-      "worth": 60,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six from water, four ash and porkchop; bucket returned."
     },
     "supplementaries:rope": {
       "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three flax or string give three rope."
     },
     "supplementaries:sign_post": {
       "worth": 80,
@@ -1447,19 +1447,19 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "supplementaries:jar": {
-      "worth": 90,
+      "worth": 140,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five glass and two wooden slabs."
     },
     "supplementaries:candle_holder": {
-      "worth": 90,
+      "worth": 190,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One candle plus iron ingot."
     },
     "supplementaries:globe": {
       "worth": 500,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Loot-origin decorative item; color restored with soap, not ordinary crafting. Reward only."
     },
     "supplementaries:antique_ink": {
       "worth": 140,
@@ -1467,59 +1467,59 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "supplementaries:lunch_basket": {
-      "worth": 120,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five bamboo plus wool carpet."
     },
     "supplementaries:blackboard": {
-      "worth": 70,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two per three wooden slabs, three blackstone and white marking material."
     },
     "supplementaries:wind_vane": {
-      "worth": 150,
+      "worth": 570,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three iron, iron bars and redstone; decorative weather indicator."
     },
     "supplementaries:hourglass": {
-      "worth": 200,
+      "worth": 650,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two gold ingots and five glass; decorative timing utility."
     },
     "supplementaries:flower_box": {
-      "worth": 80,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five slabs and dirt yield two."
     },
     "farmersdelight:canvas": {
-      "worth": 60,
+      "worth": 35,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four straw; alternative cotton recipe is more costly."
     },
     "farmersdelight:canvas_rug": {
-      "worth": 80,
+      "worth": 18,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One canvas gives two; reversible."
     },
     "farmersdelight:tatami": {
       "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two canvas and two straw yield two."
     },
     "farmersdelight:oak_cabinet": {
-      "worth": 100,
+      "worth": 55,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six slabs and two trapdoors."
     },
     "quark:rope": {
-      "worth": 25,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six string give three rope."
     },
     "quark:paper_lantern": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six paper, two bamboo, one glowstone dust."
     },
     "quark:iron_rod": {
       "worth": 80,
@@ -1527,134 +1527,134 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "quark:sturdy_stone": {
-      "worth": 35,
+      "worth": 50,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Nine cobblestone; deliberately modest utility premium."
     },
     "clayworks:terracotta_bricks": {
-      "worth": 35,
+      "worth": 30,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One terracotta per brick block; chiseled via slabs/stonecutting."
     },
     "atmospheric:aspen_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "atmospheric:rosewood_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "atmospheric:yucca_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "atmospheric:morado_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "environmental:willow_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "environmental:wisteria_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "windswept:chestnut_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "windswept:holly_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "autumnity:snail_shell_bricks": {
-      "worth": 90,
+      "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Seven stone bricks and one shell piece yield eight."
     },
     "autumnity:maple_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "upgrade_aquatic:driftwood_boards": {
       "worth": 12,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "One plank equivalent; small regional material premium."
     },
     "upgrade_aquatic:coralstone": {
-      "worth": 50,
+      "worth": 45,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Seven stone bricks and one nautilus shell yield eight; shell scarcity premium."
     },
     "upgrade_aquatic:tooth_bricks": {
-      "worth": 85,
+      "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Seven stone bricks and one thrasher tooth yield eight."
     },
     "create:cardboard": {
-      "worth": 20,
+      "worth": 15,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Press renewable pulp; reversible storage block."
     },
     "exposure:photograph_frame": {
-      "worth": 80,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
-    },
-    "exposure:glass_photograph_frame": {
       "worth": 120,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Item frame, four sticks and four planks."
+    },
+    "exposure:glass_photograph_frame": {
+      "worth": 145,
+      "tier": "early",
+      "rationale": "Frame and four glass panes."
     },
     "exposure:album": {
-      "worth": 200,
+      "worth": 320,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Writable book and phantom membrane; niche utility."
     },
     "storagedrawers:oak_full_drawers_1": {
-      "worth": 180,
+      "worth": 120,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six planks plus chest."
     },
     "storagedrawers:oak_full_drawers_2": {
-      "worth": 180,
+      "worth": 90,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five planks and two chests yield two."
     },
     "storagedrawers:oak_full_drawers_4": {
-      "worth": 180,
+      "worth": 80,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five planks and four chests yield four."
     },
     "minecraft:brick": {
       "worth": 20,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Clay smelting and casting."
     },
     "minecraft:bricks": {
       "worth": 85,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four bricks; reversible in pack."
     },
     "minecraft:glass": {
       "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Common smelted construction material."
     },
     "minecraft:terracotta": {
       "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Common smelted construction material."
     },
     "friendsandfoes:barnacle_tooth": {
       "worth": 160,
@@ -3005,6 +3005,341 @@
       "worth": 100,
       "tier": "early",
       "rationale": "Use real colored cable item, not generic translation key; provisional value."
+    },
+    "woodworks:oak_boards": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Two matching slabs or saw one plank; inexpensive wood finish."
+    },
+    "woodworks:spruce_boards": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Two matching slabs or saw one plank; inexpensive wood finish."
+    },
+    "woodworks:cherry_boards": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Two matching slabs or saw one plank; inexpensive wood finish."
+    },
+    "woodworks:dark_oak_boards": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Two matching slabs or saw one plank; inexpensive wood finish."
+    },
+    "woodworks:acacia_boards": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Two matching slabs or saw one plank; inexpensive wood finish."
+    },
+    "woodworks:birch_boards": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Two matching slabs or saw one plank; inexpensive wood finish."
+    },
+    "clayworks:white_terracotta_bricks": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "One terracotta per brick block; chiseled via slabs/stonecutting."
+    },
+    "clayworks:red_terracotta_bricks": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "One terracotta per brick block; chiseled via slabs/stonecutting."
+    },
+    "clayworks:blue_terracotta_bricks": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "One terracotta per brick block; chiseled via slabs/stonecutting."
+    },
+    "clayworks:green_terracotta_bricks": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "One terracotta per brick block; chiseled via slabs/stonecutting."
+    },
+    "clayworks:chiseled_terracotta_bricks": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "One terracotta per brick block; chiseled via slabs/stonecutting."
+    },
+    "clayworks:chiseled_bricks": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "One brick block equivalent."
+    },
+    "quark:andesite_bricks": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "One polished stone per brick block or stonecutting."
+    },
+    "quark:calcite_bricks": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "One polished stone per brick block or stonecutting."
+    },
+    "quark:tuff_bricks": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "One polished stone per brick block or stonecutting."
+    },
+    "supplementaries:ash_bricks": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Four ash bricks; reversible."
+    },
+    "supplementaries:gravel_bricks": {
+      "worth": 8,
+      "tier": "early",
+      "rationale": "One gravel per block."
+    },
+    "supplementaries:daub": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Two clay balls and two straw yield two daub."
+    },
+    "supplementaries:daub_frame": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "One daub plus four sticks."
+    },
+    "supplementaries:timber_frame": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Four sticks."
+    },
+    "supplementaries:item_shelf": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Three slabs yield two."
+    },
+    "supplementaries:notice_board": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Eight planks and paper."
+    },
+    "supplementaries:sign_post_oak": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Two per oak sign."
+    },
+    "supplementaries:sconce": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Three iron nuggets and torch."
+    },
+    "supplementaries:stone_lamp": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Eight stone plus shroomlight; modest lighting utility."
+    },
+    "supplementaries:deepslate_lamp": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Eight stone plus shroomlight; modest lighting utility."
+    },
+    "supplementaries:blackstone_lamp": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Eight stone plus shroomlight; modest lighting utility."
+    },
+    "supplementaries:pedestal": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Six stone brick slabs plus one stone brick yield two."
+    },
+    "supplementaries:doormat": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Two flax per mat (conditional recipe)."
+    },
+    "supplementaries:sack": {
+      "worth": 190,
+      "tier": "early",
+      "rationale": "Seven flax and string; useful portable storage."
+    },
+    "farmersdelight:spruce_cabinet": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Six slabs and two trapdoors."
+    },
+    "quark:framed_glass": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Four iron and four glass give eight framed glass."
+    },
+    "woodworks:cherry_bookshelf": {
+      "worth": 185,
+      "tier": "early",
+      "rationale": "Six planks and three books; books have cheap paper/cardboard routes."
+    },
+    "woodworks:spruce_bookshelf": {
+      "worth": 185,
+      "tier": "early",
+      "rationale": "Six planks and three books; books have cheap paper/cardboard routes."
+    },
+    "woodworks:chiseled_spruce_bookshelf": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Six planks and three slabs."
+    },
+    "create:brown_toolbox": {
+      "worth": 650,
+      "tier": "early",
+      "rationale": "Two gold plates, leather, cogwheel and chest; utility premium."
+    },
+    "create:red_seat": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Wool and wooden slab."
+    },
+    "create:blue_seat": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Wool and wooden slab."
+    },
+    "create:green_seat": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Wool and wooden slab."
+    },
+    "valhelsia_furniture:oak_chair": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Three planks and three sticks yield two."
+    },
+    "valhelsia_furniture:spruce_chair": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Three planks and three sticks yield two."
+    },
+    "valhelsia_furniture:cherry_chair": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Three planks and three sticks yield two."
+    },
+    "valhelsia_furniture:oak_table": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Three planks and four sticks."
+    },
+    "valhelsia_furniture:spruce_table": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Three planks and four sticks."
+    },
+    "valhelsia_furniture:cherry_table": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Three planks and four sticks."
+    },
+    "valhelsia_furniture:oak_desk_drawer": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Five planks, slab, two sticks."
+    },
+    "valhelsia_furniture:spruce_desk_drawer": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Five planks, slab, two sticks."
+    },
+    "valhelsia_furniture:red_fabric_desk_lamp": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Wool, glowstone dust and stick."
+    },
+    "valhelsia_furniture:white_fabric_desk_lamp": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Wool, glowstone dust and stick."
+    },
+    "valhelsia_furniture:pink_curtain": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Four wool and two sticks yield two."
+    },
+    "valhelsia_furniture:blue_upholstered_oak_chair": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Three wool, one plank, two sticks yield two."
+    },
+    "interiors:red_cushion": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "One plank and wool yield two."
+    },
+    "interiors:blue_floor_chair": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Two wooden slabs and wool."
+    },
+    "interiors:kelp_chair": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Dried kelp, slab and plank."
+    },
+    "interiors:wall_mounted_table": {
+      "worth": 8,
+      "tier": "early",
+      "rationale": "Two planks and slab yield four."
+    },
+    "buzzier_bees:honeycomb_bricks": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "One honeycomb block equivalent; renewable apiary production."
+    },
+    "buzzier_bees:honeycomb_tiles": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "One honeycomb block equivalent; renewable apiary production."
+    },
+    "buzzier_bees:honey_lamp": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "End rod, honey bottle and gold nugget."
+    },
+    "bellsandwhistles:metro_panel": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Three metro casings yield sixteen; avoid overvaluing panels."
+    },
+    "bellsandwhistles:metro_window": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Casing plus glass yield six."
+    },
+    "bellsandwhistles:station_platform": {
+      "worth": 5,
+      "tier": "early",
+      "rationale": "Smooth stone via stonecutting yields two."
+    },
+    "mcwbridges:rope_oak_bridge": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Two string and three slabs yield four."
+    },
+    "mcwbridges:balustrade_stone_bricks_bridge": {
+      "worth": 10,
+      "tier": "early",
+      "rationale": "Stone brick via stonecutting or walls/slabs via crafting."
+    },
+    "labels:label": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Four paper yields four labels."
+    },
+    "minecraft:paper": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Renewable sugar cane, bark, sawdust or cotton processing."
+    },
+    "minecraft:candle": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "String and honeycomb."
+    },
+    "minecraft:ink_sac": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Renewable aquatic mob drop."
     }
   }
 }
