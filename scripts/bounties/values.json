@@ -1657,9 +1657,9 @@
       "rationale": "Common smelted construction material."
     },
     "friendsandfoes:barnacle_tooth": {
-      "worth": 160,
+      "worth": 180,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Provisional uncommon aquatic predator drop."
     },
     "friendsandfoes:crab_claw": {
       "worth": 160,
@@ -1677,39 +1677,42 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "savage_and_ravage:creeper_spores": {
-      "worth": 80,
+      "worth": 65,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Creeper drop; renewable and batch crafting input."
     },
     "savage_and_ravage:blast_proof_plating": {
-      "worth": 350,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 730,
+      "tier": "mid",
+      "rationale": "Three spores and two gold.",
+      "recipe": "savage_and_ravage:blast_proof_plating"
     },
     "savage_and_ravage:mischief_arrow": {
-      "worth": 60,
+      "worth": 35,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four arrows and one creeper spore yield four.",
+      "recipe": "savage_and_ravage:mischief_arrow"
     },
     "windswept:frozen_flesh": {
-      "worth": 130,
+      "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Cold-region mob drop; reversible storage block."
     },
     "windswept:frozen_branch": {
       "worth": 100,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Cold-region drop; frost arrow ingredient."
     },
     "windswept:elder_feather": {
       "worth": 220,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Uncommon feather; obtainability/drop frequency provisional."
     },
     "windswept:frost_arrow": {
-      "worth": 60,
+      "worth": 25,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Frozen branch, icicle and stick yield six.",
+      "recipe": "windswept:frost_arrow"
     },
     "upgrade_aquatic:elder_eye": {
       "worth": 400,
@@ -1722,39 +1725,42 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "autumnity:snail_shell_piece": {
-      "worth": 75,
+      "worth": 65,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Regional creature resource; no snail kill contract."
     },
     "environmental:yak_hair": {
-      "worth": 70,
+      "worth": 55,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Shearable/craftable creature resource; no animal kills."
     },
     "mynethersdelight:hoglin_hide": {
-      "worth": 150,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 140,
+      "tier": "mid",
+      "rationale": "Nether creature resource; acquisition cost provisional."
     },
     "exposure:black_and_white_film": {
-      "worth": 160,
+      "worth": 480,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two iron, nugget, two bone meal, two gunpowder and two dried kelp.",
+      "recipe": "exposure:black_and_white_film"
     },
     "exposure:color_film": {
-      "worth": 250,
+      "worth": 750,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two gold, nugget, two lapis, two gunpowder and two dried kelp.",
+      "recipe": "exposure:color_film"
     },
     "exposure:camera": {
-      "worth": 1000,
+      "worth": 980,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Six iron plus pane, lever and button.",
+      "recipe": "exposure:camera"
     },
     "supplementaries:rope_arrow": {
-      "worth": 60,
+      "worth": 65,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Enabled in pack; special crafting recipe not indexed; provisional."
     },
     "supplementaries:cartographers_quill": {
       "worth": 300,
@@ -1762,49 +1768,54 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "supplementaries:altimeter": {
-      "worth": 250,
+      "worth": 410,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four copper plus redstone.",
+      "recipe": "supplementaries:altimeter"
     },
     "supplementaries:quiver": {
       "worth": 350,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Enabled; skeleton equipment drop, custom recipe behavior not fully indexed."
     },
     "supplementaries:slingshot": {
-      "worth": 300,
+      "worth": 150,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three sticks, two string, rabbit hide, slimeball; enabled.",
+      "recipe": "supplementaries:slingshot"
     },
     "travelersbackpack:standard": {
-      "worth": 1800,
+      "worth": 900,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four leather, string, chest, tank and sleeping bag variants; avoid upgrades.",
+      "recipe": "travelersbackpack:standard"
     },
     "immersive_aircraft:propeller": {
-      "worth": 500,
+      "worth": 760,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five iron ingots.",
+      "recipe": "immersive_aircraft:propeller"
     },
     "immersive_aircraft:hull": {
-      "worth": 450,
+      "worth": 510,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Three iron and six logs.",
+      "recipe": "immersive_aircraft:hull"
     },
     "minecraft:compass": {
-      "worth": 500,
+      "worth": 700,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four iron and redstone."
     },
     "minecraft:spyglass": {
-      "worth": 350,
+      "worth": 200,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Two copper and amethyst shard."
     },
     "minecraft:map": {
-      "worth": 180,
+      "worth": 800,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Compass plus eight paper; blank map, not exploration-map NBT."
     },
     "minecraft:ender_pearl": {
       "worth": 350,
@@ -1819,12 +1830,12 @@
     "minecraft:phantom_membrane": {
       "worth": 220,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Uncommon hostile drop."
     },
     "minecraft:ghast_tear": {
-      "worth": 500,
-      "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Nether mob drop; low objective and reward quantities."
     },
     "irons_spellbooks:arcane_essence": {
       "worth": 100,
@@ -1842,19 +1853,22 @@
       "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     },
     "create:copper_diving_helmet": {
-      "worth": 650,
+      "worth": 410,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Five copper ingots plus glass.",
+      "recipe": "create:crafting/appliances/copper_diving_helmet"
     },
     "create:copper_diving_boots": {
-      "worth": 500,
+      "worth": 360,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Four copper ingots plus two andesite alloy.",
+      "recipe": "create:crafting/appliances/copper_diving_boots"
     },
     "create:copper_backtank": {
-      "worth": 1200,
+      "worth": 1000,
       "tier": "mid",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Copper block, three ingots, two alloy and shaft.",
+      "recipe": "create:crafting/appliances/copper_backtank"
     },
     "irons_spellbooks:arcane_ingot": {
       "worth": 350,
@@ -2197,9 +2211,9 @@
       "rationale": "Very cheap renewable crop."
     },
     "upgrade_aquatic:thrasher_tooth": {
-      "worth": 100,
+      "worth": 140,
       "tier": "early",
-      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+      "rationale": "Aquatic drop; also recoverable from tooth blocks. Check effective loot yield."
     },
     "friendsandfoes:mauler": {
       "worth": 250,
@@ -2212,29 +2226,29 @@
       "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
     },
     "savage_and_ravage:griefer": {
-      "worth": 250,
+      "worth": 700,
       "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "rationale": "Illager encounter; limited orders, lower selection weight."
     },
     "savage_and_ravage:trickster": {
-      "worth": 250,
+      "worth": 700,
       "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "rationale": "Illager encounter; limited orders, lower selection weight."
     },
     "windswept:chilled": {
-      "worth": 250,
-      "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Pack snowy habitat integration: weight 5, groups 3–7."
     },
     "windswept:frostbiter": {
-      "worth": 250,
-      "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Pack snowy habitat integration: weight 3, groups 1–3."
     },
     "upgrade_aquatic:thrasher": {
-      "worth": 600,
+      "worth": 700,
       "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "rationale": "Dangerous ocean predator; low kill cap, active hunting."
     },
     "creeperoverhaul:desert_creeper": {
       "worth": 250,
@@ -2243,13 +2257,13 @@
     },
     "creeperoverhaul:cave_creeper": {
       "worth": 250,
-      "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "tier": "early",
+      "rationale": "Pack cave spawn modifier weight 75, group 2; hostile variant."
     },
     "creeperoverhaul:jungle_creeper": {
-      "worth": 250,
-      "tier": "mid",
-      "rationale": "Provisional active-combat value; verify hostility, spawn frequency, difficulty and farming potential before selection."
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Pack jungle spawn modifier weight 75, group 2."
     },
     "creeperoverhaul:snowy_creeper": {
       "worth": 250,
@@ -3340,6 +3354,105 @@
       "worth": 35,
       "tier": "early",
       "rationale": "Renewable aquatic mob drop."
+    },
+    "friendsandfoes:barnacle": {
+      "worth": 650,
+      "tier": "mid",
+      "rationale": "Hostile ocean mob, pack spawn weight 4, single group; active hunting."
+    },
+    "creeperoverhaul:dark_oak_creeper": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Pack dark woodland spawn modifier weight 75, group 2."
+    },
+    "creeperoverhaul:spruce_creeper": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Pack spruce spawn modifier weight 75, group 2."
+    },
+    "minecraft:blaze": {
+      "worth": 350,
+      "tier": "mid",
+      "rationale": "Nether fortress hostile; low weight, renewable via spawner."
+    },
+    "minecraft:skeleton": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Common hostile; low weight, renewable via spawner."
+    },
+    "minecraft:phantom": {
+      "worth": 230,
+      "tier": "early",
+      "rationale": "Hostile, limited nocturnal encounter."
+    },
+    "windswept:icicles": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Cold-region resource; renewable acquisition provisional."
+    },
+    "endermanoverhaul:enderman_tooth": {
+      "worth": 180,
+      "tier": "mid",
+      "rationale": "Regional Enderman drop; avoid advanced weapons."
+    },
+    "endermanoverhaul:icy_pearl": {
+      "worth": 280,
+      "tier": "mid",
+      "rationale": "Regional Enderman drop; low reward quantities."
+    },
+    "endermanoverhaul:bubble_pearl": {
+      "worth": 280,
+      "tier": "mid",
+      "rationale": "Regional Enderman drop; low reward quantities."
+    },
+    "exposure:high_sensitivity_black_and_white_film": {
+      "worth": 520,
+      "tier": "early",
+      "rationale": "Black and white film recipe with prismarine crystals in place of gunpowder.",
+      "recipe": "exposure:high_sensitivity_black_and_white_film"
+    },
+    "exposure:camera_stand": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Iron, four sticks and two stone slabs.",
+      "recipe": "exposure:camera_stand"
+    },
+    "travelersbackpack:blue_sleeping_bag": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Basic portable bed, conventional wool crafting; provisional."
+    },
+    "immersive_aircraft:telescope": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Expedition accessory; recipe price provisional."
+    },
+    "savage_and_ravage:spore_bomb": {
+      "worth": 380,
+      "tier": "early",
+      "rationale": "Five spores and four sand.",
+      "recipe": "savage_and_ravage:spore_bomb"
+    },
+    "mynethersdelight:powdery_torch": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Pepper and powder cannon material yield two.",
+      "recipe": "mynethersdelight:crafting/powdery_torch"
+    },
+    "minecraft:arrow": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Four arrows per flint, stick and feather; common mob drop."
+    },
+    "minecraft:gunpowder": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Renewable mob drop; moderate nominal value."
+    },
+    "minecraft:prismarine_shard": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Ocean guardian drop; renewable."
     }
   }
 }
