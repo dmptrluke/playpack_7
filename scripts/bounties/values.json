@@ -1,6 +1,6 @@
 {
   "status": "provisional",
-  "note": "Tag keys are valuation aliases, not literal reward IDs. Anchors and processing premiums are design estimates; recipe references verified in audit 49098862883, not effective runtime recipes. Do not generate playable pools from this draft.",
+  "note": "Canonical draft anchors for profession selection. Existing recipe-backed entries retain their rationale. New shortlist anchors are estimates, not approved or runtime-validated prices; tag aliases are valuation keys, not reward IDs.",
   "items": {
     "minecraft:andesite": {
       "worth": 10,
@@ -190,6 +190,1926 @@
       "tier": "mid",
       "rationale": "255 gold plate + 5*(15 cogwheel + 25 large cogwheel + 17 iron nugget)=540 before success probability and salvage; provisional",
       "recipe": "create:sequenced_assembly/precision_mechanism"
+    },
+    "farmersdelight:cabbage": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:cabbage_seeds": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:tomato": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:tomato_seeds": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:onion": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:rice": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:rice_panicle": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:straw": {
+      "worth": 8,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:organic_compost": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:rich_soil": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:horse_feed": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:dog_food": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:cucumber": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:cucumber_seeds": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:corn_cob": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:corn_kernels": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:eggplant": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:eggplant_seeds": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:avocado": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:ginger": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:bell_pepper_green": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:bell_pepper_red": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:bell_pepper_yellow": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:bell_pepper_seeds": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:coffee_beans": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:cotton_boll": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:cotton_seeds": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:strawberries": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:strawberry_pips": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:adzuki_beans": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:banana": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:banana_bunch": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:mint_leaves": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:mint_sprout": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:vanilla_pods": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:cherries": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:plum": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:duck_egg": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:turkey_egg": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:foul_berries": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:foul_berry_pips": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:sap_bottle": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:syrup_bottle": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:flax": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:flax_seeds": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:ginger_root": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:chestnuts": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:wild_berries": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:wheat": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:carrot": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:potato": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:beetroot": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:sugar_cane": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:pumpkin": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:honey_bottle": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:rubberwood_sapling": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:bacon_and_eggs": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:beef_stew": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:chicken_soup": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:fish_stew": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:vegetable_soup": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:fried_rice": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:dumplings": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:cabbage_rolls": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:chicken_sandwich": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:hamburger": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:pasta_with_meatballs": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:pasta_with_mutton_chop": {
+      "worth": 170,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:fruit_salad": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:mixed_salad": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:mushroom_rice": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:honey_cookie": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:apple_cider": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:hot_cocoa": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:bone_broth": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:cooked_rice": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:pie_crust": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:cooking_pot": {
+      "worth": 650,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:cutting_board": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:iron_knife": {
+      "worth": 200,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:beef_burrito": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:chicken_taco": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:fish_taco": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:eggplant_parmesan": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:avocado_toast": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:elote": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:popcorn": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:tortilla": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:spicy_curry": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "culturaldelights:pickled_pickles": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:coffee": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:honey_coffee": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:coffee_pancake": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:coffee_braised_beef": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:fried_dumplings": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:bell_pepper_pasta": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:cooking_oil": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "rusticdelight:batter": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:banana_bread": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:chocolate_bar": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:vanilla_pudding": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:strawberry_ice_cream": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:banana_milkshake": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:adzuki_stew": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:mint_candies": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:flaxen_cheese_wedge": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:scarlet_cheese_wedge": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:kimchi": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:jerky": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:apple_jelly": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:pizza_slice": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:creamy_onion_soup": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "brewinandchewin:cheesy_pasta": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "oceansdelight:honey_fried_kelp": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "oceansdelight:squid_rings": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "oceansdelight:stuffed_cod": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "oceansdelight:seagrass_salad": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mynethersdelight:bullet_pepper": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mynethersdelight:spicy_hoglin_stew": {
+      "worth": 210,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mynethersdelight:hotdog": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mynethersdelight:ghasta": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mynethersdelight:pepper_powder": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:builders_tea": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:bar_of_chocolate": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:iron_sheet": {
+      "worth": 155,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:copper_sheet": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:brass_sheet": {
+      "worth": 170,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:brass_hand": {
+      "worth": 240,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:electron_tube": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:sturdy_sheet": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:brass_casing": {
+      "worth": 210,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:depot": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:chute": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:mechanical_press": {
+      "worth": 1100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:mechanical_mixer": {
+      "worth": 1300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:millstone": {
+      "worth": 650,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:basin": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:mechanical_saw": {
+      "worth": 1000,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:mechanical_drill": {
+      "worth": 1100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:portable_storage_interface": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:mechanical_pump": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:brass_funnel": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:andesite_funnel": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:copper_wire": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:copper_spool": {
+      "worth": 220,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:iron_wire": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:iron_rod": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:copper_rod": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:connector": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:capacitor": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:alloy_infused": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:basic_control_circuit": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:advanced_control_circuit": {
+      "worth": 600,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:basic_mechanical_pipe": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:basic_logistical_transporter": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:basic_pressurized_tube": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:steel_casing": {
+      "worth": 1000,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:configurator": {
+      "worth": 600,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:rf_coil": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:redstone_servo": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:machine_frame": {
+      "worth": 1400,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:energy_duct": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:fluid_duct": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:cured_rubber": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:quartz_fiber": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:logic_processor": {
+      "worth": 450,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:calculation_processor": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:engineering_processor": {
+      "worth": 2300,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:annihilation_core": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:formation_core": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:basic_card": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "ae2:cable_anchor": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "powah:dielectric_paste": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "powah:dielectric_rod": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "powah:dielectric_casing": {
+      "worth": 350,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "powah:capacitor_basic": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "powah:capacitor_basic_tiny": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "powah:energised_steel": {
+      "worth": 300,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "pipez:item_pipe": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "pipez:fluid_pipe": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "pipez:energy_pipe": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "pipez:wrench": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "industrialforegoing:plastic": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "tconstruct:grout": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "tconstruct:seared_brick": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "xnet:netcable": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:coal": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:raw_iron": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:raw_copper": {
+      "worth": 125,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:raw_gold": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:lapis_lazuli": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:zinc_ingot": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:brass_ingot": {
+      "worth": 160,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:golden_sheet": {
+      "worth": 255,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:crushed_raw_iron": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:crushed_raw_copper": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:crushed_raw_gold": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:crushed_raw_zinc": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:tin_ingot": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:lead_ingot": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:nickel_ingot": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:silver_ingot": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:bronze_ingot": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:invar_ingot": {
+      "worth": 165,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:electrum_ingot": {
+      "worth": 215,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:steel_ingot": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:constantan_ingot": {
+      "worth": 125,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:bronze_gear": {
+      "worth": 380,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:invar_gear": {
+      "worth": 690,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:electrum_gear": {
+      "worth": 890,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:tin_dust": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:nickel_dust": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:silver_dust": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:lead_dust": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:bronze_plate": {
+      "worth": 95,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:invar_plate": {
+      "worth": 170,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:electrum_plate": {
+      "worth": 220,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:ruby": {
+      "worth": 220,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "thermal:sapphire": {
+      "worth": 220,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:ingot_osmium": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:ingot_steel": {
+      "worth": 200,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:dust_osmium": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:dust_iron": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:dust_gold": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:dust_copper": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:dust_sulfur": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mekanism:fluorite_gem": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "createaddition:electrum_wire": {
+      "worth": 115,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:ash": {
+      "worth": 5,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:ash_brick": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:soap": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:rope": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:sign_post": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:way_sign": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:jar": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:lantern": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:candle_holder": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:globe": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:antique_ink": {
+      "worth": 140,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:lunch_basket": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:blackboard": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:wind_vane": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:hourglass": {
+      "worth": 200,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:flower_box": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:canvas": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:canvas_rug": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:tatami": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "farmersdelight:oak_cabinet": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "quark:rope": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "quark:paper_lantern": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "quark:iron_rod": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "quark:sturdy_stone": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "clayworks:terracotta_bricks": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "clayworks:terracotta_brick": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:aspen_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:rosewood_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:yucca_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:morado_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:willow_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:wisteria_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:chestnut_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:holly_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:snail_shell_bricks": {
+      "worth": 90,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:maple_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:driftwood_boards": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:coralstone": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:tooth_bricks": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:cardboard": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "exposure:photograph_frame": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "exposure:glass_photograph_frame": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "exposure:album": {
+      "worth": 200,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "storagedrawers:oak_full_drawers_1": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "storagedrawers:oak_full_drawers_2": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "storagedrawers:oak_full_drawers_4": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:brick": {
+      "worth": 20,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:bricks": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:glass": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:terracotta": {
+      "worth": 25,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "friendsandfoes:barnacle_tooth": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "friendsandfoes:crab_claw": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "friendsandfoes:penguin_feather": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "friendsandfoes:wildfire_crown_fragment": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "savage_and_ravage:creeper_spores": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "savage_and_ravage:blast_proof_plating": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "savage_and_ravage:mischief_arrow": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:frozen_flesh": {
+      "worth": 130,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:frozen_branch": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:elder_feather": {
+      "worth": 220,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:frost_arrow": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:elder_eye": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:lionfish": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:snail_shell_piece": {
+      "worth": 75,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:yak_hair": {
+      "worth": 70,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "mynethersdelight:hoglin_hide": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "exposure:black_and_white_film": {
+      "worth": 160,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "exposure:color_film": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "exposure:camera": {
+      "worth": 1000,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:rope_arrow": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:cartographers_quill": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:altimeter": {
+      "worth": 250,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:quiver": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "supplementaries:slingshot": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "travelersbackpack:standard": {
+      "worth": 1800,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "immersive_aircraft:propeller": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "immersive_aircraft:hull": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:compass": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:spyglass": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:map": {
+      "worth": 180,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:ender_pearl": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:blaze_rod": {
+      "worth": 400,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:phantom_membrane": {
+      "worth": 220,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:ghast_tear": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:arcane_essence": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:common_ink": {
+      "worth": 120,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:cinder_essence": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:copper_diving_helmet": {
+      "worth": 650,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:copper_diving_boots": {
+      "worth": 500,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "create:copper_backtank": {
+      "worth": 1200,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:arcane_ingot": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:blank_rune": {
+      "worth": 220,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:arcane_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:fire_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:ice_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:lightning_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:holy_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:ender_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:blood_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:nature_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:evocation_rune": {
+      "worth": 400,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:uncommon_ink": {
+      "worth": 250,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:rare_ink": {
+      "worth": 500,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:blood_vial": {
+      "worth": 200,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:divine_pearl": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:arcane_salvage": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:scroll": {
+      "worth": 300,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:copper_spell_book": {
+      "worth": 1200,
+      "tier": "mid",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "irons_spellbooks:casters_tea": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:amethyst_shard": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:glowstone_dust": {
+      "worth": 80,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:blaze_powder": {
+      "worth": 200,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:spider_eye": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "minecraft:fermented_spider_eye": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "darkutils:blank_plate": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "waystones:return_scroll": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:aloe_leaves": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:aloe_kernels": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:aloe_gel_bottle": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:currant": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:dragon_fruit": {
+      "worth": 65,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:passion_fruit": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:passion_vine_coil": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:yucca_fruit": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:carmine_husk": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:aspen_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:grimwood_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:kousa_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:laurel_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:morado_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:rosewood_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "atmospheric:yucca_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:cattail_fluff": {
+      "worth": 30,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:truffle": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:willow_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:wisteria_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:pine_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "environmental:plum_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:holly_berries": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:lavender": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:chestnut_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:holly_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "windswept:pine_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:snail_goo": {
+      "worth": 45,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:maple_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:orange_maple_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:red_maple_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:yellow_maple_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "autumnity:autumn_crocus": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:driftwood": {
+      "worth": 35,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:driftwood_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:river_sapling": {
+      "worth": 120,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:kelp": {
+      "worth": 15,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "upgrade_aquatic:tooth": {
+      "worth": 100,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "neapolitan:white_strawberries": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
+    },
+    "friendsandfoes:buttercup": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Provisional candidate anchor; check actual recipe, acquisition and runtime availability before selecting."
     }
   }
 }

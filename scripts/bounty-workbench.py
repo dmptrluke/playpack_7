@@ -141,6 +141,22 @@ def index(audit, output):
                                "recipe_count": len(recipes[ident])})
         write(output / "professions" / (profession + ".json"), candidates)
         counts[profession] = len(candidates)
+    shortlist_path = Path(__file__).with_name("bounties") / "shortlists.json"
+    anchors_path = shortlist_path.with_name("values.json")
+    if shortlist_path.exists() and anchors_path.exists():
+        anchors = read(anchors_path)["items"]
+        missing = []
+        for profession, ids in read(shortlist_path).items():
+            shortlist = []
+            for ident in ids:
+                evidence = names.get("item/" + ident)
+                if evidence is None and not ident.startswith("minecraft:"):
+                    missing.append({"profession": profession, "id": ident})
+                shortlist.append({"id": ident, "value": anchors[ident],
+                                  "evidence": evidence, "recipe_ids": sorted({x["id"] for x in recipes[ident]})})
+            write(output / "shortlists" / (profession + ".json"), shortlist)
+        write(output / "shortlist-unverified.json", missing)
+        print("Shortlist IDs needing confirmation:", len(missing))
     summary = {"candidate_ids": len(names), "recipe_outputs": len(recipes),
                "profession_candidates": counts,
                "limitations": "Static candidates only; conditions, tags, registry and runtime transformations require Forge verification."}
