@@ -1,0 +1,47 @@
+name: Bounty development audit
+
+on:
+  push:
+    branches:
+      - work/bountiful-v2
+    paths:
+      - 'scripts/bount*'
+      - 'scripts/collect-bounty-recipes.py'
+      - 'scripts/simulate-bounties.mjs'
+      - 'config/bountiful/**'
+      - '.github/workflows/bounty-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Simulator self-tests
+        run: node scripts/simulate-bounties.mjs --self-test
+      - name: Collect locked recipe evidence
+        run: python3 scripts/collect-bounty-recipes.py --cache "$RUNNER_TEMP/mods" --output "$RUNNER_TEMP/catalogue"
+      - name: Simulate current configuration against locked JAR
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/catalogue"
+          node scripts/simulate-bounties.mjs --jar "$RUNNER_TEMP/mods/Bountiful-6.0.4+1.20.1-forge.jar" --count 20000 --samples 5 > "$RUNNER_TEMP/catalogue/baseline.json"
+          python3 - "$RUNNER_TEMP/catalogue/baseline.json" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          print(d["warnings"])
+          for r in d["results"]:
+              print(r["decrees"], r["eligible"], r["classes"], r["counts"], r["ratios"])
+          PY
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: bounty-catalogue
+          path: ${{ runner.temp }}/catalogue/
+          if-no-files-found: error
