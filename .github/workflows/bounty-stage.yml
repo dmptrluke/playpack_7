@@ -33,7 +33,7 @@ jobs:
           import json, sys
           from pathlib import Path
           root = Path(sys.argv[1])
-          names = {"pp7_" + p for p in ("farmer", "chef", "artisan", "adventurer", "naturalist")}
+          names = {"pp7_" + p for p in ("farmer", "chef", "artisan", "adventurer", "naturalist", "curator")}
           decrees = {p.stem: json.loads(p.read_text()) for p in (root / "bounty_decrees").glob("*.json")}
           pools = {p.stem: json.loads(p.read_text()) for p in (root / "bounty_pools").glob("*.json")}
           assert set(decrees) == names
@@ -61,11 +61,33 @@ jobs:
               (root / "bounty_pools" / (n + ".json")).write_text(json.dumps(pool, indent=2, ensure_ascii=False) + "\n")
           print("Pruned", removed, "inactive literal exclusion references")
           print("Production counts:", {n: len(p["content"]) for n, p in pools.items()})
-          assert sum(len(p["content"]) for n,p in pools.items() if n.endswith("_objs")) == 232
-          assert sum(len(p["content"]) for n,p in pools.items() if n.endswith("_rews")) == 282
+          assert sum(len(p["content"]) for n,p in pools.items() if n.endswith("_objs")) == 253
+          assert sum(len(p["content"]) for n,p in pools.items() if n.endswith("_rews")) == 340
           settings = json.loads((root / "bountiful.json").read_text())
           assert settings["dataPackExclusions"] == ["bounty_pools/.+", "bounty_decrees/.+"]
           assert settings["objectiveModifier"] == -20 and settings["maxNumRewards"] == 1
+          PY
+          python3 - "$RUNNER_TEMP/Bountiful.jar" <<'PY'
+          import hashlib, json, sys, urllib.request
+          from pathlib import Path
+          lock = json.loads(Path("pakku-lock.json").read_text())
+          project = next(p for p in lock["projects"] if "bountiful" in p.get("slug", {}).values())
+          file = next(f for f in project["files"] if f["type"] == "modrinth")
+          data = urllib.request.urlopen(file["url"], timeout=30).read()
+          assert hashlib.sha512(data).hexdigest() == file["hashes"]["sha512"]
+          Path(sys.argv[1]).write_bytes(data)
+          PY
+          node scripts/simulate-bounties.mjs --self-test
+          node scripts/simulate-bounties.mjs --jar "$RUNNER_TEMP/Bountiful.jar" --config "$RUNNER_TEMP/production" --decrees pp7_curator --decrees pp7_curator,pp7_artisan --decrees pp7_curator,pp7_adventurer --decrees pp7_curator,pp7_farmer --decrees pp7_curator,pp7_chef --decrees pp7_curator,pp7_naturalist --decrees pp7_curator,pp7_artisan,pp7_adventurer --rep 0 --rep 15 --rep 30 --count 5000 --samples 5 > "$RUNNER_TEMP/curator-simulation.json"
+          python3 - "$RUNNER_TEMP/curator-simulation.json" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          print("Simulation warnings:", d["warnings"])
+          for r in d["results"]:
+              print("Curator", r["decrees"], "rep", r["rep"], r["eligible"], r["classes"], r["counts"], r["ratios"])
+              assert not any(r["counts"][k] for k in ("emptyObjective", "emptyReward", "sameItemBothSides", "moreThanTwoObjectives"))
+          print("Total contracts:", sum(r["count"] for r in d["results"]))
+          print("Solo example contracts:", json.dumps(next(r for r in d["results"] if r["decrees"] == ["pp7_curator"] and r["rep"] == 0).get("samples", [])))
           PY
           rm -rf config/bountiful
           cp -r "$RUNNER_TEMP/production" config/bountiful
@@ -73,5 +95,5 @@ jobs:
           git diff --cached --stat
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Stage five production bounty professions"
+          git commit -m "Stage six production bounty professions"
           git push origin HEAD:refs/heads/work/bountiful-v2

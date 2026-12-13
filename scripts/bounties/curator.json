@@ -1,0 +1,757 @@
+{
+  "objectives": [
+    {
+      "id": "plushie_buddies:fabric",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 2.83333,
+      "forbids": [
+        "minecraft:string"
+      ]
+    },
+    {
+      "id": "plushie_buddies:thread",
+      "amount": [
+        4,
+        24
+      ],
+      "weight": 2.83333,
+      "forbids": [
+        "minecraft:string"
+      ]
+    },
+    {
+      "id": "plushie_buddies:stuffing",
+      "amount": [
+        2,
+        12
+      ],
+      "weight": 2.83333,
+      "forbids": [
+        "minecraft:string",
+        "minecraft:white_wool"
+      ]
+    },
+    {
+      "id": "plushie_buddies:sewing_needle",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 2.83333
+    },
+    {
+      "id": "farmersdelight:canvas",
+      "amount": [
+        4,
+        24
+      ],
+      "weight": 2.83333,
+      "forbids": [
+        "farmersdelight:canvas_rug",
+        "farmersdelight:straw",
+        "rusticdelight:cotton_boll"
+      ]
+    },
+    {
+      "id": "farmersdelight:canvas_rug",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 2.83333,
+      "forbids": [
+        "farmersdelight:canvas",
+        "farmersdelight:straw"
+      ]
+    },
+    {
+      "id": "etched:music_label",
+      "amount": [
+        3,
+        20
+      ],
+      "weight": 2.6,
+      "forbids": [
+        "minecraft:paper"
+      ]
+    },
+    {
+      "id": "etched:album_cover",
+      "amount": [
+        1,
+        10
+      ],
+      "weight": 2.6,
+      "forbids": [
+        "minecraft:paper",
+        "etched:music_label"
+      ]
+    },
+    {
+      "id": "labels:label",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 2.6
+    },
+    {
+      "id": "supplementaries:blackboard",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 2.6
+    },
+    {
+      "id": "minecraft:book",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 2.6
+    },
+    {
+      "id": "exposure:photograph_frame",
+      "amount": [
+        2,
+        12
+      ],
+      "weight": 2.5
+    },
+    {
+      "id": "exposure:glass_photograph_frame",
+      "amount": [
+        1,
+        10
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "exposure:photograph_frame"
+      ]
+    },
+    {
+      "id": "exposure:black_and_white_film",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "minecraft:gunpowder",
+        "minecraft:bone_meal"
+      ]
+    },
+    {
+      "id": "exposure:color_film",
+      "amount": [
+        1,
+        2
+      ],
+      "weight": 2.5,
+      "forbids": [
+        "minecraft:gunpowder"
+      ]
+    },
+    {
+      "id": "exposure:high_sensitivity_black_and_white_film",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 2.5
+    },
+    {
+      "id": "plushie_buddies:plushie_chicken",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "plushie_buddies:fabric",
+        "plushie_buddies:thread",
+        "plushie_buddies:stuffing",
+        "plushie_buddies:sewing_needle"
+      ]
+    },
+    {
+      "id": "plushie_buddies:plushie_cow",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "plushie_buddies:fabric",
+        "plushie_buddies:thread",
+        "plushie_buddies:stuffing",
+        "plushie_buddies:sewing_needle"
+      ]
+    },
+    {
+      "id": "plushie_buddies:plushie_pig",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "plushie_buddies:fabric",
+        "plushie_buddies:thread",
+        "plushie_buddies:stuffing",
+        "plushie_buddies:sewing_needle"
+      ]
+    },
+    {
+      "id": "minecraft:painting",
+      "amount": [
+        2,
+        16
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "farmersdelight:canvas",
+        "minecraft:white_wool"
+      ]
+    },
+    {
+      "id": "minecraft:white_wool",
+      "amount": [
+        4,
+        32
+      ],
+      "weight": 1.25
+    },
+    {
+      "id": "minecraft:paper",
+      "amount": [
+        8,
+        48
+      ],
+      "weight": 1.25,
+      "forbids": [
+        "farmersdelight:tree_bark",
+        "minecraft:sugar_cane",
+        "rusticdelight:cotton_boll"
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "id": "plushie_buddies:plushie_allay",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_axolotl",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_bee",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_cat",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_chicken",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_cow",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_creeper",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_dolphin",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_enderman",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_fox",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_frog",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_mooshroom",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_panda",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_pig",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_rabbit",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_sniffer",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_wolf",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_warden",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.73143
+    },
+    {
+      "id": "plushie_buddies:plushie_enderdragon",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.73143
+    },
+    {
+      "id": "berry_good:music_disc_fox",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "environmental:music_disc_leaving_home",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "environmental:music_disc_slabrave",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "friendsandfoes:music_disc_around_the_corner",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "neapolitan:music_disc_hullabaloo",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "supplementaries:music_disc_heave_ho",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "upgrade_aquatic:music_disc_atlantis",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "windswept:music_disc_bumblebee",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "windswept:music_disc_rain",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "windswept:music_disc_snow",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.17647
+    },
+    {
+      "id": "quark:music_disc_rain",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 1.17647
+    },
+    {
+      "id": "quark:music_disc_ocean",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 1.17647
+    },
+    {
+      "id": "quark:music_disc_crickets",
+      "amount": [
+        1,
+        1
+      ],
+      "weight": 1.17647
+    },
+    {
+      "id": "idas:music_disc_calidum",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.17647
+    },
+    {
+      "id": "idas:music_disc_slither",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.17647
+    },
+    {
+      "id": "etched:blank_music_disc",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:music_label",
+      "amount": [
+        4,
+        12
+      ],
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:album_cover",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:radio",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:boombox",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:etching_table",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:album_jukebox",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.33333
+    },
+    {
+      "id": "etched:jukebox_minecart",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 1.33333
+    },
+    {
+      "id": "exposure:camera",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:camera_stand",
+      "amount": [
+        1,
+        2
+      ],
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:photograph_frame",
+      "amount": [
+        2,
+        8
+      ],
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:glass_photograph_frame",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:black_and_white_film",
+      "amount": [
+        1,
+        3
+      ],
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:color_film",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:high_sensitivity_black_and_white_film",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:high_sensitivity_color_film",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:album",
+      "amount": [
+        1,
+        2
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.85714
+    },
+    {
+      "id": "exposure:lightroom",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.85714
+    },
+    {
+      "id": "plushie_buddies:workbench",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.48889
+    },
+    {
+      "id": "minecraft:painting",
+      "amount": [
+        3,
+        8
+      ],
+      "weight": 0.48889
+    },
+    {
+      "id": "supplementaries:globe",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 0.48889
+    },
+    {
+      "id": "supplementaries:globe_sepia",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "RARE",
+      "weight": 0.48889
+    },
+    {
+      "id": "supplementaries:antique_ink",
+      "amount": [
+        1,
+        3
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.48889
+    },
+    {
+      "id": "supplementaries:pedestal",
+      "amount": [
+        2,
+        6
+      ],
+      "weight": 0.48889
+    },
+    {
+      "id": "supplementaries:clock_block",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.48889
+    },
+    {
+      "id": "create:cuckoo_clock",
+      "amount": [
+        1,
+        1
+      ],
+      "rarity": "UNCOMMON",
+      "weight": 0.48889
+    }
+  ]
+}

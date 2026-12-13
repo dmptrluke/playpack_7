@@ -3888,6 +3888,328 @@
       "worth": 5,
       "tier": "early",
       "rationale": "Renewable snow; inexpensive construction material."
+    },
+    "minecraft:string": {
+      "worth": 12,
+      "tier": "early",
+      "rationale": "Common renewable crafting ingredient; textile anchor."
+    },
+    "minecraft:white_wool": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Four string equivalent; sheep renewable."
+    },
+    "minecraft:painting": {
+      "worth": 60,
+      "tier": "early",
+      "rationale": "Eight sticks and wool or Farmer's Delight canvas; supports Gallery and Dark Paintings variants."
+    },
+    "minecraft:book": {
+      "worth": 85,
+      "tier": "early",
+      "rationale": "Paper and leather; common crafting material."
+    },
+    "minecraft:jukebox": {
+      "worth": 1350,
+      "tier": "early",
+      "rationale": "Diamond and eight planks; provisional diamond opportunity cost."
+    },
+    "plushie_buddies:fabric": {
+      "worth": 110,
+      "tier": "early",
+      "rationale": "Nine string per fabric.",
+      "recipe": "plushie_buddies:fabric"
+    },
+    "plushie_buddies:thread": {
+      "worth": 40,
+      "tier": "early",
+      "rationale": "Three string per thread.",
+      "recipe": "plushie_buddies:thread"
+    },
+    "plushie_buddies:stuffing": {
+      "worth": 140,
+      "tier": "early",
+      "rationale": "Eight string and one white wool.",
+      "recipe": "plushie_buddies:stuffing"
+    },
+    "plushie_buddies:sewing_needle": {
+      "worth": 55,
+      "tier": "early",
+      "rationale": "Three iron nuggets.",
+      "recipe": "plushie_buddies:sewing_needle"
+    },
+    "plushie_buddies:workbench": {
+      "worth": 1500,
+      "tier": "early",
+      "rationale": "One iron block, sewing needle, three white carpets and three oak planks.",
+      "recipe": "plushie_buddies:workbench"
+    },
+    "etched:music_label": {
+      "worth": 50,
+      "tier": "early",
+      "rationale": "Four paper per label.",
+      "recipe": "etched:music_label"
+    },
+    "etched:album_cover": {
+      "worth": 150,
+      "tier": "early",
+      "rationale": "Eight paper and one music label.",
+      "recipe": "etched:album_cover"
+    },
+    "etched:blank_music_disc": {
+      "worth": 330,
+      "tier": "early",
+      "rationale": "Obtainable by smelting music discs; no metadata-dependent recordings.",
+      "recipe": "etched:blank_music_disc"
+    },
+    "etched:etching_table": {
+      "worth": 1500,
+      "tier": "early",
+      "rationale": "Diamond, iron ingot and three planks.",
+      "recipe": "etched:etching_table"
+    },
+    "etched:boombox": {
+      "worth": 2200,
+      "tier": "early",
+      "rationale": "Five iron ingots, redstone and a jukebox.",
+      "recipe": "etched:boombox"
+    },
+    "etched:radio": {
+      "worth": 520,
+      "tier": "early",
+      "rationale": "Two redstone, two iron, copper, note block and three planks.",
+      "recipe": "etched:radio"
+    },
+    "etched:album_jukebox": {
+      "worth": 2300,
+      "tier": "early",
+      "rationale": "Six redstone, repeater, jukebox and chest.",
+      "recipe": "etched:album_jukebox"
+    },
+    "etched:jukebox_minecart": {
+      "worth": 2150,
+      "tier": "early",
+      "rationale": "Jukebox and minecart.",
+      "recipe": "etched:jukebox_minecart"
+    },
+    "exposure:high_sensitivity_color_film": {
+      "worth": 800,
+      "tier": "early",
+      "rationale": "Two gold ingots, nugget, two bone meal, two prismarine crystals and two dried kelp.",
+      "recipe": "exposure:high_sensitivity_color_film"
+    },
+    "exposure:lightroom": {
+      "worth": 240,
+      "tier": "early",
+      "rationale": "Iron trapdoor, redstone torch and four planks; provisional shared iron valuation.",
+      "recipe": "exposure:lightroom"
+    },
+    "supplementaries:globe_sepia": {
+      "worth": 540,
+      "tier": "early",
+      "rationale": "Globe plus antique ink; decorative loot-derived variant.",
+      "recipe": "supplementaries:globe_sepia"
+    },
+    "supplementaries:clock_block": {
+      "worth": 1100,
+      "tier": "early",
+      "rationale": "Eight planks and a clock; decorative timepiece.",
+      "recipe": "supplementaries:clock_block"
+    },
+    "create:cuckoo_clock": {
+      "worth": 1080,
+      "tier": "early",
+      "rationale": "Clock, andesite casing and plank; decorative timepiece.",
+      "recipe": "create:crafting/kinetics/cuckoo_clock"
+    },
+    "plushie_buddies:plushie_allay": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_allay"
+    },
+    "plushie_buddies:plushie_axolotl": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_axolotl"
+    },
+    "plushie_buddies:plushie_bee": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_bee"
+    },
+    "plushie_buddies:plushie_cat": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_cat"
+    },
+    "plushie_buddies:plushie_chicken": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_chicken"
+    },
+    "plushie_buddies:plushie_cow": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_cow"
+    },
+    "plushie_buddies:plushie_creeper": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_creeper"
+    },
+    "plushie_buddies:plushie_dolphin": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_dolphin"
+    },
+    "plushie_buddies:plushie_enderman": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_enderman"
+    },
+    "plushie_buddies:plushie_fox": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_fox"
+    },
+    "plushie_buddies:plushie_frog": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_frog"
+    },
+    "plushie_buddies:plushie_mooshroom": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_mooshroom"
+    },
+    "plushie_buddies:plushie_panda": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_panda"
+    },
+    "plushie_buddies:plushie_pig": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_pig"
+    },
+    "plushie_buddies:plushie_rabbit": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_rabbit"
+    },
+    "plushie_buddies:plushie_sniffer": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_sniffer"
+    },
+    "plushie_buddies:plushie_wolf": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_wolf"
+    },
+    "plushie_buddies:plushie_warden": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_warden"
+    },
+    "plushie_buddies:plushie_enderdragon": {
+      "worth": 350,
+      "tier": "early",
+      "rationale": "Same sewing machine recipe: thread, stuffing, sewing needle and fabric; novelty rarity does not change material cost.",
+      "recipe": "plushie_buddies:plushie_enderdragon"
+    },
+    "berry_good:music_disc_fox": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "environmental:music_disc_leaving_home": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "environmental:music_disc_slabrave": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "friendsandfoes:music_disc_around_the_corner": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "neapolitan:music_disc_hullabaloo": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "supplementaries:music_disc_heave_ho": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "upgrade_aquatic:music_disc_atlantis": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "windswept:music_disc_bumblebee": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "windswept:music_disc_rain": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "windswept:music_disc_snow": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "quark:music_disc_rain": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "quark:music_disc_ocean": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "quark:music_disc_crickets": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "idas:music_disc_calidum": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
+    },
+    "idas:music_disc_slither": {
+      "worth": 450,
+      "tier": "early",
+      "rationale": "Collectible modded record or enabled ambient disc; reward-only, price reflects entertainment/collection value rather than crafting progression."
     }
   }
 }

@@ -1536,42 +1536,6 @@
       ]
     },
     {
-      "id": "exposure:photograph_frame",
-      "amount": [
-        1,
-        12
-      ],
-      "weight": 0.90909,
-      "forbids": [
-        "ae2:calculation_processor",
-        "ae2:logic_processor",
-        "create:mechanical_mixer",
-        "create:mechanical_press",
-        "create:precision_mechanism",
-        "createaddition:electrum_wire",
-        "mekanism:basic_control_circuit",
-        "mekanism:enrichment_chamber",
-        "mekanism:ingot_osmium",
-        "mekanism:metallurgic_infuser",
-        "mekanism:steel_casing",
-        "thermal:cinnabar",
-        "thermal:electrum_gear",
-        "thermal:electrum_ingot",
-        "thermal:electrum_plate",
-        "thermal:invar_gear",
-        "thermal:invar_ingot",
-        "thermal:invar_plate",
-        "thermal:machine_pulverizer",
-        "thermal:nickel_ingot",
-        "thermal:nickel_plate",
-        "thermal:ruby",
-        "thermal:sapphire",
-        "thermal:silver_ingot",
-        "thermal:steel_ingot",
-        "thermal:steel_plate"
-      ]
-    },
-    {
       "id": "create:red_seat",
       "amount": [
         2,
@@ -2269,23 +2233,6 @@
       "amount": [
         2,
         6
-      ],
-      "rarity": "UNCOMMON",
-      "weight": 0.75472
-    },
-    {
-      "id": "exposure:glass_photograph_frame",
-      "amount": [
-        2,
-        8
-      ],
-      "weight": 0.75472
-    },
-    {
-      "id": "exposure:album",
-      "amount": [
-        1,
-        2
       ],
       "rarity": "UNCOMMON",
       "weight": 0.75472

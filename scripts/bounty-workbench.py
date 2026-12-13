@@ -11,7 +11,7 @@ from pathlib import Path
 
 PROFESSIONS = {
     "farmer": "Farmer", "chef": "Chef", "engineer": "Engineer",
-    "metallurgist": "Metallurgist", "artisan": "Artisan",
+    "metallurgist": "Metallurgist", "artisan": "Artisan", "curator": "Curator",
     "adventurer": "Adventurer", "arcanist": "Arcanist", "naturalist": "Naturalist",
 }
 FOOD = "farmersdelight culturaldelights rusticdelight oceansdelight mynethersdelight ends_delight brewinandchewin abnormals_delight neapolitan miners_delight"
@@ -24,6 +24,7 @@ DOMAINS = {
     "metallurgist": (TECH, r"ingot|dust|nugget|sheet|plate|gear|rod|wire|raw_|crushed|ore|clump|shard|grout|seared|scorched|brick|ruby|sapphire|fluorite|cinnabar|niter|sulfur"),
     "artisan": ("supplementaries amendments clayworks woodworks quark valhelsia_furniture mcwbridges interiors bellsandwhistles create copycats storagedrawers exposure darkutils", r"brick|tile|boards|bookshelf|cabinet|lantern|lamp|sconce|rope|jar|sign|frame|shelf|candle|table|chair|bench|drawer|toolbox|canvas|paper|ink|ash|glass|pot|chest|casing|seat|window|mosaic"),
     "adventurer": ("friendsandfoes creeperoverhaul endermanoverhaul savage_and_ravage windswept upgrade_aquatic irons_spellbooks immersive_aircraft travelersbackpack exposure supplementaries waystones environmental autumnity", r"tooth|claw|feather|shell|spore|fragment|hide|flesh|ink|film|camera|compass|quill|rope|arrow|backpack|glider|propeller|hull|map|scroll|pouch|bedroll|boots|lens|charm|trophy"),
+    "curator": ("etched exposure plushie_buddies gallery darkpaintings supplementaries quark windswept environmental berry_good neapolitan friendsandfoes upgrade_aquatic idas", r"disc|film|camera|album|plushie|fabric|thread|stuffing|needle|label|painting|globe|ink|clock|radio|boombox|jukebox|frame|lightroom"),
     "arcanist": ("irons_spellbooks waystones darkutils savage_and_ravage friendsandfoes upgrade_aquatic", r"rune|essence|ink|vellum|scroll|book|orb|pearl|powder|dust|plate|mana|potion|crystal|salvage|charm|staff|cauldron|anvil|shard|fragment"),
     "naturalist": (NATURE + " supplementaries culturaldelights rusticdelight thermal", r"sapling|flower|crocus|blossom|fern|moss|coral|kelp|seagrass|driftwood|log|fruit|berry|berries|seed|mint|aloe|fungus|mushroom|sap|syrup|fluff|shell|goo|hair|feather|truffle|cattail|wild|husk|flax"),
 }
