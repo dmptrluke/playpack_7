@@ -1,0 +1,28 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "SPS",
+    "RMR",
+    "SDS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/signalum"
+    },
+    "P": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "D": {
+      "item": "minecraft:diamond_shovel"
+    },
+    "R": {
+      "item": "thermal:rf_coil"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shape_card_def"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shape_card_quarry"
+  }
+}

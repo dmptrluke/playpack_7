@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "GDR",
+    "CGC"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:ingots/copper"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "R": {
+      "item": "thermal:rf_coil"
+    },
+    "D": {
+      "item": "supplementaries:crystal_display"
+    }
+  },
+  "result": {
+    "item": "movingelevators:display_block"
+  }
+}

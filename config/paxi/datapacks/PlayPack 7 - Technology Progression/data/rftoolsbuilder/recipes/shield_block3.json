@@ -1,0 +1,22 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "PSP",
+    "SMS",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/signalum"
+    },
+    "S": {
+      "item": "rftoolsbase:dimensionalshard"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shield_block2"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shield_block3"
+  }
+}

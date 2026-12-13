@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GDG",
+    "PPP"
+  ],
+  "key": {
+    "G": {
+      "tag": "balm:gold_nuggets"
+    },
+    "D": {
+      "item": "waystones:warp_dust"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "item": "waystones:return_scroll",
+    "count": 3
+  }
+}

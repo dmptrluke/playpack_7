@@ -1,0 +1,22 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "POP",
+    "OMO",
+    "POP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/electrum"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shield_block1"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shield_block2"
+  }
+}

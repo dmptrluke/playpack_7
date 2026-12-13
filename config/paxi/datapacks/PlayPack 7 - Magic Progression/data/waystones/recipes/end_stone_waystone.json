@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "DED",
+    "BBB"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:end_stone_bricks"
+    },
+    "D": {
+      "item": "waystones:warp_dust"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "B": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "item": "waystones:end_stone_waystone"
+  }
+}

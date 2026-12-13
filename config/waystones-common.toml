@@ -56,7 +56,7 @@
 	#The multiplier applied to the cooldown when teleporting to a global waystone via inventory button or warp stone.
 	globalWaystoneCooldownMultiplier = 1.0
 	#The cooldown between usages of the warp stone in seconds. This is bound to the player, not the item, so multiple warp stones share the same cooldown.
-	warpStoneCooldown = 30
+	warpStoneCooldown = 120
 	#The time in ticks that it takes to use a warp stone. This is the charge-up time when holding right-click.
 	warpStoneUseTime = 32
 	#The time in ticks that it takes to use a warp plate. This is the time the player has to stand on top for.

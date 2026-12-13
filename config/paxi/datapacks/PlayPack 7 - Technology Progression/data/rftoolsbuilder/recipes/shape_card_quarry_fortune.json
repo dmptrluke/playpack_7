@@ -1,0 +1,34 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "GNG",
+    "EMD",
+    "SRS"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:gears/enderium"
+    },
+    "N": {
+      "item": "minecraft:ghast_tear"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shape_card_quarry"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "rftoolsbase:dimensionalshard"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shape_card_quarry_fortune"
+  }
+}

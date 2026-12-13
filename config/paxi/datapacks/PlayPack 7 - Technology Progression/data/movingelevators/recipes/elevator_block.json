@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BRB",
+    "POP",
+    "BRB"
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:ingots/bronze"
+    },
+    "R": {
+      "item": "thermal:rf_coil"
+    },
+    "P": {
+      "item": "minecraft:sticky_piston"
+    },
+    "O": {
+      "item": "minecraft:observer"
+    }
+  },
+  "result": {
+    "item": "movingelevators:elevator_block"
+  }
+}

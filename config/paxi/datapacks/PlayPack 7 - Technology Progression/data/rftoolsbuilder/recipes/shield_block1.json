@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "RFR",
+    "OOO"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/invar"
+    },
+    "T": {
+      "item": "minecraft:redstone_torch"
+    },
+    "R": {
+      "item": "thermal:rf_coil"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shield_block1"
+  }
+}

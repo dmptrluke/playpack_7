@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "buildinggadgets2",
+  "pattern": [
+    "ISI",
+    "GCG",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/invar"
+    },
+    "S": {
+      "tag": "forge:gears/enderium"
+    },
+    "G": {
+      "tag": "forge:gears/enderium"
+    },
+    "C": {
+      "item": "thermal:redstone_servo"
+    },
+    "P": {
+      "item": "thermal:flux_capacitor"
+    }
+  },
+  "result": {
+    "item": "buildinggadgets2:gadget_destruction"
+  }
+}

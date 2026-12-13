@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DRD",
+    "AWA",
+    "DRD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "R": {
+      "item": "irons_spellbooks:ender_rune"
+    },
+    "A": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "W": {
+      "item": "waystones:warp_dust"
+    }
+  },
+  "result": {
+    "item": "waystones:warp_stone"
+  }
+}

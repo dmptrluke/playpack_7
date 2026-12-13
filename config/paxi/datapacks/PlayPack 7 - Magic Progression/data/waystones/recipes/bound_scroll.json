@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DAD",
+    "G G",
+    "PPP"
+  ],
+  "key": {
+    "D": {
+      "item": "waystones:warp_dust"
+    },
+    "A": {
+      "item": "irons_spellbooks:arcane_essence"
+    },
+    "G": {
+      "tag": "balm:gold_nuggets"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "item": "waystones:bound_scroll",
+    "count": 3
+  }
+}

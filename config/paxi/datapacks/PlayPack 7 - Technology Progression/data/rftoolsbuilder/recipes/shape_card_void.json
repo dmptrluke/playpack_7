@@ -1,0 +1,25 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "GOG",
+    "OMO",
+    "XOX"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:gears/signalum"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shape_card_def"
+    },
+    "X": {
+      "tag": "forge:dyes/black"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shape_card_void"
+  }
+}

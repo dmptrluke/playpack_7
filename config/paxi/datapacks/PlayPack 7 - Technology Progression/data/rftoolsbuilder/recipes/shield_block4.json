@@ -1,0 +1,25 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "NPS",
+    "PMP",
+    "SPN"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/enderium"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "S": {
+      "item": "rftoolsbase:dimensionalshard"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shield_block3"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shield_block4"
+  }
+}

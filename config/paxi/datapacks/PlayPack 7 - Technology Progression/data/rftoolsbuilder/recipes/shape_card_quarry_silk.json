@@ -1,0 +1,28 @@
+{
+  "type": "mcjtylib:copy_nbt",
+  "pattern": [
+    "GNG",
+    "DMD",
+    "SDS"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:gears/enderium"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "M": {
+      "item": "rftoolsbuilder:shape_card_quarry"
+    },
+    "S": {
+      "item": "rftoolsbase:dimensionalshard"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:shape_card_quarry_silk"
+  }
+}
