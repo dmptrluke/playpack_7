@@ -1,0 +1,464 @@
+{
+  "replace": true,
+  "content": {
+    "entity_creeperoverhaul_cave_creeper": {
+      "type": "entity",
+      "content": "creeperoverhaul:cave_creeper",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 250,
+      "weightMult": 2.24359,
+      "timeMult": 4
+    },
+    "entity_creeperoverhaul_jungle_creeper": {
+      "type": "entity",
+      "content": "creeperoverhaul:jungle_creeper",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 300,
+      "weightMult": 2.24359,
+      "timeMult": 4
+    },
+    "entity_creeperoverhaul_dark_oak_creeper": {
+      "type": "entity",
+      "content": "creeperoverhaul:dark_oak_creeper",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 300,
+      "weightMult": 2.24359,
+      "timeMult": 4
+    },
+    "entity_creeperoverhaul_spruce_creeper": {
+      "type": "entity",
+      "content": "creeperoverhaul:spruce_creeper",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 250,
+      "weightMult": 2.24359,
+      "timeMult": 4
+    },
+    "entity_windswept_chilled": {
+      "type": "entity",
+      "content": "windswept:chilled",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 350,
+      "weightMult": 2.24359,
+      "timeMult": 4
+    },
+    "entity_windswept_frostbiter": {
+      "type": "entity",
+      "content": "windswept:frostbiter",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 500,
+      "weightMult": 2.24359,
+      "timeMult": 4
+    },
+    "entity_friendsandfoes_barnacle": {
+      "type": "entity",
+      "content": "friendsandfoes:barnacle",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 650,
+      "weightMult": 1.00962,
+      "timeMult": 4
+    },
+    "entity_upgrade_aquatic_thrasher": {
+      "type": "entity",
+      "content": "upgrade_aquatic:thrasher",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 700,
+      "weightMult": 1.00962,
+      "timeMult": 4
+    },
+    "entity_savage_and_ravage_griefer": {
+      "type": "entity",
+      "content": "savage_and_ravage:griefer",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 700,
+      "weightMult": 1.00962,
+      "timeMult": 4
+    },
+    "entity_savage_and_ravage_trickster": {
+      "type": "entity",
+      "content": "savage_and_ravage:trickster",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 700,
+      "weightMult": 1.00962,
+      "timeMult": 4
+    },
+    "item_friendsandfoes_barnacle_tooth": {
+      "type": "item",
+      "content": "friendsandfoes:barnacle_tooth",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 180,
+      "weightMult": 1.36364
+    },
+    "item_upgrade_aquatic_thrasher_tooth": {
+      "type": "item",
+      "content": "upgrade_aquatic:thrasher_tooth",
+      "amount": {
+        "min": 1,
+        "max": 10
+      },
+      "unitWorth": 140,
+      "weightMult": 1.36364
+    },
+    "item_savage_and_ravage_creeper_spores": {
+      "type": "item",
+      "content": "savage_and_ravage:creeper_spores",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 65,
+      "weightMult": 1.36364
+    },
+    "item_windswept_frozen_flesh": {
+      "type": "item",
+      "content": "windswept:frozen_flesh",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 100,
+      "weightMult": 1.36364
+    },
+    "item_windswept_frozen_branch": {
+      "type": "item",
+      "content": "windswept:frozen_branch",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 100,
+      "weightMult": 1.36364
+    },
+    "item_windswept_elder_feather": {
+      "type": "item",
+      "content": "windswept:elder_feather",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 220,
+      "weightMult": 1.36364
+    },
+    "item_mynethersdelight_hoglin_hide": {
+      "type": "item",
+      "content": "mynethersdelight:hoglin_hide",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 140,
+      "weightMult": 1.36364
+    },
+    "item_endermanoverhaul_enderman_tooth": {
+      "type": "item",
+      "content": "endermanoverhaul:enderman_tooth",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 180,
+      "weightMult": 1.36364
+    },
+    "item_endermanoverhaul_icy_pearl": {
+      "type": "item",
+      "content": "endermanoverhaul:icy_pearl",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 280,
+      "weightMult": 1.36364
+    },
+    "item_endermanoverhaul_bubble_pearl": {
+      "type": "item",
+      "content": "endermanoverhaul:bubble_pearl",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 280,
+      "weightMult": 1.36364
+    },
+    "item_autumnity_snail_shell_piece": {
+      "type": "item",
+      "content": "autumnity:snail_shell_piece",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 65,
+      "weightMult": 1.36364
+    },
+    "item_exposure_black_and_white_film": {
+      "type": "item",
+      "content": "exposure:black_and_white_film",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 480,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:bone_meal"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:gunpowder"
+        }
+      ]
+    },
+    "item_exposure_color_film": {
+      "type": "item",
+      "content": "exposure:color_film",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 750,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:gunpowder"
+        }
+      ]
+    },
+    "item_supplementaries_rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 25
+    },
+    "item_supplementaries_rope_arrow": {
+      "type": "item",
+      "content": "supplementaries:rope_arrow",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 65,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:arrow"
+        },
+        {
+          "type": "item",
+          "content": "supplementaries:rope"
+        }
+      ]
+    },
+    "item_windswept_frost_arrow": {
+      "type": "item",
+      "content": "windswept:frost_arrow",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "windswept:frozen_branch"
+        },
+        {
+          "type": "item",
+          "content": "windswept:icicles"
+        }
+      ]
+    },
+    "item_savage_and_ravage_mischief_arrow": {
+      "type": "item",
+      "content": "savage_and_ravage:mischief_arrow",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 35,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:arrow"
+        },
+        {
+          "type": "item",
+          "content": "savage_and_ravage:creeper_spores"
+        }
+      ]
+    },
+    "item_immersive_aircraft_propeller": {
+      "type": "item",
+      "content": "immersive_aircraft:propeller",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 760
+    },
+    "item_immersive_aircraft_hull": {
+      "type": "item",
+      "content": "immersive_aircraft:hull",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 510
+    },
+    "item_travelersbackpack_blue_sleeping_bag": {
+      "type": "item",
+      "content": "travelersbackpack:blue_sleeping_bag",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 160
+    },
+    "item_minecraft_compass": {
+      "type": "item",
+      "content": "minecraft:compass",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 700
+    },
+    "item_windswept_icicles": {
+      "type": "item",
+      "content": "windswept:icicles",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "weightMult": 1.25
+    },
+    "item_environmental_yak_hair": {
+      "type": "item",
+      "content": "environmental:yak_hair",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 55,
+      "weightMult": 1.25
+    },
+    "item_upgrade_aquatic_lionfish": {
+      "type": "item",
+      "content": "upgrade_aquatic:lionfish",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 100,
+      "weightMult": 1.25
+    },
+    "item_minecraft_prismarine_shard": {
+      "type": "item",
+      "content": "minecraft:prismarine_shard",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 60,
+      "weightMult": 1.25
+    },
+    "entity_minecraft_blaze": {
+      "type": "entity",
+      "content": "minecraft:blaze",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 350,
+      "weightMult": 0.41667,
+      "timeMult": 4
+    },
+    "entity_minecraft_skeleton": {
+      "type": "entity",
+      "content": "minecraft:skeleton",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 120,
+      "weightMult": 0.41667,
+      "timeMult": 4
+    },
+    "entity_minecraft_phantom": {
+      "type": "entity",
+      "content": "minecraft:phantom",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 230,
+      "weightMult": 0.41667,
+      "timeMult": 4
+    },
+    "item_minecraft_phantom_membrane": {
+      "type": "item",
+      "content": "minecraft:phantom_membrane",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 220,
+      "weightMult": 0.41667
+    },
+    "item_minecraft_ghast_tear": {
+      "type": "item",
+      "content": "minecraft:ghast_tear",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 400,
+      "weightMult": 0.41667
+    },
+    "item_minecraft_gunpowder": {
+      "type": "item",
+      "content": "minecraft:gunpowder",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 45,
+      "weightMult": 0.41667
+    }
+  }
+}

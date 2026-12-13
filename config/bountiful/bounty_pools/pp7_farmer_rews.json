@@ -1,0 +1,440 @@
+{
+  "replace": true,
+  "content": {
+    "item_farmersdelight_cabbage_seeds": {
+      "type": "item",
+      "content": "farmersdelight:cabbage_seeds",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        }
+      ]
+    },
+    "item_farmersdelight_tomato_seeds": {
+      "type": "item",
+      "content": "farmersdelight:tomato_seeds",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato"
+        }
+      ]
+    },
+    "item_farmersdelight_rice": {
+      "type": "item",
+      "content": "farmersdelight:rice",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:rice_panicle"
+        }
+      ]
+    },
+    "item_farmersdelight_organic_compost": {
+      "type": "item",
+      "content": "farmersdelight:organic_compost",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 80
+    },
+    "item_farmersdelight_rich_soil": {
+      "type": "item",
+      "content": "farmersdelight:rich_soil",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON"
+    },
+    "item_farmersdelight_rope": {
+      "type": "item",
+      "content": "farmersdelight:rope",
+      "amount": {
+        "min": 8,
+        "max": 32
+      },
+      "unitWorth": 5
+    },
+    "item_farmersdelight_iron_knife": {
+      "type": "item",
+      "content": "farmersdelight:iron_knife",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 200,
+      "rarity": "UNCOMMON"
+    },
+    "item_farmersdelight_brown_mushroom_colony": {
+      "type": "item",
+      "content": "farmersdelight:brown_mushroom_colony",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON"
+    },
+    "item_farmersdelight_red_mushroom_colony": {
+      "type": "item",
+      "content": "farmersdelight:red_mushroom_colony",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON"
+    },
+    "item_culturaldelights_cucumber_seeds": {
+      "type": "item",
+      "content": "culturaldelights:cucumber_seeds",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:cucumber"
+        }
+      ]
+    },
+    "item_culturaldelights_corn_kernels": {
+      "type": "item",
+      "content": "culturaldelights:corn_kernels",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 10,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_cob"
+        }
+      ]
+    },
+    "item_culturaldelights_eggplant_seeds": {
+      "type": "item",
+      "content": "culturaldelights:eggplant_seeds",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 50,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:eggplant"
+        }
+      ]
+    },
+    "item_culturaldelights_avocado": {
+      "type": "item",
+      "content": "culturaldelights:avocado",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60,
+      "rarity": "UNCOMMON"
+    },
+    "item_rusticdelight_bell_pepper_seeds": {
+      "type": "item",
+      "content": "rusticdelight:bell_pepper_seeds",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 20,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_green"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_red"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_yellow"
+        }
+      ]
+    },
+    "item_rusticdelight_cotton_seeds": {
+      "type": "item",
+      "content": "rusticdelight:cotton_seeds",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "rusticdelight:cotton_boll"
+        }
+      ]
+    },
+    "item_rusticdelight_coffee_beans": {
+      "type": "item",
+      "content": "rusticdelight:coffee_beans",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 45
+    },
+    "item_rusticdelight_dark_bell_pepper_seeds": {
+      "type": "item",
+      "content": "rusticdelight:dark_bell_pepper_seeds",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 25,
+      "rarity": "RARE",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_green"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_red"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_yellow"
+        }
+      ]
+    },
+    "item_rusticdelight_pale_bell_pepper_seeds": {
+      "type": "item",
+      "content": "rusticdelight:pale_bell_pepper_seeds",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 25,
+      "rarity": "RARE",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_green"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_red"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_yellow"
+        }
+      ]
+    },
+    "item_neapolitan_strawberry_pips": {
+      "type": "item",
+      "content": "neapolitan:strawberry_pips",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 30,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "neapolitan:strawberries"
+        }
+      ]
+    },
+    "item_neapolitan_adzuki_beans": {
+      "type": "item",
+      "content": "neapolitan:adzuki_beans",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30
+    },
+    "item_neapolitan_banana": {
+      "type": "item",
+      "content": "neapolitan:banana",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON"
+    },
+    "item_neapolitan_mint_sprout": {
+      "type": "item",
+      "content": "neapolitan:mint_sprout",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 25,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "neapolitan:mint_leaves"
+        }
+      ]
+    },
+    "item_neapolitan_vanilla_pods": {
+      "type": "item",
+      "content": "neapolitan:vanilla_pods",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 65,
+      "rarity": "UNCOMMON"
+    },
+    "item_environmental_plum_sapling": {
+      "type": "item",
+      "content": "environmental:plum_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "RARE",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "environmental:plum"
+        }
+      ]
+    },
+    "item_autumnity_foul_berry_pips": {
+      "type": "item",
+      "content": "autumnity:foul_berry_pips",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 35,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "autumnity:foul_berries"
+        }
+      ]
+    },
+    "item_autumnity_syrup_bottle": {
+      "type": "item",
+      "content": "autumnity:syrup_bottle",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 70
+    },
+    "item_supplementaries_flax_seeds": {
+      "type": "item",
+      "content": "supplementaries:flax_seeds",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 40,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "supplementaries:flax"
+        }
+      ]
+    },
+    "item_supplementaries_planter": {
+      "type": "item",
+      "content": "supplementaries:planter",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON"
+    },
+    "item_mynethersdelight_letios_compost": {
+      "type": "item",
+      "content": "mynethersdelight:letios_compost",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 130,
+      "rarity": "UNCOMMON"
+    },
+    "item_mynethersdelight_bullet_pepper": {
+      "type": "item",
+      "content": "mynethersdelight:bullet_pepper",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 65,
+      "rarity": "UNCOMMON"
+    },
+    "item_create_tree_fertilizer": {
+      "type": "item",
+      "content": "create:tree_fertilizer",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 65
+    },
+    "item_sliceanddice_sprinkler": {
+      "type": "item",
+      "content": "sliceanddice:sprinkler",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 170,
+      "rarity": "RARE"
+    },
+    "item_minecraft_bone_meal": {
+      "type": "item",
+      "content": "minecraft:bone_meal",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 15
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "name": "Adventurer",
+  "objectives": [
+    "pp7_adventurer_objs"
+  ],
+  "rewards": [
+    "pp7_adventurer_rews",
+    "pp7_shared_rews"
+  ]
+}

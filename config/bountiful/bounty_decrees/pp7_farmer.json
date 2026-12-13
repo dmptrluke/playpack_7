@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "name": "Farmer",
+  "objectives": [
+    "pp7_farmer_objs"
+  ],
+  "rewards": [
+    "pp7_farmer_rews",
+    "pp7_shared_rews"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "replace": true,
+  "content": {
+    "numismatics_spur": {
+      "type": "item",
+      "content": "numismatics:spur",
+      "amount": {
+        "min": 12,
+        "max": 36
+      },
+      "unitWorth": 10,
+      "weightMult": 1.089727
+    },
+    "numismatics_bevel": {
+      "type": "item",
+      "content": "numismatics:bevel",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 80,
+      "weightMult": 1.089727
+    },
+    "numismatics_sprocket": {
+      "type": "item",
+      "content": "numismatics:sprocket",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 160,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.089727
+    }
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "replace": true,
+  "content": {
+    "item_clayworks_terracotta_bricks": {
+      "type": "item",
+      "content": "clayworks:terracotta_bricks",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 30,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:terracotta"
+        }
+      ]
+    },
+    "item_clayworks_white_terracotta_bricks": {
+      "type": "item",
+      "content": "clayworks:white_terracotta_bricks",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 30,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "clayworks:terracotta_bricks"
+        }
+      ]
+    },
+    "item_clayworks_red_terracotta_bricks": {
+      "type": "item",
+      "content": "clayworks:red_terracotta_bricks",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 30,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "clayworks:terracotta_bricks"
+        }
+      ]
+    },
+    "item_woodworks_oak_boards": {
+      "type": "item",
+      "content": "woodworks:oak_boards",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 10
+    },
+    "item_woodworks_spruce_boards": {
+      "type": "item",
+      "content": "woodworks:spruce_boards",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 10
+    },
+    "item_atmospheric_aspen_boards": {
+      "type": "item",
+      "content": "atmospheric:aspen_boards",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 12
+    },
+    "item_atmospheric_rosewood_boards": {
+      "type": "item",
+      "content": "atmospheric:rosewood_boards",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 12
+    },
+    "item_environmental_willow_boards": {
+      "type": "item",
+      "content": "environmental:willow_boards",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 12
+    },
+    "item_windswept_chestnut_boards": {
+      "type": "item",
+      "content": "windswept:chestnut_boards",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 12
+    },
+    "item_supplementaries_ash_bricks": {
+      "type": "item",
+      "content": "supplementaries:ash_bricks",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "supplementaries:ash_brick"
+        }
+      ]
+    },
+    "item_supplementaries_daub": {
+      "type": "item",
+      "content": "supplementaries:daub",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 30,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:straw"
+        }
+      ]
+    },
+    "item_supplementaries_gravel_bricks": {
+      "type": "item",
+      "content": "supplementaries:gravel_bricks",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 8
+    },
+    "item_quark_andesite_bricks": {
+      "type": "item",
+      "content": "quark:andesite_bricks",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 10
+    },
+    "item_quark_calcite_bricks": {
+      "type": "item",
+      "content": "quark:calcite_bricks",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 10
+    },
+    "item_buzzier_bees_honeycomb_bricks": {
+      "type": "item",
+      "content": "buzzier_bees:honeycomb_bricks",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 70
+    },
+    "item_supplementaries_ash_brick": {
+      "type": "item",
+      "content": "supplementaries:ash_brick",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 6,
+      "weightMult": 1.25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "supplementaries:ash_bricks"
+        }
+      ]
+    },
+    "item_supplementaries_rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 1.25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "supplementaries:flax"
+        }
+      ]
+    },
+    "item_supplementaries_soap": {
+      "type": "item",
+      "content": "supplementaries:soap",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 20,
+      "weightMult": 1.25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:porkchop"
+        }
+      ]
+    },
+    "item_supplementaries_timber_frame": {
+      "type": "item",
+      "content": "supplementaries:timber_frame",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "weightMult": 1.25
+    },
+    "item_farmersdelight_canvas": {
+      "type": "item",
+      "content": "farmersdelight:canvas",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 35,
+      "weightMult": 1.25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:canvas_rug"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:straw"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:cotton_boll"
+        }
+      ]
+    },
+    "item_farmersdelight_canvas_rug": {
+      "type": "item",
+      "content": "farmersdelight:canvas_rug",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 18,
+      "weightMult": 1.25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:canvas"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:straw"
+        }
+      ]
+    },
+    "item_farmersdelight_tatami": {
+      "type": "item",
+      "content": "farmersdelight:tatami",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 45,
+      "weightMult": 1.25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:canvas"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:straw"
+        }
+      ]
+    },
+    "item_create_cardboard": {
+      "type": "item",
+      "content": "create:cardboard",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 15,
+      "weightMult": 1.25
+    },
+    "item_quark_rope": {
+      "type": "item",
+      "content": "quark:rope",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 45,
+      "weightMult": 1.25
+    },
+    "item_labels_label": {
+      "type": "item",
+      "content": "labels:label",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 12,
+      "weightMult": 1.25
+    },
+    "item_farmersdelight_oak_cabinet": {
+      "type": "item",
+      "content": "farmersdelight:oak_cabinet",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 55,
+      "weightMult": 1.11111
+    },
+    "item_farmersdelight_spruce_cabinet": {
+      "type": "item",
+      "content": "farmersdelight:spruce_cabinet",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 55,
+      "weightMult": 1.11111
+    },
+    "item_valhelsia_furniture_oak_chair": {
+      "type": "item",
+      "content": "valhelsia_furniture:oak_chair",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 20,
+      "weightMult": 1.11111
+    },
+    "item_valhelsia_furniture_spruce_table": {
+      "type": "item",
+      "content": "valhelsia_furniture:spruce_table",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 45,
+      "weightMult": 1.11111
+    },
+    "item_valhelsia_furniture_oak_desk_drawer": {
+      "type": "item",
+      "content": "valhelsia_furniture:oak_desk_drawer",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 55,
+      "weightMult": 1.11111
+    },
+    "item_valhelsia_furniture_cherry_chair": {
+      "type": "item",
+      "content": "valhelsia_furniture:cherry_chair",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 20,
+      "weightMult": 1.11111
+    },
+    "item_interiors_red_cushion": {
+      "type": "item",
+      "content": "interiors:red_cushion",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 20,
+      "weightMult": 1.11111
+    },
+    "item_interiors_wall_mounted_table": {
+      "type": "item",
+      "content": "interiors:wall_mounted_table",
+      "amount": {
+        "min": 8,
+        "max": 64
+      },
+      "unitWorth": 8,
+      "weightMult": 1.11111
+    },
+    "item_supplementaries_item_shelf": {
+      "type": "item",
+      "content": "supplementaries:item_shelf",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 10,
+      "weightMult": 1.11111
+    },
+    "item_supplementaries_jar": {
+      "type": "item",
+      "content": "supplementaries:jar",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 140,
+      "weightMult": 0.90909,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:glass"
+        }
+      ]
+    },
+    "item_supplementaries_candle_holder": {
+      "type": "item",
+      "content": "supplementaries:candle_holder",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 190,
+      "weightMult": 0.90909,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:candle"
+        }
+      ]
+    },
+    "item_supplementaries_blackboard": {
+      "type": "item",
+      "content": "supplementaries:blackboard",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 45,
+      "weightMult": 0.90909,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "supplementaries:soap"
+        }
+      ]
+    },
+    "item_supplementaries_flower_box": {
+      "type": "item",
+      "content": "supplementaries:flower_box",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 20,
+      "weightMult": 0.90909
+    },
+    "item_supplementaries_sign_post_oak": {
+      "type": "item",
+      "content": "supplementaries:sign_post_oak",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 15,
+      "weightMult": 0.90909
+    },
+    "item_supplementaries_sconce": {
+      "type": "item",
+      "content": "supplementaries:sconce",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 65,
+      "weightMult": 0.90909
+    },
+    "item_supplementaries_daub_frame": {
+      "type": "item",
+      "content": "supplementaries:daub_frame",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 50,
+      "weightMult": 0.90909,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:straw"
+        },
+        {
+          "type": "item",
+          "content": "supplementaries:daub"
+        }
+      ]
+    },
+    "item_quark_paper_lantern": {
+      "type": "item",
+      "content": "quark:paper_lantern",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 100,
+      "weightMult": 0.90909,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:paper"
+        }
+      ]
+    },
+    "item_exposure_photograph_frame": {
+      "type": "item",
+      "content": "exposure:photograph_frame",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 120,
+      "weightMult": 0.90909
+    },
+    "item_create_red_seat": {
+      "type": "item",
+      "content": "create:red_seat",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 35,
+      "weightMult": 0.90909
+    },
+    "item_mcwbridges_rope_oak_bridge": {
+      "type": "item",
+      "content": "mcwbridges:rope_oak_bridge",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "weightMult": 0.90909
+    },
+    "item_minecraft_brick": {
+      "type": "item",
+      "content": "minecraft:brick",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "weightMult": 0.5
+    },
+    "item_minecraft_glass": {
+      "type": "item",
+      "content": "minecraft:glass",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.5,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "supplementaries:soap"
+        }
+      ]
+    },
+    "item_minecraft_terracotta": {
+      "type": "item",
+      "content": "minecraft:terracotta",
+      "amount": {
+        "min": 4,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.5
+    },
+    "item_minecraft_paper": {
+      "type": "item",
+      "content": "minecraft:paper",
+      "amount": {
+        "min": 4,
+        "max": 64
+      },
+      "unitWorth": 12,
+      "weightMult": 0.5,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:tree_bark"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:sugar_cane"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:cotton_boll"
+        }
+      ]
+    },
+    "item_minecraft_candle": {
+      "type": "item",
+      "content": "minecraft:candle",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 40,
+      "weightMult": 0.5
+    }
+  }
+}

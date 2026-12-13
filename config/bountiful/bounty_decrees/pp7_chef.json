@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "name": "Chef",
+  "objectives": [
+    "pp7_chef_objs"
+  ],
+  "rewards": [
+    "pp7_chef_rews",
+    "pp7_shared_rews"
+  ]
+}

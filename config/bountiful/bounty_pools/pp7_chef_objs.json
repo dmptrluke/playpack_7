@@ -1,0 +1,973 @@
+{
+  "replace": true,
+  "content": {
+    "item_farmersdelight_bacon_and_eggs": {
+      "type": "item",
+      "content": "farmersdelight:bacon_and_eggs",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 130,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:egg"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:porkchop"
+        }
+      ]
+    },
+    "item_farmersdelight_beef_stew": {
+      "type": "item",
+      "content": "farmersdelight:beef_stew",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 135,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:potato"
+        }
+      ]
+    },
+    "item_farmersdelight_chicken_soup": {
+      "type": "item",
+      "content": "farmersdelight:chicken_soup",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 150,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:chicken"
+        }
+      ]
+    },
+    "item_farmersdelight_vegetable_soup": {
+      "type": "item",
+      "content": "farmersdelight:vegetable_soup",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 115,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:potato"
+        }
+      ]
+    },
+    "item_farmersdelight_fried_rice": {
+      "type": "item",
+      "content": "farmersdelight:fried_rice",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 115,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:onion"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:rice"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:egg"
+        }
+      ]
+    },
+    "item_farmersdelight_dumplings": {
+      "type": "item",
+      "content": "farmersdelight:dumplings",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 55,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:onion"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:wheat_dough"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:chicken"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:porkchop"
+        }
+      ]
+    },
+    "item_farmersdelight_cabbage_rolls": {
+      "type": "item",
+      "content": "farmersdelight:cabbage_rolls",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 65,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:chicken"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:cod"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:porkchop"
+        }
+      ]
+    },
+    "item_farmersdelight_chicken_sandwich": {
+      "type": "item",
+      "content": "farmersdelight:chicken_sandwich",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 180,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:chicken"
+        }
+      ]
+    },
+    "item_farmersdelight_hamburger": {
+      "type": "item",
+      "content": "farmersdelight:hamburger",
+      "amount": {
+        "min": 1,
+        "max": 10
+      },
+      "unitWorth": 200,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:onion"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        }
+      ]
+    },
+    "item_farmersdelight_pasta_with_meatballs": {
+      "type": "item",
+      "content": "farmersdelight:pasta_with_meatballs",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 155,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:raw_pasta"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato_sauce"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        }
+      ]
+    },
+    "item_farmersdelight_fruit_salad": {
+      "type": "item",
+      "content": "farmersdelight:fruit_salad",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 140,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "autumnity:foul_berries"
+        },
+        {
+          "type": "item",
+          "content": "neapolitan:strawberries"
+        }
+      ]
+    },
+    "item_farmersdelight_mixed_salad": {
+      "type": "item",
+      "content": "farmersdelight:mixed_salad",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 95,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato"
+        }
+      ]
+    },
+    "item_farmersdelight_mushroom_rice": {
+      "type": "item",
+      "content": "farmersdelight:mushroom_rice",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 115,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:rice"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:potato"
+        }
+      ]
+    },
+    "item_culturaldelights_beef_burrito": {
+      "type": "item",
+      "content": "culturaldelights:beef_burrito",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 205,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:avocado"
+        },
+        {
+          "type": "item",
+          "content": "culturaldelights:tortilla"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:cooked_rice"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        }
+      ]
+    },
+    "item_culturaldelights_chicken_taco": {
+      "type": "item",
+      "content": "culturaldelights:chicken_taco",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 245,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_cob"
+        },
+        {
+          "type": "item",
+          "content": "culturaldelights:cucumber"
+        },
+        {
+          "type": "item",
+          "content": "culturaldelights:tortilla"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:onion"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato_sauce"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:chicken"
+        }
+      ]
+    },
+    "item_culturaldelights_fish_taco": {
+      "type": "item",
+      "content": "culturaldelights:fish_taco",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 155,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:tortilla"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:cod"
+        }
+      ]
+    },
+    "item_culturaldelights_avocado_toast": {
+      "type": "item",
+      "content": "culturaldelights:avocado_toast",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 55,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:avocado"
+        }
+      ]
+    },
+    "item_rusticdelight_fried_dumplings": {
+      "type": "item",
+      "content": "rusticdelight:fried_dumplings",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 75,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:dumplings"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:cooking_oil"
+        }
+      ]
+    },
+    "item_rusticdelight_bell_pepper_pasta": {
+      "type": "item",
+      "content": "rusticdelight:bell_pepper_pasta",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 145,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:raw_pasta"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_green"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_red"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:bell_pepper_yellow"
+        }
+      ]
+    },
+    "item_neapolitan_banana_bread": {
+      "type": "item",
+      "content": "neapolitan:banana_bread",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 85,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:sugar"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:wheat"
+        },
+        {
+          "type": "item",
+          "content": "neapolitan:banana"
+        }
+      ]
+    },
+    "item_neapolitan_adzuki_stew": {
+      "type": "item",
+      "content": "neapolitan:adzuki_stew",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 155,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato"
+        },
+        {
+          "type": "item",
+          "content": "neapolitan:adzuki_beans"
+        }
+      ]
+    },
+    "item_abnormals_delight_duck_noodles": {
+      "type": "item",
+      "content": "abnormals_delight:duck_noodles",
+      "amount": {
+        "min": 1,
+        "max": 12
+      },
+      "unitWorth": 150,
+      "weightMult": 0.9091,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:raw_pasta"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:carrot"
+        }
+      ]
+    },
+    "item_farmersdelight_bone_broth": {
+      "type": "item",
+      "content": "farmersdelight:bone_broth",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 55,
+      "weightMult": 1.3636
+    },
+    "item_farmersdelight_cooked_rice": {
+      "type": "item",
+      "content": "farmersdelight:cooked_rice",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:rice"
+        },
+        {
+          "type": "item",
+          "content": "farmersdelight:rice_panicle"
+        }
+      ]
+    },
+    "item_farmersdelight_pie_crust": {
+      "type": "item",
+      "content": "farmersdelight:pie_crust",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 80,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:wheat"
+        }
+      ]
+    },
+    "item_farmersdelight_tomato_sauce": {
+      "type": "item",
+      "content": "farmersdelight:tomato_sauce",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 65,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:tomato"
+        }
+      ]
+    },
+    "item_farmersdelight_raw_pasta": {
+      "type": "item",
+      "content": "farmersdelight:raw_pasta",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 25,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:wheat_dough"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:egg"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:wheat"
+        }
+      ]
+    },
+    "item_farmersdelight_wheat_dough": {
+      "type": "item",
+      "content": "farmersdelight:wheat_dough",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 35,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:egg"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:wheat"
+        }
+      ]
+    },
+    "item_culturaldelights_tortilla": {
+      "type": "item",
+      "content": "culturaldelights:tortilla",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 30,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_cob"
+        },
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_dough"
+        },
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_kernels"
+        }
+      ]
+    },
+    "item_culturaldelights_corn_dough": {
+      "type": "item",
+      "content": "culturaldelights:corn_dough",
+      "amount": {
+        "min": 2,
+        "max": 40
+      },
+      "unitWorth": 25,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_cob"
+        },
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_kernels"
+        }
+      ]
+    },
+    "item_rusticdelight_cooking_oil": {
+      "type": "item",
+      "content": "rusticdelight:cooking_oil",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 45,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:corn_kernels"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:wheat"
+        },
+        {
+          "type": "item",
+          "content": "rusticdelight:cotton_seeds"
+        },
+        {
+          "type": "item",
+          "content": "supplementaries:flax"
+        }
+      ]
+    },
+    "item_rusticdelight_batter": {
+      "type": "item",
+      "content": "rusticdelight:batter",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 45,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:egg"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:wheat"
+        }
+      ]
+    },
+    "item_mynethersdelight_pepper_powder": {
+      "type": "item",
+      "content": "mynethersdelight:pepper_powder",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 55,
+      "weightMult": 1.3636,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "mynethersdelight:bullet_pepper"
+        }
+      ]
+    },
+    "item_brewinandchewin_flaxen_cheese_wedge": {
+      "type": "item",
+      "content": "brewinandchewin:flaxen_cheese_wedge",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 65
+    },
+    "item_brewinandchewin_scarlet_cheese_wedge": {
+      "type": "item",
+      "content": "brewinandchewin:scarlet_cheese_wedge",
+      "amount": {
+        "min": 2,
+        "max": 20
+      },
+      "unitWorth": 90
+    },
+    "item_brewinandchewin_kimchi": {
+      "type": "item",
+      "content": "brewinandchewin:kimchi",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 40,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "farmersdelight:cabbage"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:kelp"
+        }
+      ]
+    },
+    "item_brewinandchewin_jerky": {
+      "type": "item",
+      "content": "brewinandchewin:jerky",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 75,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:beef"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:chicken"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:porkchop"
+        }
+      ]
+    },
+    "item_brewinandchewin_apple_jelly": {
+      "type": "item",
+      "content": "brewinandchewin:apple_jelly",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 110
+    },
+    "item_brewinandchewin_pickled_pickles": {
+      "type": "item",
+      "content": "brewinandchewin:pickled_pickles",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 75
+    },
+    "item_rusticdelight_roasted_coffee_beans": {
+      "type": "item",
+      "content": "rusticdelight:roasted_coffee_beans",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 50,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "rusticdelight:coffee_beans"
+        }
+      ]
+    },
+    "item_neapolitan_dried_vanilla_pods": {
+      "type": "item",
+      "content": "neapolitan:dried_vanilla_pods",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 70,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "neapolitan:vanilla_pods"
+        }
+      ]
+    },
+    "item_neapolitan_chocolate_bar": {
+      "type": "item",
+      "content": "neapolitan:chocolate_bar",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:cocoa_beans"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:sugar"
+        }
+      ]
+    },
+    "item_create_bar_of_chocolate": {
+      "type": "item",
+      "content": "create:bar_of_chocolate",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "minecraft:cocoa_beans"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:sugar"
+        }
+      ]
+    },
+    "item_minecraft_egg": {
+      "type": "item",
+      "content": "minecraft:egg",
+      "amount": {
+        "min": 2,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "weightMult": 0.8333
+    },
+    "item_minecraft_chicken": {
+      "type": "item",
+      "content": "minecraft:chicken",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 60,
+      "weightMult": 0.8333
+    },
+    "item_minecraft_porkchop": {
+      "type": "item",
+      "content": "minecraft:porkchop",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 65,
+      "weightMult": 0.8333
+    },
+    "item_minecraft_beef": {
+      "type": "item",
+      "content": "minecraft:beef",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 70,
+      "weightMult": 0.8333
+    },
+    "item_minecraft_cod": {
+      "type": "item",
+      "content": "minecraft:cod",
+      "amount": {
+        "min": 2,
+        "max": 24
+      },
+      "unitWorth": 55,
+      "weightMult": 0.8333
+    },
+    "item_minecraft_sugar": {
+      "type": "item",
+      "content": "minecraft:sugar",
+      "amount": {
+        "min": 3,
+        "max": 48
+      },
+      "unitWorth": 12,
+      "weightMult": 0.8333
+    }
+  }
+}
