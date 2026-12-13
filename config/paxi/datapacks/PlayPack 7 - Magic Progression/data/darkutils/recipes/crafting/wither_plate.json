@@ -1,0 +1,23 @@
+{
+  "type": "crafting_shaped",
+  "group": "darkutils:wither_plate",
+  "pattern": [
+    "FB ",
+    "SSS"
+  ],
+  "key": {
+    "F": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "B": {
+      "item": "minecraft:wither_rose"
+    },
+    "S": {
+      "item": "playpack:infused_plate"
+    }
+  },
+  "result": {
+    "item": "darkutils:wither_plate",
+    "count": 3
+  }
+}

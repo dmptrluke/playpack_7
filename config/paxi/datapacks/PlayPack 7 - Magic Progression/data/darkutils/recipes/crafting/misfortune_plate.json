@@ -1,0 +1,23 @@
+{
+  "type": "crafting_shaped",
+  "group": "darkutils:misfortune_plate",
+  "pattern": [
+    "FBF",
+    "SSS"
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "B": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "S": {
+      "item": "playpack:infused_plate"
+    }
+  },
+  "result": {
+    "item": "darkutils:misfortune_plate",
+    "count": 3
+  }
+}
