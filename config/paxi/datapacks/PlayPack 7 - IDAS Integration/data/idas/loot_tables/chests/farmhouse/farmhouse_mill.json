@@ -56,7 +56,7 @@
         {
           "type": "minecraft:item",
           "weight": 600,
-          "name": "create:dough",
+          "name": "farmersdelight:wheat_dough",
           "functions": [
             {
               "function": "minecraft:set_count",

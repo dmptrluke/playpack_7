@@ -28,6 +28,7 @@
     "forge:rods/{material}",
     "forge:wires/{material}",
     "forge:dough/{material}",
+    "forge:dough/wheat",
     "forge:storage_blocks/{material}",
     "forge:storage_blocks/raw_{material}"
   ],
@@ -83,7 +84,9 @@
     "zinc",
     "flour"
   ],
-  "priorityOverrides": {},
+  "priorityOverrides": {
+    "forge:dough/wheat": "farmersdelight"
+  },
   "customTags": {},
   "tagOwnerships": {},
   "itemTagInheritanceMode": "ALLOW",

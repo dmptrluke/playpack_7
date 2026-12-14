@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "tag": "rusticdelight:syrup" },
+    { "tag": "forge:milk" },
+    { "tag": "forge:eggs" },
+    { "item": "minecraft:wheat" },
+    { "item": "minecraft:wheat" }
+  ],
+  "result": { "item": "autumnity:pancake" }
+}
