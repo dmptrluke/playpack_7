@@ -73,11 +73,12 @@ ServerEvents.recipes(function biofuelRecipes(event) {
         'farmersdelight:cabbage', 'farmersdelight:onion', 'farmersdelight:tomato',
         'farmersdelight:rice', 'farmersdelight:rice_panicle',
         'culturaldelights:corn_cob', 'culturaldelights:eggplant',
-        'culturaldelights:cucumber', 'culturaldelights:avocado',
+        'culturaldelights:cucumber', 'culturaldelights:avocado', 'culturaldelights:white_eggplant',
         'rusticdelight:bell_pepper_green', 'rusticdelight:bell_pepper_red',
-        'rusticdelight:bell_pepper_yellow', 'rusticdelight:cotton_boll',
-        'neapolitan:banana', 'neapolitan:adzuki_beans', 'environmental:plum',
-        'atmospheric:passionfruit', 'atmospheric:yucca_fruit',
+        'rusticdelight:bell_pepper_yellow', 'rusticdelight:bell_pepper_orange',
+        'rusticdelight:bell_pepper_blue', 'rusticdelight:bell_pepper_purple',
+        'rusticdelight:bell_pepper_pink', 'rusticdelight:bell_pepper_black', 'rusticdelight:cotton_boll',
+        'neapolitan:banana', 'neapolitan:adzuki_beans', 'atmospheric:passion_fruit', 'atmospheric:yucca_fruit',
         'windswept:ginger_root', 'windswept:chestnuts'
     ]);
     add('substantial_plants', 1, 2, [
@@ -89,8 +90,9 @@ ServerEvents.recipes(function biofuelRecipes(event) {
     ]);
     add('berries', 1, 1, [
         'minecraft:sweet_berries', 'minecraft:glow_berries',
-        'neapolitan:strawberries', 'environmental:cherries', 'autumnity:foul_berries',
-        '#forge:berries', '#forge:fruits/berries'
+        'neapolitan:strawberries', 'neapolitan:white_strawberries', 'environmental:cherries',
+        'autumnity:foul_berries', 'windswept:wild_berries',
+        '#forge:berries', '#forge:fruits/berries', '#forge:foods/berries'
     ]);
     add('mushrooms', 1, 1, [
         'minecraft:brown_mushroom', 'minecraft:red_mushroom', '#forge:mushrooms'
@@ -104,7 +106,10 @@ ServerEvents.recipes(function biofuelRecipes(event) {
         'minecraft:wheat_seeds', 'minecraft:beetroot_seeds', 'minecraft:melon_seeds',
         'minecraft:pumpkin_seeds', 'minecraft:torchflower_seeds', 'minecraft:pitcher_pod',
         'farmersdelight:cabbage_seeds', 'farmersdelight:tomato_seeds',
-        'culturaldelights:corn_kernels', 'rusticdelight:cotton_seeds', '#forge:seeds'
+        'culturaldelights:corn_kernels', 'culturaldelights:cucumber_seeds',
+        'culturaldelights:eggplant_seeds', 'culturaldelights:avocado_pit',
+        'rusticdelight:cotton_seeds', 'rusticdelight:bell_pepper_seeds',
+        'neapolitan:strawberry_pips', 'neapolitan:mint_sprout', '#forge:seeds'
     ]);
     add('flowers', 1, 1, [
         'minecraft:dandelion', 'minecraft:poppy', 'minecraft:blue_orchid', 'minecraft:allium',
@@ -124,7 +129,8 @@ ServerEvents.recipes(function biofuelRecipes(event) {
         // PlayPack agricultural by-products and small plant materials
         'farmersdelight:straw', 'farmersdelight:tree_bark', 'farmersdelight:cabbage_leaf',
         'farmersdelight:rotten_tomato', 'rusticdelight:coffee_beans',
-        'neapolitan:mint_leaves', 'neapolitan:vanilla_pods', 'neapolitan:dried_vanilla_pods'
+        'neapolitan:mint_leaves', 'neapolitan:vanilla_pods', 'neapolitan:dried_vanilla_pods',
+        'atmospheric:aloe_leaves'
     ]);
 
     // Remove stock recipes by ID even if KubeJS cannot discover their outputs
