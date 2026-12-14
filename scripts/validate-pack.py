@@ -4,6 +4,7 @@
 import hashlib
 import json
 import sys
+from graphlib import CycleError, TopologicalSorter
 from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
 
@@ -106,7 +107,31 @@ def actual_contents(archive, config, lock):
     return files
 
 
+def validate_quests():
+    """Check IDs and dependencies in the JSON-compatible quest chapters."""
+    graph = {}
+    ids = set()
+    for path in Path("config/ftbquests/quests/chapters").glob("*.snbt"):
+        chapter = json.loads(path.read_text())
+        for quest in chapter["quests"]:
+            for obj in [quest, *quest["tasks"], *quest.get("rewards", [])]:
+                key = int(obj["id"], 16)
+                require(key not in ids, f"Duplicate quest object ID in {path}: {key:016X}")
+                ids.add(key)
+            graph[int(quest["id"], 16)] = [int(dep, 16) for dep in quest.get("dependencies", [])]
+
+    for key, deps in graph.items():
+        for dep in deps:
+            require(dep in graph, f"Quest {key:016X} has unknown dependency {dep:016X}")
+    try:
+        TopologicalSorter(graph).prepare()
+    except CycleError as error:
+        cycle = " -> ".join(f"{key:016X}" for key in error.args[1])
+        raise SystemExit(f"Quest dependency cycle: {cycle}") from error
+
+
 def main():
+    validate_quests()
     config = json.loads(Path("pakku.json").read_text())
     lock = json.loads(Path("pakku-lock.json").read_text())
     expected = expected_contents(config, lock)

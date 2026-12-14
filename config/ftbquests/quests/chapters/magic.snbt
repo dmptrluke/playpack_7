@@ -411,7 +411,7 @@
       "y": -4,
       "size": 1,
       "description": [
-        "Brew Arcane Essence into an awkward potion to make a basic Mana Potion. Glowstone Dust upgrades it to the next strength.",
+        "Brew Arcane Essence into an Awkward Potion. Pick up the Mana I bottle for this quest before adding Glowstone Dust to make Mana II.",
         "Mana potions restore mana, but in PlayPack the first two strengths also serve as alchemical ingredients."
       ],
       "tasks": [
@@ -420,13 +420,14 @@
           "type": "item",
           "item": {
             "id": "minecraft:potion",
-            "Count": 1b,
+            "Count": 1,
             "tag": {
               "Potion": "irons_spellbooks:instant_mana_one"
             }
           },
           "consume_items": false,
-          "match_nbt": true
+          "match_nbt": true,
+          "weak_nbt_match": true
         }
       ],
       "rewards": [
@@ -493,7 +494,7 @@
       ],
       "description": [
         "In PlayPack, Warp Dust is brewed rather than crafted. Add an Ender Pearl to an Alchemist Cauldron containing a regular Mana Potion (I or II).",
-        "Each 250 mB of Mana I produces two Warp Dust; Mana II produces four. Both are valid recipes, and the stronger potion is useful when you need larger quantities."
+        "Each Ender Pearl uses 250 mB of potion. Mana I produces two Warp Dust and Mana II produces four."
       ],
       "tasks": [
         {
