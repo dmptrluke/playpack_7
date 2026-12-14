@@ -1,0 +1,18 @@
+English creature and plant descriptions adapted for PlayPack 7 from the following
+MIT-licensed projects by cassiancc and contributors.
+
+Item Descriptions 2.5.4+1.20.1-forge
+https://modrinth.com/mod/item-descriptions/version/LD1xqfoY
+
+Mod Descriptions 12.0
+https://modrinth.com/resourcepack/mod-descriptions/version/AF2NmxaJ
+
+Mod Descriptions credits Liamgrayskull for contributions to Autumnity,
+Neapolitan, Pet Cemetery and Supplementaries, and Ghoules3000 for
+Environmental.
+
+Field Guide 1.27.3 by Evan Bowness supplies the original chorus plant
+description. Its translation key is adapted for the 1.20.1 client.
+https://modrinth.com/mod/field-guide/version/k5gNYcsc
+
+See LICENSE for the MIT licence and copyright notice.
