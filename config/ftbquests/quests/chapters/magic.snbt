@@ -1,0 +1,738 @@
+{
+  "id": "7100000000000002",
+  "group": "7100000000000001",
+  "order_index": 0,
+  "filename": "magic",
+  "title": "Magic",
+  "icon": "irons_spellbooks:copper_spell_book",
+  "subtitle": [
+    "Spellcasting, alchemy and practical magic"
+  ],
+  "default_quest_shape": "circle",
+  "default_hide_dependency_lines": false,
+  "quests": [
+    {
+      "id": "7101000000000001",
+      "title": "A Spark of Magic",
+      "icon": "irons_spellbooks:scroll",
+      "x": -7,
+      "y": -4,
+      "size": 1.25,
+      "description": [
+        "Spell scrolls are a way to try magic without investing in equipment. You can find them while exploring or acquire them from magical traders and enemies.",
+        "A spellbook lets you keep spells ready to cast repeatedly."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000010",
+          "type": "item",
+          "item": "irons_spellbooks:scroll",
+          "consume_items": false,
+          "match_nbt": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000010",
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 8
+        },
+        {
+          "id": "7103000000000011",
+          "type": "item",
+          "item": "minecraft:lapis_lazuli",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "7101000000000002",
+      "title": "Words of Power",
+      "icon": "irons_spellbooks:copper_spell_book",
+      "x": -4.5,
+      "y": -4,
+      "size": 1.25,
+      "description": [
+        "Equip a spellbook in its Curios slot. Different spellbooks offer different capacities and casting bonuses. Equip whichever one suits you; you do not need to start with copper.",
+        "Check the spellcasting keybinds and mana bar before taking your book into combat."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000020",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_equip"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000020",
+          "type": "item",
+          "item": "irons_spellbooks:common_ink",
+          "count": 2
+        },
+        {
+          "id": "7103000000000021",
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "7101000000000003",
+      "title": "The Scribe",
+      "icon": "irons_spellbooks:inscription_table",
+      "x": -4.5,
+      "y": -1.75,
+      "size": 1,
+      "dependencies": [
+        "7101000000000002"
+      ],
+      "description": [
+        "The Inscription Table transfers spells from scrolls into your spellbook. It is the main way to assemble a reusable selection of spells.",
+        "Try choosing a mix of damage, movement and utility spells rather than filling every slot with attacks."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000030",
+          "type": "item",
+          "item": "irons_spellbooks:inscription_table",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000030",
+          "type": "item",
+          "item": "irons_spellbooks:common_ink",
+          "count": 2
+        },
+        {
+          "id": "7103000000000031",
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "7101000000000004",
+      "title": "Written to Order",
+      "icon": "irons_spellbooks:scroll_forge",
+      "x": -7,
+      "y": -1.75,
+      "size": 1,
+      "dependencies": [
+        "7101000000000001"
+      ],
+      "description": [
+        "The Scroll Forge lets you craft scrolls instead of relying on dungeon loot. Ink and the other ingredients determine which spells you can make.",
+        "Use JEI to explore the available recipes."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000040",
+          "type": "item",
+          "item": "irons_spellbooks:scroll_forge",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000040",
+          "type": "item",
+          "item": "irons_spellbooks:common_ink",
+          "count": 3
+        },
+        {
+          "id": "7103000000000041",
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "7101000000000005",
+      "title": "Arcane Smithing",
+      "icon": "irons_spellbooks:arcane_anvil",
+      "x": -2,
+      "y": -1.75,
+      "size": 1.25,
+      "description": [
+        "The Arcane Anvil is useful for improving spell scrolls and modifying magical equipment. It opens several paths beyond simply collecting stronger books."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000050",
+          "type": "item",
+          "item": "irons_spellbooks:arcane_anvil",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000050",
+          "type": "item",
+          "item": "irons_spellbooks:arcane_essence",
+          "count": 6
+        },
+        {
+          "id": "7103000000000051",
+          "type": "item",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "7101000000000006",
+      "title": "Greater Potential",
+      "icon": "irons_spellbooks:rare_ink",
+      "x": -2,
+      "y": 0.5,
+      "size": 0.85,
+      "dependencies": [
+        "7101000000000005"
+      ],
+      "optional": true,
+      "description": [
+        "Use the Arcane Anvil to combine compatible scrolls and improve a spell. Higher-level spells may cost more mana, so stronger is not always more convenient.",
+        "Mark this optional task complete after you have upgraded a scroll."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000060",
+          "type": "checkmark",
+          "title": "Successfully upgrade a spell scroll"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000060",
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 4
+        },
+        {
+          "id": "7103000000000061",
+          "type": "item",
+          "item": "minecraft:lapis_lazuli",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "7101000000000007",
+      "title": "Spellbound Steel",
+      "icon": "minecraft:iron_sword",
+      "x": -4.5,
+      "y": 0.5,
+      "size": 0.85,
+      "dependencies": [
+        "7101000000000005"
+      ],
+      "optional": true,
+      "description": [
+        "Use the Arcane Anvil to imbue a compatible weapon with a spell. This lets a melee fighter keep magic close at hand without committing to a dedicated wizard build.",
+        "Mark this optional task complete after imbuing a weapon."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000070",
+          "type": "checkmark",
+          "title": "Successfully imbue a weapon"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000070",
+          "type": "item",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "id": "7103000000000071",
+          "type": "item",
+          "item": "minecraft:gold_nugget",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "7101000000000008",
+      "title": "Dressed for the Occasion",
+      "icon": "irons_spellbooks:wandering_magician_chestplate",
+      "x": -7,
+      "y": 2.75,
+      "size": 0.85,
+      "optional": true,
+      "description": [
+        "Magical armour can improve particular schools of magic and other casting attributes. Choose a set to suit the spells you actually use.",
+        "Mark this task complete after obtaining at least one piece of school-specific magical armour."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000080",
+          "type": "checkmark",
+          "title": "Obtain a piece of magical school armour"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000080",
+          "type": "item",
+          "item": "minecraft:leather",
+          "count": 4
+        },
+        {
+          "id": "7103000000000081",
+          "type": "item",
+          "item": "minecraft:gold_nugget",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "7101000000000009",
+      "title": "Beyond the Ordinary",
+      "icon": "irons_spellbooks:upgrade_orb",
+      "x": -2,
+      "y": 2.75,
+      "size": 1,
+      "optional": true,
+      "description": [
+        "Upgrade Orbs are the basis of further equipment improvements. Look up the different specialised orbs in JEI and choose bonuses that complement your spell selection."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000090",
+          "type": "item",
+          "item": "irons_spellbooks:upgrade_orb",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000090",
+          "type": "item",
+          "item": "irons_spellbooks:arcane_essence",
+          "count": 4
+        },
+        {
+          "id": "7103000000000091",
+          "type": "item",
+          "item": "minecraft:amethyst_shard",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "710100000000000A",
+      "title": "Forbidden Knowledge",
+      "icon": "irons_spellbooks:necronomicon_spell_book",
+      "x": -4.5,
+      "y": 4.75,
+      "size": 1.35,
+      "optional": true,
+      "description": [
+        "Some of the most remarkable magical treasures are guarded by formidable opponents. Explore the catacombs and challenge the Dead King when you feel ready.",
+        "This is an optional combat milestone, not a requirement for alchemy or magical crafting."
+      ],
+      "tasks": [
+        {
+          "id": "71020000000000A0",
+          "type": "kill",
+          "entity": "irons_spellbooks:dead_king",
+          "value": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71030000000000A0",
+          "type": "item",
+          "item": "irons_spellbooks:uncommon_ink",
+          "count": 4
+        },
+        {
+          "id": "71030000000000A1",
+          "type": "item",
+          "item": "minecraft:gold_ingot",
+          "count": 8
+        },
+        {
+          "id": "71030000000000A2",
+          "type": "item",
+          "item": "numismatics:bevel",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "710100000000000B",
+      "title": "The Alchemist",
+      "icon": "irons_spellbooks:alchemist_cauldron",
+      "x": 4,
+      "y": -4,
+      "size": 1.35,
+      "description": [
+        "The Alchemist Cauldron is more than a brewing vessel: it can process materials in magical liquids and recover useful ingredients.",
+        "PlayPack adds two important uses for this workstation: manufacturing Warp Dust and infusing utility plates."
+      ],
+      "tasks": [
+        {
+          "id": "71020000000000B0",
+          "type": "item",
+          "item": "irons_spellbooks:alchemist_cauldron",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71030000000000B0",
+          "type": "item",
+          "item": "minecraft:glass_bottle",
+          "count": 12
+        },
+        {
+          "id": "71030000000000B1",
+          "type": "item",
+          "item": "minecraft:nether_wart",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "710100000000000C",
+      "title": "Bottled Mana",
+      "icon": "minecraft:potion",
+      "x": 1.5,
+      "y": -4,
+      "size": 1,
+      "description": [
+        "Brew Arcane Essence into an awkward potion to make a basic Mana Potion. Glowstone Dust upgrades it to the next strength.",
+        "Mana potions restore mana, but in PlayPack the first two strengths also serve as alchemical ingredients."
+      ],
+      "tasks": [
+        {
+          "id": "71020000000000C0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:potion",
+            "Count": 1b,
+            "tag": {
+              "Potion": "irons_spellbooks:instant_mana_one"
+            }
+          },
+          "consume_items": false,
+          "match_nbt": true
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71030000000000C0",
+          "type": "item",
+          "item": "minecraft:glass_bottle",
+          "count": 8
+        },
+        {
+          "id": "71030000000000C1",
+          "type": "item",
+          "item": "minecraft:glowstone_dust",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "710100000000000D",
+      "title": "Reclaiming Knowledge",
+      "icon": "irons_spellbooks:common_ink",
+      "x": 4,
+      "y": -1.75,
+      "size": 0.85,
+      "dependencies": [
+        "710100000000000B"
+      ],
+      "optional": true,
+      "description": [
+        "Unwanted scrolls are useful alchemical material. Check the Alchemist Cauldron recipes in JEI for how to recover ink instead of discarding them.",
+        "Mark this optional task complete once you have recycled a scroll."
+      ],
+      "tasks": [
+        {
+          "id": "71020000000000D0",
+          "type": "checkmark",
+          "title": "Recover ink from a spell scroll"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71030000000000D0",
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 4
+        },
+        {
+          "id": "71030000000000D1",
+          "type": "item",
+          "item": "minecraft:glass_bottle",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "710100000000000E",
+      "title": "A Little Applied Magic",
+      "icon": "waystones:warp_dust",
+      "x": 1.5,
+      "y": -1.75,
+      "size": 1.35,
+      "dependencies": [
+        "710100000000000B"
+      ],
+      "description": [
+        "In PlayPack, Warp Dust is brewed rather than crafted. Add an Ender Pearl to an Alchemist Cauldron containing a regular Mana Potion (I or II).",
+        "Each 250 mB of Mana I produces two Warp Dust; Mana II produces four. Both are valid recipes, and the stronger potion is useful when you need larger quantities."
+      ],
+      "tasks": [
+        {
+          "id": "71020000000000E0",
+          "type": "item",
+          "item": "waystones:warp_dust",
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71030000000000E0",
+          "type": "item",
+          "item": "minecraft:ender_pearl",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "710100000000000F",
+      "title": "A Way Home",
+      "icon": "waystones:return_scroll",
+      "x": -0.5,
+      "y": 0.5,
+      "size": 1,
+      "dependencies": [
+        "710100000000000E"
+      ],
+      "description": [
+        "Return Scrolls offer inexpensive travel back to your last activated Waystone. Keep a few on hand when exploring away from a familiar route.",
+        "The pack recipe uses paper, gold nuggets and alchemically produced Warp Dust."
+      ],
+      "tasks": [
+        {
+          "id": "71020000000000F0",
+          "type": "item",
+          "item": "waystones:return_scroll",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71030000000000F0",
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 8
+        },
+        {
+          "id": "71030000000000F1",
+          "type": "item",
+          "item": "supplementaries:rope",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "7101000000000010",
+      "title": "Across the World",
+      "icon": "waystones:waystone",
+      "x": 1.5,
+      "y": 0.5,
+      "size": 1.35,
+      "dependencies": [
+        "710100000000000E"
+      ],
+      "description": [
+        "Waystones form a fast-travel network once they are placed and activated. You can also discover existing Waystones while exploring.",
+        "In PlayPack, crafting a standard Waystone uses Warp Dust, an Eye of Ender, stone bricks and obsidian. The custom recipe is shown in JEI."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000100",
+          "type": "item",
+          "item": "waystones:waystone",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000100",
+          "type": "item",
+          "item": "minecraft:stone_bricks",
+          "count": 32
+        },
+        {
+          "id": "7103000000000101",
+          "type": "item",
+          "item": "minecraft:lantern",
+          "count": 4
+        },
+        {
+          "id": "7103000000000102",
+          "type": "item",
+          "item": "clayworks:terracotta_bricks",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "7101000000000011",
+      "title": "Portable Passage",
+      "icon": "waystones:warp_stone",
+      "x": 3.5,
+      "y": 0.5,
+      "size": 1,
+      "dependencies": [
+        "710100000000000E"
+      ],
+      "optional": true,
+      "description": [
+        "A Warp Stone is a reusable alternative to consumable travel scrolls. PlayPack requires diamonds, Ender Runes, Arcane Ingots and Warp Dust for this more advanced travel tool.",
+        "A network of activated Waystones makes it especially useful."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000110",
+          "type": "item",
+          "item": "waystones:warp_stone",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000110",
+          "type": "item",
+          "item": "numismatics:bevel",
+          "count": 2
+        },
+        {
+          "id": "7103000000000111",
+          "type": "item",
+          "item": "minecraft:cooked_beef",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "7101000000000012",
+      "title": "Enchanted Foundations",
+      "icon": "darkutils:infused_plate",
+      "x": 6.5,
+      "y": -1.75,
+      "size": 1.35,
+      "dependencies": [
+        "710100000000000B"
+      ],
+      "description": [
+        "Not all automation needs gears or electricity. Infuse a Dark Utilities Blank Plate in an Alchemist Cauldron containing 250 mB of Mana Potion I or II.",
+        "Both recipes yield one Infused Plate. These are the foundation of PlayPack's advanced magical traps and effect plates."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000120",
+          "type": "item",
+          "item": "darkutils:infused_plate",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000120",
+          "type": "item",
+          "item": "darkutils:blank_plate",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "7101000000000013",
+      "title": "A Dangerous Floor",
+      "icon": "darkutils:damage_plate",
+      "x": 6.5,
+      "y": 0.5,
+      "size": 1,
+      "dependencies": [
+        "7101000000000012"
+      ],
+      "description": [
+        "Dark Utilities plates can damage creatures that cross them. PlayPack's Damage Plate recipe combines Infused Plates with a golden sword and crimson fungi.",
+        "Experiment with plates in mob processing, and look up the other status-effect and damage variants in JEI."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000130",
+          "type": "item",
+          "item": "darkutils:damage_plate",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000130",
+          "type": "item",
+          "item": "minecraft:stone_bricks",
+          "count": 32
+        },
+        {
+          "id": "7103000000000131",
+          "type": "item",
+          "item": "minecraft:iron_bars",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "7101000000000014",
+      "title": "Moving Without Machinery",
+      "icon": "darkutils:vector_plate_fast",
+      "x": 6.5,
+      "y": 2.75,
+      "size": 1,
+      "optional": true,
+      "description": [
+        "Vector Plates move entities across their surfaces. PlayPack's Fast Vector Plate recipe upgrades basic plates with gold and Arcane Essence, rather than Infused Plates.",
+        "They can be useful in collection systems and mob farms without requiring an electrical or mechanical power supply."
+      ],
+      "tasks": [
+        {
+          "id": "7102000000000140",
+          "type": "item",
+          "item": "darkutils:vector_plate_fast",
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7103000000000140",
+          "type": "item",
+          "item": "darkutils:vector_plate",
+          "count": 8
+        },
+        {
+          "id": "7103000000000141",
+          "type": "item",
+          "item": "minecraft:hopper"
+        }
+      ]
+    }
+  ],
+  "quest_links": []
+}
