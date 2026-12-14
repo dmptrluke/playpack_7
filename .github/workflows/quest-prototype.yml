@@ -36,8 +36,8 @@ jobs:
             java -jar "$RUNNER_TEMP/pakku.jar" credentials set --cf-api-key "$CF_API_KEY"
           fi
           cp pakku-lock.json "$RUNNER_TEMP/original-lock.json"
-          java -jar "$RUNNER_TEMP/pakku.jar" add prj --cf 289412
-          java -jar "$RUNNER_TEMP/pakku.jar" add prj --cf 889915
+          printf '\n%.0s' {1..40} | java -jar "$RUNNER_TEMP/pakku.jar" add prj --cf 289412
+          printf '\n%.0s' {1..40} | java -jar "$RUNNER_TEMP/pakku.jar" add prj --cf 889915
           python3 - <<'PY'
           import json
           import os
