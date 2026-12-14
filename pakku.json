@@ -14,6 +14,9 @@
     },
     "extreme_sound_muffler": {
         "side": "CLIENT"
+    },
+    "spyglass-improvements": {
+        "side": "CLIENT"
     }
   },
   "overrides": [

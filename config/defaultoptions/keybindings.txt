@@ -198,3 +198,4 @@ key_key.buildinggadgets2.range:key.keyboard.r:NONE
 key_key.craftpresence.config_keycode.name:key.keyboard.grave.accent:NONE
 key_gui.xaero_pac_key_open_menu:key.keyboard.apostrophe:NONE
 key_key.observable.profile:key.keyboard.unknown:NONE
+key_key.spyglass-improvements.use:key.keyboard.unknown:NONE
