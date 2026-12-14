@@ -1591,7 +1591,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cloth-config-11.1.136-forge.jar",
+                    "file_name": "cloth-config-11.1.165-forge.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -1600,16 +1600,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
-                    "id": "t8TXrZvZ",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/XDxq18VI/cloth-config-11.1.165-forge.jar",
+                    "id": "XDxq18VI",
                     "parent_id": "9s6osm5g",
                     "hashes": {
-                        "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef",
-                        "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
+                        "sha512": "63b799f6a435851c623caabc9d5209716a81151e7f2f06ff5947dce7e74ffad9da9cf952c9256c23ec4e15e29dbd7d982cb0c8367b1e8ef319aeee496126ff9d",
+                        "sha1": "9649282f21d2c8c5a9b7be819b42a68f16fb4194"
                     },
                     "required_dependencies": [],
-                    "size": 1181413,
-                    "date_published": "2024-09-16T17:13:50.725690Z"
+                    "size": 1182234,
+                    "date_published": "2026-12-13T10:21:35.147486Z"
                 }
             ]
         },
@@ -1704,7 +1704,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "collective-1.20.1-8.96.jar",
+                    "file_name": "collective-1.20.1-8.97.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1715,16 +1715,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/5EnnkvXP/collective-1.20.1-8.96.jar",
-                    "id": "5EnnkvXP",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/AefH2bbv/collective-1.20.1-8.97.jar",
+                    "id": "AefH2bbv",
                     "parent_id": "e0M1UDsY",
                     "hashes": {
-                        "sha512": "250ead0ca69f403170c8c4f9a3c988956a989cd427421ef638528425c27dcad7b05dfcecec3f5837a61b03d2d7f3ce6763154b8c67eb1404044e223a10bd998a",
-                        "sha1": "b5dce6e4ee45c827416db97d75feab4fb4df2e10"
+                        "sha512": "8ff773f385078db50a654f529e77e0653653d672a12b0d56b05773fc8c001c8c2d776c43d4472b96e8563c7bb54b5f9abcd54f253b9dfe8a290f26c8f31e8044",
+                        "sha1": "9193adf9fabec8aaf281a691030812716c3c569f"
                     },
                     "required_dependencies": [],
-                    "size": 1191303,
-                    "date_published": "2026-12-12T15:40:41.841118Z"
+                    "size": 1208910,
+                    "date_published": "2026-12-13T15:35:16.756210Z"
                 }
             ]
         },
@@ -8825,7 +8825,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+                    "file_name": "supermartijn642corelib-1.1.28-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -8834,16 +8834,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/RMsR3iD9/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
-                    "id": "RMsR3iD9",
+                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/hPhGpljW/supermartijn642corelib-1.1.28-forge-mc1.20.1.jar",
+                    "id": "hPhGpljW",
                     "parent_id": "rOUBggPv",
                     "hashes": {
-                        "sha512": "ee7ff7e16df894b2e0633f08c89f7049ca310d16e566f48d6007d69ab82251b02a0d19a1e8aeec7145ba0dfa2ced4dcbc35d4f04735da6bfbc96a696176cf6ee",
-                        "sha1": "e2218c2f3381f395149f40a72aa8598a3c6f70e6"
+                        "sha512": "1bb5e1c92db60171ff32ec91906a8f74b3c4f9886f3e0fd55335aa4833a06e436c6258c13a32a4d2b6eaadfc7e89566314de24a52ccea843d563e18133820937",
+                        "sha1": "11c0c8914578e1fffae301cf137be51ccdd2f74e"
                     },
                     "required_dependencies": [],
-                    "size": 783485,
-                    "date_published": "2026-12-06T22:30:20.006520Z"
+                    "size": 783719,
+                    "date_published": "2026-12-13T22:01:57.918870Z"
                 }
             ]
         },
