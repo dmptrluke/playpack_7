@@ -13,8 +13,8 @@
 		allowOpeningFromSlot = false
 		#Prevents more than one player from accessing the backpack at the same time when it's placed on the ground
 		preventMultiplePlayersAccess = false
-		#Backpack immune to any damage source (lava, fire), can't be destroyed, never disappears as floating item
-		invulnerableBackpack = true
+		#Allows swapping tools between tool slots and the player’s inventory via a quick-swap menu
+		allowToolSwapping = true
 		#Tool slots accept any item
 		toolSlotsAcceptEverything = false
 		#List of items that can be put in tool slots (Use registry names, for example: "minecraft:apple", "minecraft:flint")
@@ -23,6 +23,14 @@
 		blacklistedItems = []
 		#Allows putting shulker boxes and other items with inventory in backpack
 		allowShulkerBoxes = false
+		#Prevents the backpack from despawning when dropped on the ground
+		neverDespawn = true
+		#Makes the backpack fire-resistant (won't burn in fire or lava)
+		fireResistant = true
+		#Makes the backpack explosion-resistant (won't be destroyed by explosions)
+		explosionResistant = true
+		#Makes the backpack resistant to all types of damage (e.g., cactus damage). This also includes fire and explosions, but does not grant void protection
+		invulnerableBackpack = true
 		#Prevents backpack disappearing in void, spawns floating backpack above minimum Y when player dies in void
 		voidProtection = true
 		#Places backpack at place where player died
@@ -111,8 +119,11 @@
 			tankCapacity = 1000
 
 	[server.backpackUpgrades]
+		enableSleepingBag = true
 		enableTanksUpgrade = true
 		enableCraftingUpgrade = true
+		enableAnvilUpgrade = true
+		enableStonecutterUpgrade = true
 		enableFurnaceUpgrade = true
 		enableSmokerUpgrade = true
 		enableBlastFurnaceUpgrade = true

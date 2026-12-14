@@ -203,6 +203,9 @@
 		#Whether the players hitbox should be expanded to the size of the contraption hitbox.
 		#[Technical]
 		syncPlayerPickupHitboxWithContraptionHitbox = false
+		#.
+		#Prevent block drops when a contraption is placed inside existing blocks.
+		noDropWhenContraptionReplaceBlocks = false
 
 	#.
 	#Configure speed/capacity levels for requirements and indicators.
@@ -411,7 +414,7 @@
 	#.
 	#The amount of Schematics a player can upload until previous ones are overwritten.
 	#Range: > 1
-	maxSchematics = 256
+	maxSchematics = 64
 	#.
 	#[in Bytes]
 	#The maximum packet size uploaded Schematics are split into.
