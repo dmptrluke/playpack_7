@@ -10,7 +10,7 @@
       },
       "unitWorth": 900,
       "rarity": "RARE",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_travelersbackpack_blue_sleeping_bag": {
       "type": "item",
@@ -20,7 +20,7 @@
         "max": 2
       },
       "unitWorth": 160,
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_supplementaries_quiver": {
       "type": "item",
@@ -31,7 +31,7 @@
       },
       "unitWorth": 350,
       "rarity": "UNCOMMON",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_supplementaries_slingshot": {
       "type": "item",
@@ -41,7 +41,7 @@
         "max": 1
       },
       "unitWorth": 150,
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_create_copper_diving_helmet": {
       "type": "item",
@@ -52,7 +52,7 @@
       },
       "unitWorth": 410,
       "rarity": "UNCOMMON",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_create_copper_diving_boots": {
       "type": "item",
@@ -63,7 +63,7 @@
       },
       "unitWorth": 360,
       "rarity": "UNCOMMON",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_create_copper_backtank": {
       "type": "item",
@@ -74,7 +74,7 @@
       },
       "unitWorth": 1000,
       "rarity": "RARE",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_immersive_aircraft_propeller": {
       "type": "item",
@@ -85,7 +85,7 @@
       },
       "unitWorth": 760,
       "rarity": "UNCOMMON",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_immersive_aircraft_hull": {
       "type": "item",
@@ -95,7 +95,7 @@
         "max": 2
       },
       "unitWorth": 510,
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_savage_and_ravage_blast_proof_plating": {
       "type": "item",
@@ -106,7 +106,7 @@
       },
       "unitWorth": 730,
       "rarity": "UNCOMMON",
-      "weightMult": 1.66667
+      "weightMult": 1.58273
     },
     "item_exposure_camera": {
       "type": "item",
@@ -117,7 +117,7 @@
       },
       "unitWorth": 980,
       "rarity": "UNCOMMON",
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_exposure_camera_stand": {
       "type": "item",
@@ -127,7 +127,7 @@
         "max": 2
       },
       "unitWorth": 180,
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_exposure_black_and_white_film": {
       "type": "item",
@@ -137,7 +137,7 @@
         "max": 3
       },
       "unitWorth": 480,
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_exposure_color_film": {
       "type": "item",
@@ -148,7 +148,7 @@
       },
       "unitWorth": 750,
       "rarity": "UNCOMMON",
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_exposure_high_sensitivity_black_and_white_film": {
       "type": "item",
@@ -159,7 +159,7 @@
       },
       "unitWorth": 520,
       "rarity": "UNCOMMON",
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_exposure_album": {
       "type": "item",
@@ -170,7 +170,7 @@
       },
       "unitWorth": 320,
       "rarity": "UNCOMMON",
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_supplementaries_altimeter": {
       "type": "item",
@@ -181,7 +181,7 @@
       },
       "unitWorth": 410,
       "rarity": "UNCOMMON",
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_immersive_aircraft_telescope": {
       "type": "item",
@@ -192,7 +192,7 @@
       },
       "unitWorth": 350,
       "rarity": "UNCOMMON",
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_minecraft_compass": {
       "type": "item",
@@ -202,7 +202,7 @@
         "max": 1
       },
       "unitWorth": 700,
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_minecraft_map": {
       "type": "item",
@@ -212,7 +212,7 @@
         "max": 1
       },
       "unitWorth": 800,
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_minecraft_spyglass": {
       "type": "item",
@@ -222,7 +222,7 @@
         "max": 1
       },
       "unitWorth": 200,
-      "weightMult": 1.25
+      "weightMult": 1.18704
     },
     "item_supplementaries_rope": {
       "type": "item",
@@ -232,7 +232,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_supplementaries_rope_arrow": {
       "type": "item",
@@ -242,7 +242,7 @@
         "max": 16
       },
       "unitWorth": 65,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_savage_and_ravage_mischief_arrow": {
       "type": "item",
@@ -252,7 +252,7 @@
         "max": 24
       },
       "unitWorth": 35,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_savage_and_ravage_spore_bomb": {
       "type": "item",
@@ -263,7 +263,7 @@
       },
       "unitWorth": 380,
       "rarity": "UNCOMMON",
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_windswept_frost_arrow": {
       "type": "item",
@@ -273,7 +273,7 @@
         "max": 36
       },
       "unitWorth": 25,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_mynethersdelight_powdery_torch": {
       "type": "item",
@@ -283,7 +283,7 @@
         "max": 24
       },
       "unitWorth": 40,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_mynethersdelight_hotdog": {
       "type": "item",
@@ -293,7 +293,7 @@
         "max": 8
       },
       "unitWorth": 155,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_farmersdelight_chicken_sandwich": {
       "type": "item",
@@ -303,7 +303,7 @@
         "max": 8
       },
       "unitWorth": 180,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_farmersdelight_hamburger": {
       "type": "item",
@@ -313,7 +313,7 @@
         "max": 6
       },
       "unitWorth": 200,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_farmersdelight_dumplings": {
       "type": "item",
@@ -323,7 +323,7 @@
         "max": 16
       },
       "unitWorth": 55,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_brewinandchewin_jerky": {
       "type": "item",
@@ -333,7 +333,7 @@
         "max": 12
       },
       "unitWorth": 75,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_oceansdelight_honey_fried_kelp": {
       "type": "item",
@@ -343,7 +343,7 @@
         "max": 12
       },
       "unitWorth": 50,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_minecraft_arrow": {
       "type": "item",
@@ -353,7 +353,7 @@
         "max": 48
       },
       "unitWorth": 12,
-      "weightMult": 0.8
+      "weightMult": 0.7597
     },
     "item_friendsandfoes_barnacle_tooth": {
       "type": "item",
@@ -363,7 +363,7 @@
         "max": 6
       },
       "unitWorth": 180,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_upgrade_aquatic_thrasher_tooth": {
       "type": "item",
@@ -373,7 +373,7 @@
         "max": 6
       },
       "unitWorth": 140,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_windswept_frozen_branch": {
       "type": "item",
@@ -383,7 +383,7 @@
         "max": 8
       },
       "unitWorth": 100,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_windswept_elder_feather": {
       "type": "item",
@@ -394,7 +394,7 @@
       },
       "unitWorth": 220,
       "rarity": "UNCOMMON",
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_savage_and_ravage_creeper_spores": {
       "type": "item",
@@ -404,7 +404,7 @@
         "max": 12
       },
       "unitWorth": 65,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_mynethersdelight_hoglin_hide": {
       "type": "item",
@@ -414,7 +414,7 @@
         "max": 6
       },
       "unitWorth": 140,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_endermanoverhaul_icy_pearl": {
       "type": "item",
@@ -425,7 +425,7 @@
       },
       "unitWorth": 280,
       "rarity": "UNCOMMON",
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_endermanoverhaul_bubble_pearl": {
       "type": "item",
@@ -436,7 +436,7 @@
       },
       "unitWorth": 280,
       "rarity": "UNCOMMON",
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_autumnity_snail_shell_piece": {
       "type": "item",
@@ -446,7 +446,7 @@
         "max": 12
       },
       "unitWorth": 65,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
     },
     "item_environmental_yak_hair": {
       "type": "item",
@@ -456,7 +456,61 @@
         "max": 12
       },
       "unitWorth": 55,
-      "weightMult": 0.82353
+      "weightMult": 0.78205
+    },
+    "item_minecraft_potion_night_vision": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 350,
+      "nbt": "{Potion:\"minecraft:night_vision\"}",
+      "weightMult": 0.7597
+    },
+    "item_minecraft_potion_water_breathing": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 400,
+      "nbt": "{Potion:\"minecraft:water_breathing\"}",
+      "weightMult": 0.7597
+    },
+    "item_minecraft_potion_fire_resistance": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 500,
+      "nbt": "{Potion:\"minecraft:fire_resistance\"}",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.56978
+    },
+    "item_minecraft_golden_carrot": {
+      "type": "item",
+      "content": "minecraft:golden_carrot",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 90,
+      "weightMult": 0.7597
+    },
+    "item_minecraft_torch": {
+      "type": "item",
+      "content": "minecraft:torch",
+      "amount": {
+        "min": 24,
+        "max": 64
+      },
+      "unitWorth": 10,
+      "weightMult": 0.56978
     }
   }
 }

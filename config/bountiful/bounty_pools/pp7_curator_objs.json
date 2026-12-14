@@ -1,51 +1,157 @@
 {
   "replace": true,
   "content": {
-    "item_plushie_buddies_fabric": {
+    "item_minecraft_iron_ingot": {
       "type": "item",
-      "content": "plushie_buddies:fabric",
+      "content": "minecraft:iron_ingot",
       "amount": {
         "min": 2,
-        "max": 16
+        "max": 32
       },
-      "unitWorth": 110,
-      "weightMult": 2.83333
+      "unitWorth": 60,
+      "weightMult": 4.5
     },
-    "item_plushie_buddies_thread": {
+    "item_minecraft_gold_ingot": {
       "type": "item",
-      "content": "plushie_buddies:thread",
+      "content": "minecraft:gold_ingot",
       "amount": {
-        "min": 4,
+        "min": 2,
         "max": 24
       },
-      "unitWorth": 40,
-      "weightMult": 2.83333
+      "unitWorth": 90,
+      "weightMult": 3
     },
-    "item_plushie_buddies_stuffing": {
+    "item_minecraft_emerald": {
       "type": "item",
-      "content": "plushie_buddies:stuffing",
+      "content": "minecraft:emerald",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 120,
+      "weightMult": 4
+    },
+    "item_minecraft_diamond": {
+      "type": "item",
+      "content": "minecraft:diamond",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 800,
+      "weightMult": 1
+    },
+    "item_minecraft_amethyst_shard": {
+      "type": "item",
+      "content": "minecraft:amethyst_shard",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 35,
+      "weightMult": 2.25
+    },
+    "item_minecraft_amethyst_cluster": {
+      "type": "item",
+      "content": "minecraft:amethyst_cluster",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 250,
+      "weightMult": 0.75
+    },
+    "item_tag_quark_corundum": {
+      "type": "item_tag",
+      "content": "quark:corundum",
+      "name": "Corundum (any colour)",
       "amount": {
         "min": 2,
         "max": 12
       },
-      "unitWorth": 140,
-      "weightMult": 2.83333,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "minecraft:white_wool"
-        }
-      ]
+      "unitWorth": 120,
+      "weightMult": 1.5
     },
-    "item_plushie_buddies_sewing_needle": {
+    "item_minecraft_raw_gold": {
       "type": "item",
-      "content": "plushie_buddies:sewing_needle",
+      "content": "minecraft:raw_gold",
       "amount": {
-        "min": 2,
+        "min": 3,
         "max": 16
       },
-      "unitWorth": 55,
-      "weightMult": 2.83333
+      "unitWorth": 90,
+      "weightMult": 1.75
+    },
+    "item_minecraft_lapis_lazuli": {
+      "type": "item",
+      "content": "minecraft:lapis_lazuli",
+      "amount": {
+        "min": 6,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "weightMult": 2.5
+    },
+    "item_minecraft_quartz": {
+      "type": "item",
+      "content": "minecraft:quartz",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 45,
+      "weightMult": 2.25
+    },
+    "item_minecraft_prismarine_crystals": {
+      "type": "item",
+      "content": "minecraft:prismarine_crystals",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 110,
+      "weightMult": 1.5
+    },
+    "item_tag_minecraft_decorated_pot_sherds": {
+      "type": "item_tag",
+      "content": "minecraft:decorated_pot_sherds",
+      "name": "Pottery Sherd (any pattern)",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 650,
+      "weightMult": 0.5
+    },
+    "item_minecraft_decorated_pot": {
+      "type": "item",
+      "content": "minecraft:decorated_pot",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 180,
+      "weightMult": 2
+    },
+    "item_minecraft_brush": {
+      "type": "item",
+      "content": "minecraft:brush",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 160,
+      "weightMult": 2.25
+    },
+    "item_minecraft_nautilus_shell": {
+      "type": "item",
+      "content": "minecraft:nautilus_shell",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 400,
+      "weightMult": 1.25
     },
     "item_farmersdelight_canvas": {
       "type": "item",
@@ -55,7 +161,7 @@
         "max": 24
       },
       "unitWorth": 35,
-      "weightMult": 2.83333,
+      "weightMult": 2,
       "forbids": [
         {
           "type": "item",
@@ -71,26 +177,6 @@
         }
       ]
     },
-    "item_farmersdelight_canvas_rug": {
-      "type": "item",
-      "content": "farmersdelight:canvas_rug",
-      "amount": {
-        "min": 4,
-        "max": 32
-      },
-      "unitWorth": 18,
-      "weightMult": 2.83333,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "farmersdelight:canvas"
-        },
-        {
-          "type": "item",
-          "content": "farmersdelight:straw"
-        }
-      ]
-    },
     "item_etched_music_label": {
       "type": "item",
       "content": "etched:music_label",
@@ -99,7 +185,7 @@
         "max": 20
       },
       "unitWorth": 50,
-      "weightMult": 2.6,
+      "weightMult": 1.75,
       "forbids": [
         {
           "type": "item",
@@ -115,7 +201,7 @@
         "max": 10
       },
       "unitWorth": 150,
-      "weightMult": 2.6,
+      "weightMult": 1.75,
       "forbids": [
         {
           "type": "item",
@@ -127,32 +213,6 @@
         }
       ]
     },
-    "item_labels_label": {
-      "type": "item",
-      "content": "labels:label",
-      "amount": {
-        "min": 4,
-        "max": 32
-      },
-      "unitWorth": 12,
-      "weightMult": 2.6
-    },
-    "item_supplementaries_blackboard": {
-      "type": "item",
-      "content": "supplementaries:blackboard",
-      "amount": {
-        "min": 2,
-        "max": 16
-      },
-      "unitWorth": 45,
-      "weightMult": 2.6,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "supplementaries:soap"
-        }
-      ]
-    },
     "item_minecraft_book": {
       "type": "item",
       "content": "minecraft:book",
@@ -161,7 +221,7 @@
         "max": 16
       },
       "unitWorth": 85,
-      "weightMult": 2.6,
+      "weightMult": 1.875,
       "forbids": [
         {
           "type": "item",
@@ -177,7 +237,7 @@
         "max": 12
       },
       "unitWorth": 120,
-      "weightMult": 2.5
+      "weightMult": 1.2
     },
     "item_exposure_glass_photograph_frame": {
       "type": "item",
@@ -187,7 +247,7 @@
         "max": 10
       },
       "unitWorth": 145,
-      "weightMult": 2.5,
+      "weightMult": 1.2,
       "forbids": [
         {
           "type": "item",
@@ -203,7 +263,7 @@
         "max": 3
       },
       "unitWorth": 480,
-      "weightMult": 2.5,
+      "weightMult": 1.2,
       "forbids": [
         {
           "type": "item",
@@ -223,7 +283,7 @@
         "max": 2
       },
       "unitWorth": 750,
-      "weightMult": 2.5,
+      "weightMult": 1.2,
       "forbids": [
         {
           "type": "item",
@@ -239,95 +299,11 @@
         "max": 3
       },
       "unitWorth": 520,
-      "weightMult": 2.5,
+      "weightMult": 1.2,
       "forbids": [
         {
           "type": "item",
           "content": "minecraft:bone_meal"
-        }
-      ]
-    },
-    "item_plushie_buddies_plushie_chicken": {
-      "type": "item",
-      "content": "plushie_buddies:plushie_chicken",
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 350,
-      "weightMult": 1.25,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "plushie_buddies:fabric"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:sewing_needle"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:stuffing"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:thread"
-        }
-      ]
-    },
-    "item_plushie_buddies_plushie_cow": {
-      "type": "item",
-      "content": "plushie_buddies:plushie_cow",
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 350,
-      "weightMult": 1.25,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "plushie_buddies:fabric"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:sewing_needle"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:stuffing"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:thread"
-        }
-      ]
-    },
-    "item_plushie_buddies_plushie_pig": {
-      "type": "item",
-      "content": "plushie_buddies:plushie_pig",
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 350,
-      "weightMult": 1.25,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "plushie_buddies:fabric"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:sewing_needle"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:stuffing"
-        },
-        {
-          "type": "item",
-          "content": "plushie_buddies:thread"
         }
       ]
     },
@@ -339,7 +315,7 @@
         "max": 16
       },
       "unitWorth": 60,
-      "weightMult": 1.25,
+      "weightMult": 1.875,
       "forbids": [
         {
           "type": "item",
@@ -359,7 +335,7 @@
         "max": 32
       },
       "unitWorth": 40,
-      "weightMult": 1.25
+      "weightMult": 1.875
     },
     "item_minecraft_paper": {
       "type": "item",
@@ -369,7 +345,7 @@
         "max": 48
       },
       "unitWorth": 12,
-      "weightMult": 1.25,
+      "weightMult": 1.875,
       "forbids": [
         {
           "type": "item",
