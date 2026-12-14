@@ -69,9 +69,11 @@ jobs:
               ref = os.environ["GITHUB_REF"]
               if subprocess.check_output(["git", "cat-file", "-t", ref], text=True).strip() != "tag":
                   raise SystemExit(f"Release tag must be annotated: {tag}")
-              notes = subprocess.check_output(
-                  ["git", "for-each-ref", "--format=%(contents)", ref], text=True
-              ).strip()
+              # Keep the original line breaks, including those in the first paragraph.
+              contents, signature = subprocess.check_output(
+                  ["git", "for-each-ref", "--format=%(contents)%00%(contents:signature)", ref], text=True
+              ).removesuffix("\n").split("\0", 1)
+              notes = contents.removesuffix(signature).strip()
           loader, = lock["loaders"]
           minecraft, = lock["mc_versions"]
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
