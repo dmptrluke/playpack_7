@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "darkutils:alert_plate",
+              "darkutils:damage_plate",
+              "darkutils:damage_plate_maim",
+              "darkutils:darkness_plate",
+              "darkutils:fatigue_plate",
+              "darkutils:flame_plate",
+              "darkutils:frost_plate",
+              "darkutils:hunger_plate",
+              "darkutils:levitation_plate",
+              "darkutils:misfortune_plate",
+              "darkutils:omen_plate",
+              "darkutils:poison_plate",
+              "darkutils:slowfall_plate",
+              "darkutils:slowness_plate",
+              "darkutils:weakness_plate",
+              "darkutils:wither_plate"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

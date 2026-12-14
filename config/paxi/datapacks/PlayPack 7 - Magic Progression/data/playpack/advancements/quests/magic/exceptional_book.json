@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "irons_spellbooks:netherite_spell_book",
+              "irons_spellbooks:dragonskin_spell_book",
+              "irons_spellbooks:druidic_spell_book",
+              "irons_spellbooks:ice_spell_book",
+              "irons_spellbooks:cursed_doll_spell_book",
+              "irons_spellbooks:necronomicon_spell_book",
+              "irons_spellbooks:evoker_spell_book",
+              "irons_spellbooks:legendary_spell_book"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

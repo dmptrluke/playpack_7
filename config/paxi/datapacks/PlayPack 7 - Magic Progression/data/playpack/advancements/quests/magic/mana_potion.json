@@ -1,0 +1,64 @@
+{
+  "criteria": {
+    "one": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:potion"
+            ],
+            "nbt": "{Potion:\"irons_spellbooks:instant_mana_one\"}"
+          }
+        ]
+      }
+    },
+    "two": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:potion"
+            ],
+            "nbt": "{Potion:\"irons_spellbooks:instant_mana_two\"}"
+          }
+        ]
+      }
+    },
+    "three": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:potion"
+            ],
+            "nbt": "{Potion:\"irons_spellbooks:instant_mana_three\"}"
+          }
+        ]
+      }
+    },
+    "four": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:potion"
+            ],
+            "nbt": "{Potion:\"irons_spellbooks:instant_mana_four\"}"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "one",
+      "two",
+      "three",
+      "four"
+    ]
+  ]
+}

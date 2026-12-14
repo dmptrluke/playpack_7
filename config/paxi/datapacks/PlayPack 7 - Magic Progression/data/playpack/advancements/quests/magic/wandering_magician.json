@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "irons_spellbooks:wandering_magician_helmet",
+              "irons_spellbooks:wandering_magician_chestplate",
+              "irons_spellbooks:wandering_magician_leggings",
+              "irons_spellbooks:wandering_magician_boots"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

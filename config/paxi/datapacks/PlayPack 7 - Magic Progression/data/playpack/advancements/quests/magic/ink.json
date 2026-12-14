@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "irons_spellbooks:uncommon_ink",
+              "irons_spellbooks:rare_ink",
+              "irons_spellbooks:epic_ink",
+              "irons_spellbooks:legendary_ink"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

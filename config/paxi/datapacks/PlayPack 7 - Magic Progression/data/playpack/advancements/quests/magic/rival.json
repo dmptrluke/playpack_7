@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "pyromancer": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:pyromancer"
+        }
+      }
+    },
+    "cryomancer": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:cryomancer"
+        }
+      }
+    },
+    "archevoker": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:archevoker"
+        }
+      }
+    },
+    "necromancer": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:necromancer"
+        }
+      }
+    },
+    "cultist": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:cultist"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "pyromancer",
+      "cryomancer",
+      "archevoker",
+      "necromancer",
+      "cultist"
+    ]
+  ]
+}
