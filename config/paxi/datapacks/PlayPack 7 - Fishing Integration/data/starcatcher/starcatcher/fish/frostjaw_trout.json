@@ -66,9 +66,10 @@
       "type": "starcatcher:biome",
       "biomes": [
         "#starcatcher:is_cold_lake",
-        "terralith:alpine_grove",
-        "windswept:tundra",
-        "windswept:snowy_pine_barrens"
+        "#playpack:habitat/rocky_highlands",
+        "#playpack:fishing/highlands",
+        "#playpack:habitat/snowy",
+        "minecraft:frozen_river"
       ],
       "blacklist": []
     },

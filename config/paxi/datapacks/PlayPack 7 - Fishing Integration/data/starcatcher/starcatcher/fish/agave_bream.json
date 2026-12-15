@@ -73,8 +73,9 @@
       "type": "starcatcher:biome",
       "biomes": [
         "#starcatcher:is_warm_lake",
-        "terralith:red_oasis",
-        "terralith:ancient_sands"
+        "#playpack:habitat/badlands",
+        "terralith:ancient_sands",
+        "terralith:red_oasis"
       ],
       "blacklist": []
     },

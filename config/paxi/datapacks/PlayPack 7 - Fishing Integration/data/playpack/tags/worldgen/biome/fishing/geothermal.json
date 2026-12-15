@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "atmospheric:hot_springs",
+    "terralith:yellowstone",
+    "terralith:caldera",
+    "terralith:volcanic_crater",
+    "terralith:volcanic_peaks"
+  ]
+}

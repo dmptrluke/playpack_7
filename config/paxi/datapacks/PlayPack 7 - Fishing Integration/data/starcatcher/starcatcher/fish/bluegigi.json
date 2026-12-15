@@ -50,7 +50,7 @@
       "type": "starcatcher:biome",
       "biomes": [
         "#starcatcher:is_river",
-        "#atmospheric:is_rainforest"
+        "#playpack:habitat/tropical"
       ],
       "blacklist": [
         "#starcatcher:is_cold_river"

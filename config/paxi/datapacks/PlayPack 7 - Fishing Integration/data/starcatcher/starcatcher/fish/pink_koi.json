@@ -50,9 +50,7 @@
       "type": "starcatcher:biome",
       "biomes": [
         "#starcatcher:is_cherry_grove",
-        "terralith:sakura_grove",
-        "terralith:sakura_valley",
-        "terralith:snowy_cherry_grove"
+        "#playpack:fishing/sakura"
       ],
       "blacklist": []
     },

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "terralith:red_oasis",
+    "terralith:desert_oasis",
+    "terralith:lush_desert",
+    "atmospheric:flourishing_dunes"
+  ]
+}

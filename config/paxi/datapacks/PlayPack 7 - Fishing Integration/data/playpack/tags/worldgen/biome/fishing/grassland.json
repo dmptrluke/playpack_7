@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "autumnity:pumpkin_fields",
+    "terralith:shield_clearing",
+    "terralith:shrubland",
+    "terralith:steppe",
+    "terralith:valley_clearing",
+    "terralith:skylands_summer"
+  ]
+}
