@@ -1,6 +1,7 @@
 {
   "gui.starcatcher.vanilla_rod_disabled": "Craft this rod with a hook and bobber to make a Starcatcher's Rod.",
   "block.starcatcher.clam": "Pearl Oyster",
+  "item.starcatcher.boner_rod": "Bone Rod",
   "item.starcatcher.pearl": "Saltwater Pearl",
   "tooltip.starcatcher.clam.0": "Place a Pearl Oyster on sand and give it time to open. Right-click to collect a Saltwater Pearl.",
   "tooltip.starcatcher.pearl.0": "Harvested from a Pearl Oyster.",

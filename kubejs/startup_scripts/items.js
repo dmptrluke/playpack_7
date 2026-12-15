@@ -10,3 +10,9 @@ StartupEvents.registry('item', event => {
         })
         .glow(true);
 });
+
+ItemEvents.modification(event => {
+    event.modify(/^starcatcher:.*_rod$/, item => {
+        item.rarity = 'common';
+    });
+});
