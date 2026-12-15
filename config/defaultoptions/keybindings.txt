@@ -204,3 +204,7 @@ key_key.cycleRight:key.keyboard.unknown:NONE
 key_key.fieldguide.open:key.keyboard.f6:NONE
 key_key.relics.ability_list:key.keyboard.grave.accent:NONE
 key_gui.xaero_pac_key_open_party_screen:key.keyboard.unknown:NONE
+key_key.wildskies.star_view:key.keyboard.0:NONE
+key_key.starcatcher.open_guide:key.keyboard.page.up:NONE
+key_key.starcatcher.open_star_in_guide:key.keyboard.page.down:NONE
+key_key.starcatcher.expand_tournament:key.keyboard.delete:NONE

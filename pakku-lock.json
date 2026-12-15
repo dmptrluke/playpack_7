@@ -4356,6 +4356,43 @@
             ]
         },
         {
+            "pakku_id": "7Xhax8kEy4cPanIa",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "fancytabsections"
+            },
+            "name": {
+                "modrinth": "Fancy Tab Sections"
+            },
+            "id": {
+                "modrinth": "K0NYarUG"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "fancytabsections-6.3-FORGE-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/K0NYarUG/versions/i8dJmNmT/fancytabsections-6.3-FORGE-1.20.1.jar",
+                    "id": "i8dJmNmT",
+                    "parent_id": "K0NYarUG",
+                    "hashes": {
+                        "sha512": "edb712dde35707b8eb976a1def66211df041564364d25882545877560ec42910213a2eb687a453c0476a4a85357333babd4e0a1a55c01b25050f5800ecf49f65",
+                        "sha1": "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d"
+                    },
+                    "required_dependencies": [],
+                    "size": 92087,
+                    "date_published": "2026-11-15T01:22:56.810634Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Py5gmvguZnzXUb75",
             "type": "MOD",
             "side": "CLIENT",
@@ -5902,6 +5939,43 @@
                     ],
                     "size": 50042,
                     "date_published": "2023-06-28T05:09:37.584543Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "xpSoADdmqWBA0JKJ",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "libtooltips"
+            },
+            "name": {
+                "modrinth": "LibTooltips"
+            },
+            "id": {
+                "modrinth": "L95W3cqk"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "libtooltips-4.0-FORGE-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/L95W3cqk/versions/KxEZ2MH4/libtooltips-4.0-FORGE-1.20.1.jar",
+                    "id": "KxEZ2MH4",
+                    "parent_id": "L95W3cqk",
+                    "hashes": {
+                        "sha512": "776961ac74af9353c69ade042e3060783b97531116cdfd69f596645ea6bdbc538d9e157ef428618d177012c23ab6dc2f47c78a7ea77a14cc5b0d576f564507cb",
+                        "sha1": "ced538640457fc87bc933a6b4cef77c5984fd477"
+                    },
+                    "required_dependencies": [],
+                    "size": 101723,
+                    "date_published": "2026-12-12T00:50:07.077678Z"
                 }
             ]
         },
@@ -8654,6 +8728,92 @@
             ]
         },
         {
+            "pakku_id": "gBiLcxGOf2zKEhVs",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "starstruck-the_letter_a"
+            },
+            "name": {
+                "modrinth": "StarStruck"
+            },
+            "id": {
+                "modrinth": "wP1VJAiL"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "starstruck-1.1.4+1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/wP1VJAiL/versions/LZBPht86/starstruck-1.1.4+1.20.1.jar",
+                    "id": "LZBPht86",
+                    "parent_id": "wP1VJAiL",
+                    "hashes": {
+                        "sha512": "f1a23c169ef4fc002265c9a133e155109ac09905e224835d11891589b954aaa786da9115f5d1052cc789d300934701280eaf63949ffee18a830598ed70ff541e",
+                        "sha1": "5c04c7fcd8b99ece8092a8a9b672e103a07ffc10"
+                    },
+                    "required_dependencies": [
+                        "8BmcQJ2H",
+                        "vvuO3ImH"
+                    ],
+                    "size": 1350264,
+                    "date_published": "2026-11-22T02:08:06.536415Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ylkF3lzFiSVeUcP0",
+            "pakku_links": [
+                "7fcvVdNzB3QtYtFb",
+                "xpSoADdmqWBA0JKJ",
+                "7Xhax8kEy4cPanIa"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "starcatcher"
+            },
+            "name": {
+                "modrinth": "Starcatcher"
+            },
+            "id": {
+                "modrinth": "h2jXvxNR"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "starcatcher-5.0-FORGE-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/5UiJY0b1/starcatcher-5.0-FORGE-1.20.1.jar",
+                    "id": "5UiJY0b1",
+                    "parent_id": "h2jXvxNR",
+                    "hashes": {
+                        "sha512": "56c7d7aa99e91d191fc1e5254b3d32ec69db95a0c1dd6b311b763faddc4ee23c8ac98118f269d5c61ea6236e7d4de8a44a441e0a13dec1c504b710c0eb8b2847",
+                        "sha1": "476b2382bcff473988f3c4b2cdd91ba04a1d3e22"
+                    },
+                    "required_dependencies": [
+                        "L95W3cqk",
+                        "niDbB1Li",
+                        "K0NYarUG"
+                    ],
+                    "size": 7836569,
+                    "date_published": "2026-12-13T02:44:39.191676Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "fi2OG1p0GE1MqMyw",
             "type": "MOD",
             "side": "BOTH",
@@ -10713,6 +10873,43 @@
                     "required_dependencies": [],
                     "size": 3114590,
                     "date_published": "2023-09-05T08:02:29.569207Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "7fcvVdNzB3QtYtFb",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "wds-selling-bin"
+            },
+            "name": {
+                "modrinth": "wd's Selling Bin"
+            },
+            "id": {
+                "modrinth": "niDbB1Li"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "selling_bin-2.0-FORGE-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/niDbB1Li/versions/jCJveT5c/selling_bin-2.0-FORGE-1.20.1.jar",
+                    "id": "jCJveT5c",
+                    "parent_id": "niDbB1Li",
+                    "hashes": {
+                        "sha512": "75f4a62d9af4b876ffa45212e47cefb993af06a0e63bb2b4214ac599563e0a8c46dfabe315bf2bec2ad24a6fcada1903eba2d33891876435ac8409cc84e7e9ff",
+                        "sha1": "638c63534675d12c0276336df0ac35d636dd8e30"
+                    },
+                    "required_dependencies": [],
+                    "size": 3655854,
+                    "date_published": "2026-12-08T20:14:17.564710Z"
                 }
             ]
         }
