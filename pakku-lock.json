@@ -1959,6 +1959,50 @@
             ]
         },
         {
+            "pakku_id": "ff7REVXuWtPEgWPW",
+            "pakku_links": [
+                "tzkgYEqyj7ORXbXf",
+                "rB14N5XkTID2uCks"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "constructs-casting"
+            },
+            "name": {
+                "modrinth": "Construct's Casting"
+            },
+            "id": {
+                "modrinth": "nuBOPsPE"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "constructs_casting-2.2.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/nuBOPsPE/versions/UYAU4ZNo/constructs_casting-2.2.5.jar",
+                    "id": "UYAU4ZNo",
+                    "parent_id": "nuBOPsPE",
+                    "hashes": {
+                        "sha512": "4973b2d14a3602b9353acd79bae1ed32684da502de13b7ee64d7e757768f18903e89f770d263e1fb822c50191c0d9f632ec4a2c323f163552fd49433fdef8d67",
+                        "sha1": "da5153cf4dc1e202968456e0e263e98484015572"
+                    },
+                    "required_dependencies": [
+                        "s4OWxYQQ",
+                        "rxIIYO6c"
+                    ],
+                    "size": 2001758,
+                    "date_published": "2026-06-13T00:57:49.355499Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "5J3d5riL0opNylZM",
             "type": "MOD",
             "side": "CLIENT",
@@ -3676,43 +3720,6 @@
             ]
         },
         {
-            "pakku_id": "w46Tzs7J3TrebNP4",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "curseforge": "re-etched"
-            },
-            "name": {
-                "curseforge": "Re-Etched"
-            },
-            "id": {
-                "curseforge": "1740768"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "re-etched-4.3.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9596/887/re-etched-4.3.1.jar",
-                    "id": "9596887",
-                    "parent_id": "1740768",
-                    "hashes": {
-                        "sha1": "781369a6ad82d37897c67e5393638af61098f8ba",
-                        "md5": "c8fbc5b844be99bdf7d80f3bc2a51503"
-                    },
-                    "required_dependencies": [],
-                    "size": 1601658,
-                    "date_published": "2026-11-13T18:46:17.487Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "qBkt9WrAtwGdvEyl",
             "type": "MOD",
             "side": "CLIENT",
@@ -4356,22 +4363,25 @@
             ]
         },
         {
-            "pakku_id": "7Xhax8kEy4cPanIa",
+            "pakku_id": "HYzeRmwukQgoyDTk",
+            "pakku_links": [
+                "pXh4IExBoCgihmCR"
+            ],
             "type": "MOD",
             "side": "BOTH",
             "slug": {
-                "modrinth": "fancytabsections"
+                "modrinth": "exposure-polaroid"
             },
             "name": {
-                "modrinth": "Fancy Tab Sections"
+                "modrinth": "Exposure: Polaroid"
             },
             "id": {
-                "modrinth": "K0NYarUG"
+                "modrinth": "WEWiqYkW"
             },
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fancytabsections-6.3-FORGE-1.20.1.jar",
+                    "file_name": "exposure_polaroid-forge-1.20.1-1.1.4.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4379,16 +4389,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/K0NYarUG/versions/i8dJmNmT/fancytabsections-6.3-FORGE-1.20.1.jar",
-                    "id": "i8dJmNmT",
-                    "parent_id": "K0NYarUG",
+                    "url": "https://cdn.modrinth.com/data/WEWiqYkW/versions/EPtwx6EP/exposure_polaroid-forge-1.20.1-1.1.4.jar",
+                    "id": "EPtwx6EP",
+                    "parent_id": "WEWiqYkW",
                     "hashes": {
-                        "sha512": "edb712dde35707b8eb976a1def66211df041564364d25882545877560ec42910213a2eb687a453c0476a4a85357333babd4e0a1a55c01b25050f5800ecf49f65",
-                        "sha1": "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d"
+                        "sha512": "197b46b55ea5ab541be50eff7eeb0414328ebef36bd5e166078ee67786772c0560f3177eaa68254dd70068952c633ad1de38f2758154fb1a89cf31019f157b2c",
+                        "sha1": "da0c148b1253f6b9cbf48217273f35b2eb5a9ecb"
                     },
-                    "required_dependencies": [],
-                    "size": 92087,
-                    "date_published": "2026-11-15T01:22:56.810634Z"
+                    "required_dependencies": [
+                        "hB899VmG"
+                    ],
+                    "size": 347523,
+                    "date_published": "2026-05-03T14:07:43.489132Z"
                 }
             ]
         },
@@ -4426,6 +4438,43 @@
                     "required_dependencies": [],
                     "size": 270331,
                     "date_published": "2026-01-16T18:46:57.602582Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "7Xhax8kEy4cPanIa",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "fancytabsections"
+            },
+            "name": {
+                "modrinth": "Fancy Tab Sections"
+            },
+            "id": {
+                "modrinth": "K0NYarUG"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "fancytabsections-6.3-FORGE-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/K0NYarUG/versions/i8dJmNmT/fancytabsections-6.3-FORGE-1.20.1.jar",
+                    "id": "i8dJmNmT",
+                    "parent_id": "K0NYarUG",
+                    "hashes": {
+                        "sha512": "edb712dde35707b8eb976a1def66211df041564364d25882545877560ec42910213a2eb687a453c0476a4a85357333babd4e0a1a55c01b25050f5800ecf49f65",
+                        "sha1": "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d"
+                    },
+                    "required_dependencies": [],
+                    "size": 92087,
+                    "date_published": "2026-11-15T01:22:56.810634Z"
                 }
             ]
         },
@@ -5943,43 +5992,6 @@
             ]
         },
         {
-            "pakku_id": "xpSoADdmqWBA0JKJ",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "libtooltips"
-            },
-            "name": {
-                "modrinth": "LibTooltips"
-            },
-            "id": {
-                "modrinth": "L95W3cqk"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "libtooltips-4.0-FORGE-1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/L95W3cqk/versions/KxEZ2MH4/libtooltips-4.0-FORGE-1.20.1.jar",
-                    "id": "KxEZ2MH4",
-                    "parent_id": "L95W3cqk",
-                    "hashes": {
-                        "sha512": "776961ac74af9353c69ade042e3060783b97531116cdfd69f596645ea6bdbc538d9e157ef428618d177012c23ab6dc2f47c78a7ea77a14cc5b0d576f564507cb",
-                        "sha1": "ced538640457fc87bc933a6b4cef77c5984fd477"
-                    },
-                    "required_dependencies": [],
-                    "size": 101723,
-                    "date_published": "2026-12-12T00:50:07.077678Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "qkCh6wJv5QKTrtF4",
             "type": "MOD",
             "side": "BOTH",
@@ -6015,6 +6027,43 @@
                     ],
                     "size": 27743,
                     "date_published": "2026-11-03T08:38:38.003493Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "xpSoADdmqWBA0JKJ",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "libtooltips"
+            },
+            "name": {
+                "modrinth": "LibTooltips"
+            },
+            "id": {
+                "modrinth": "L95W3cqk"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "libtooltips-4.0-FORGE-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/L95W3cqk/versions/KxEZ2MH4/libtooltips-4.0-FORGE-1.20.1.jar",
+                    "id": "KxEZ2MH4",
+                    "parent_id": "L95W3cqk",
+                    "hashes": {
+                        "sha512": "776961ac74af9353c69ade042e3060783b97531116cdfd69f596645ea6bdbc538d9e157ef428618d177012c23ab6dc2f47c78a7ea77a14cc5b0d576f564507cb",
+                        "sha1": "ced538640457fc87bc933a6b4cef77c5984fd477"
+                    },
+                    "required_dependencies": [],
+                    "size": 101723,
+                    "date_published": "2026-12-12T00:50:07.077678Z"
                 }
             ]
         },
@@ -8139,6 +8188,43 @@
             ]
         },
         {
+            "pakku_id": "w46Tzs7J3TrebNP4",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "re-etched"
+            },
+            "name": {
+                "curseforge": "Re-Etched"
+            },
+            "id": {
+                "curseforge": "1740768"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "re-etched-4.3.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9596/887/re-etched-4.3.1.jar",
+                    "id": "9596887",
+                    "parent_id": "1740768",
+                    "hashes": {
+                        "sha1": "781369a6ad82d37897c67e5393638af61098f8ba",
+                        "md5": "c8fbc5b844be99bdf7d80f3bc2a51503"
+                    },
+                    "required_dependencies": [],
+                    "size": 1601658,
+                    "date_published": "2026-11-13T18:46:17.487Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "aoZB6YUPQHhLAi2S",
             "pakku_links": [
                 "56hv0QMgYy253PHc"
@@ -8692,7 +8778,7 @@
         {
             "pakku_id": "8NWzmtFJjTxnxMjL",
             "type": "MOD",
-            "side": "BOTH",
+            "side": "CLIENT",
             "slug": {
                 "modrinth": "spyglass-improvements"
             },
