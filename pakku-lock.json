@@ -2888,43 +2888,6 @@
             ]
         },
         {
-            "pakku_id": "URhbS7yI1Tjwwfdx",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "cupboard"
-            },
-            "name": {
-                "curseforge": "Cupboard"
-            },
-            "id": {
-                "curseforge": "326652"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "cupboard-1.20.1-4.2.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8889/41/cupboard-1.20.1-4.2.jar",
-                    "id": "8889041",
-                    "parent_id": "326652",
-                    "hashes": {
-                        "sha1": "db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f",
-                        "md5": "c44e0bbce8481bdc54cd859669bc3930"
-                    },
-                    "required_dependencies": [],
-                    "size": 33422,
-                    "date_published": "2026-09-15T19:17:18.607Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "56hv0QMgYy253PHc",
             "type": "MOD",
             "side": "BOTH",
@@ -8933,45 +8896,6 @@
                     ],
                     "size": 252608,
                     "date_published": "2025-02-17T00:45:44.862618Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "ucpuUxNrzVscUrNz",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "structure-essentials-forge-fabric"
-            },
-            "name": {
-                "curseforge": "Structure Essentials"
-            },
-            "id": {
-                "curseforge": "832882"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "structureessentials-1.20.1-5.2.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10059/885/structureessentials-1.20.1-5.2.jar",
-                    "id": "10059885",
-                    "parent_id": "832882",
-                    "hashes": {
-                        "sha1": "d569b96921dc09b7e291453d9b033e4fb11616ed",
-                        "md5": "7e698c8a03111bac765314e2b5897fa8"
-                    },
-                    "required_dependencies": [
-                        "326652"
-                    ],
-                    "size": 64881,
-                    "date_published": "2026-12-05T14:05:36.677Z"
                 }
             ]
         },
