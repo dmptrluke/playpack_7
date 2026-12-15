@@ -1,6 +1,6 @@
 // Removes junk items from JEI
 
-JEIEvents.hide('item', event => {
+JEIEvents.hideItems(event => {
 
     // weird rotating wood
     event.hide('everycomp:all_woods');
