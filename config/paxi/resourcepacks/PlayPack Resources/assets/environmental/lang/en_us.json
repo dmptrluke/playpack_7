@@ -1,0 +1,7 @@
+{
+  "entity.environmental.koi": "Blossom Koi",
+  "item.environmental.koi": "Blossom Koi",
+  "item.environmental.koi_spawn_egg": "Blossom Koi Spawn Egg",
+  "item.environmental.koi_bucket": "Bucket of Blossom Koi",
+  "advancements.environmental.husbandry.place_koi_in_village.description": "Place a Bucket of Blossom Koi in a village to protect Villagers from monster spawns"
+}

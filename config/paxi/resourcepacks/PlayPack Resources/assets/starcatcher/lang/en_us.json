@@ -1,0 +1,15 @@
+{
+  "gui.starcatcher.vanilla_rod_disabled": "Craft this rod with a hook and bobber to make a Starcatcher's Rod.",
+  "block.starcatcher.clam": "Pearl Oyster",
+  "item.starcatcher.pearl": "Saltwater Pearl",
+  "tooltip.starcatcher.clam.0": "Place a Pearl Oyster on sand and give it time to open. Right-click to collect a Saltwater Pearl.",
+  "tooltip.starcatcher.pearl.0": "Harvested from a Pearl Oyster.",
+  "starcatcher.tip.clam": "Place a Pearl Oyster on sand and give it time to open. Right-click to collect a Saltwater Pearl.",
+  "emi.info.starcatcher.pearls.0": "Place a Pearl Oyster on sand and give it time to open.",
+  "emi.info.starcatcher.pearls.1": "Right-click to collect a Saltwater Pearl.",
+  "emi.info.starcatcher.pearl_template.0": "Harvesting a Pearl Oyster can rarely yield a Pearl Tackle Smithing Template.",
+  "tag.playpack.wildlife.critters.koi_fish_0": "Rivers and Warm Rivers",
+  "tag.playpack.habitat.swamp": "Swamps and Marshes",
+  "tag.upgrade_aquatic.has_spawn.lionfish": "Warm Ocean",
+  "tag.atmospheric.is_rainforest": "Rainforests"
+}

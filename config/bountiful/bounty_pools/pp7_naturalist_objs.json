@@ -626,6 +626,91 @@
       },
       "unitWorth": 15,
       "weightMult": 0.71429
+    },
+    "pp7_catch_perch": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "upgrade_aquatic:perch"
+      },
+      "name": "Catch a Perch",
+      "icon": "upgrade_aquatic:perch",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "rarity": "COMMON",
+      "unitWorth": 140,
+      "weightMult": 1,
+      "timeMult": 3
+    },
+    "pp7_catch_river_koi": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "crittersandcompanions:koi_fish"
+      },
+      "name": "Catch a River Koi",
+      "icon": "crittersandcompanions:koi_fish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "rarity": "UNCOMMON",
+      "unitWorth": 200,
+      "weightMult": 1,
+      "timeMult": 3
+    },
+    "pp7_catch_rainfin": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:rainfin"
+      },
+      "name": "Catch a Rainfin",
+      "icon": "starcatcher:rainfin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "rarity": "UNCOMMON",
+      "unitWorth": 220,
+      "weightMult": 1,
+      "timeMult": 3
+    },
+    "pp7_catch_blossom_koi": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "environmental:koi"
+      },
+      "name": "Catch a Blossom Koi",
+      "icon": "environmental:koi",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "rarity": "UNCOMMON",
+      "unitWorth": 280,
+      "weightMult": 1,
+      "timeMult": 3
+    },
+    "pp7_catch_lionfish": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "upgrade_aquatic:lionfish"
+      },
+      "name": "Catch a Lionfish",
+      "icon": "upgrade_aquatic:lionfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "rarity": "RARE",
+      "unitWorth": 300,
+      "weightMult": 1,
+      "timeMult": 3
     }
   }
 }

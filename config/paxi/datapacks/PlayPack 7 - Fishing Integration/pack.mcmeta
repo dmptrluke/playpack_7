@@ -1,0 +1,34 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "PlayPack 7 - Fishing Integration"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "minecraft",
+        "path": "starcatcher/fish/wither\\.json"
+      },
+      {
+        "namespace": "starcatcher",
+        "path": "starcatcher/fish/message/wither\\.json"
+      },
+      {
+        "namespace": "selling_bin",
+        "path": "recipes/selling_bin\\.json"
+      },
+      {
+        "namespace": "tconstruct",
+        "path": "recipes/tools/building/fishing_rod\\.json"
+      },
+      {
+        "namespace": "tconstruct",
+        "path": "recipes/tools/modifiers/slotless/fishing_rod_tip(ping|_clearing)\\.json"
+      },
+      {
+        "namespace": "tconstruct",
+        "path": "tinkering/station_layouts/fishing_rod\\.json"
+      }
+    ]
+  }
+}

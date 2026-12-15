@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "upgrade_aquatic:perch",
+    "upgrade_aquatic:pike",
+    "upgrade_aquatic:lionfish",
+    "environmental:koi",
+    "crittersandcompanions:koi_fish"
+  ]
+}
