@@ -1,5 +1,5 @@
 {
   "enableFieldGuideItem": true,
-  "requireItemToOpen": true,
+  "requireItemToOpen": false,
   "grantXpOnScan": false
 }
