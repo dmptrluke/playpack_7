@@ -4,6 +4,7 @@
     "Find and enter one."
   ],
   "x": 3,
+  "y": 1,
   "tasks": [
     {
       "structure": "betterdeserttemples:desert_temple",

@@ -1,10 +1,11 @@
 {
   "title": "Kitchen and Brewery",
   "icon": "farmersdelight:cooking_pot",
-  "order": 8,
+  "order": 9,
   "scope": "team",
   "group": "everyday_life",
   "defaults": {
     "progression": "flexible"
-  }
+  },
+  "world": "eqpack:food"
 }

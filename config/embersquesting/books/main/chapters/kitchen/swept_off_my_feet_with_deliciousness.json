@@ -1,9 +1,8 @@
 {
   "title": "Swept Off My Feet... With Deliciousness!",
   "x": 4,
-  "y": 2,
   "deps": {
-    "any": [
+    "all": [
       "kitchen/a_delightful_meal"
     ]
   },

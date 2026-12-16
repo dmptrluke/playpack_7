@@ -3,6 +3,8 @@
   "description": [
     "Find and enter one."
   ],
+  "x": 1,
+  "y": 1,
   "tasks": [
     {
       "structure": "betterdungeons:small_dungeon",

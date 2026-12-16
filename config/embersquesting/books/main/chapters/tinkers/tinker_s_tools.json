@@ -5,7 +5,7 @@
   ],
   "icon": "tconstruct:pickaxe{Damage:0,tic_broken:0b}",
   "x": 2,
-  "y": 3.5,
+  "y": 5,
   "tasks": [
     {
       "keep": true,

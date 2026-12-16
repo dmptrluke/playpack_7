@@ -1,7 +1,7 @@
 {
   "title": "Bounties & Buying \\(And Selling!)",
   "icon": "numismatics:cog",
-  "order": 10,
+  "order": 11,
   "scope": "team",
   "group": "everyday_life",
   "defaults": {

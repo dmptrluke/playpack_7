@@ -1,11 +1,10 @@
 {
   "title": "Wish.com Boba Fett",
   "x": 2,
-  "y": 0.5,
   "tasks": [
     {
-      "type": "use_on_block",
-      "block": "bountiful:bountyboard"
+      "block": "bountiful:bountyboard",
+      "type": "use_on_block"
     }
   ],
   "rewards": [

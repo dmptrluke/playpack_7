@@ -5,7 +5,7 @@
   ],
   "icon": "tconstruct:plate_chestplate{Damage:0,tic_broken:0b,tic_persistent:{}}",
   "x": 6,
-  "y": 3.5,
+  "y": 5,
   "tasks": [
     {
       "keep": true,

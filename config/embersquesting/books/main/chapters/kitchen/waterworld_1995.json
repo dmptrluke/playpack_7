@@ -1,7 +1,6 @@
 {
   "title": "Waterworld  (1995)",
   "x": 2,
-  "y": 2,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

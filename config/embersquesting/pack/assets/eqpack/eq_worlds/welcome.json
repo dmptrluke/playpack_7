@@ -1,0 +1,48 @@
+{
+  "extends": "fortress",
+  "name": "nether",
+  "match": {
+    "priority": 0
+  },
+  "sky": {
+    "colors": [
+      "#6CA9EE",
+      "#CFE6FA",
+      "#9CCBF5",
+      "#5B9DE8",
+      "#2F6FD0"
+    ]
+  },
+  "terrain": {
+    "deep": "minecraft:stone",
+    "tip": "minecraft:deepslate",
+    "ores": [
+      "minecraft:coal_ore",
+      "minecraft:iron_ore",
+      "minecraft:copper_ore",
+      "minecraft:andesite",
+      "minecraft:gravel"
+    ],
+    "plinth": "minecraft:red_nether_bricks",
+    "fluid": "minecraft:water",
+    "bed": "minecraft:sand",
+    "custom_ground": false
+  },
+  "paths": {
+    "laid": "minecraft:stripped_crimson_hyphae",
+    "marker": "minecraft:mossy_cobblestone",
+    "loose": "minecraft:coarse_dirt"
+  },
+  "pedestal": {
+    "post": "minecraft:nether_brick_wall",
+    "cap": "minecraft:red_nether_brick_slab",
+    "goal": "minecraft:netherite_block",
+    "challenge": "minecraft:gold_block"
+  },
+  "mobs": [],
+  "particles": {
+    "style": "fireflies",
+    "count": 48,
+    "color": "#D8F56A"
+  }
+}

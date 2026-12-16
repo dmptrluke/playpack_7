@@ -1,7 +1,7 @@
 {
   "title": "First Smelting Steps",
   "icon": "tconstruct:grout",
-  "y": 2,
+  "y": 3,
   "tasks": [
     {
       "keep": true,

@@ -5,7 +5,7 @@
   ],
   "icon": "tconstruct:seared_melter",
   "x": 2,
-  "y": 2,
+  "y": 3,
   "deps": {
     "all": [
       "tinkers/first_smelting_steps"

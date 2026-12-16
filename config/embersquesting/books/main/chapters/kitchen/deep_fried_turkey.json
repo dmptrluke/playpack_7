@@ -3,8 +3,8 @@
   "description": [
     "A big meal for a big adventure!"
   ],
-  "x": 2,
-  "y": 4,
+  "x": 1,
+  "y": 6,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

@@ -6,7 +6,6 @@
     "You can get more coins from handing in bounties at Bounty Boards"
   ],
   "icon": "numismatics:vendor",
-  "y": 0.5,
   "tasks": [
     {
       "keep": true,

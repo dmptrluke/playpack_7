@@ -1,6 +1,6 @@
 {
   "title": "Farmer Wants A Delicious Home Cooked Meal",
-  "y": 2,
+  "y": 1,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

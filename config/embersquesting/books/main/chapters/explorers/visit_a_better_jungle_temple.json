@@ -3,7 +3,8 @@
   "description": [
     "Find and enter one."
   ],
-  "y": 1.5,
+  "x": 1,
+  "y": 2,
   "tasks": [
     {
       "structure": "betterjungletemples:jungle_temple",

@@ -3,8 +3,8 @@
   "description": [
     "Brew a drink at the keg."
   ],
-  "x": 4,
-  "y": 4,
+  "x": 6,
+  "y": 6,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

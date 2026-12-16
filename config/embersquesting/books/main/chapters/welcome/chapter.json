@@ -1,8 +1,10 @@
 {
   "title": "Welcome",
   "icon": "minecraft:crafting_table",
-  "scope": "solo",
+  "order": 1,
   "defaults": {
     "progression": "flexible"
-  }
+  },
+  "world": "eqpack:test",
+  "style": "world"
 }

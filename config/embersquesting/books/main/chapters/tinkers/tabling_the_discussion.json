@@ -1,0 +1,25 @@
+{
+  "title": "Tabling The Discussion",
+  "description": [
+    "A Crafting Table is good, but a Crafting Station is better!",
+    "",
+    "It lets you keep your items in the table after you leave, so you don't have to worry about dropping everything when you're done!"
+  ],
+  "x": 2,
+  "y": 1,
+  "tasks": [
+    {
+      "block": "tconstruct:crafting_station",
+      "type": "use_on_block",
+      "title": "Use A Crafting Station"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:materials_and_you",
+      "type": "item"
+    }
+  ],
+  "style": "world",
+  "shape": "circle"
+}

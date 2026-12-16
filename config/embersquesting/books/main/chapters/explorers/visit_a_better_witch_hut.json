@@ -3,8 +3,8 @@
   "description": [
     "Find and enter one."
   ],
-  "x": 1.5,
-  "y": 1.5,
+  "x": 2,
+  "y": 2,
   "tasks": [
     {
       "structure": "betterwitchhuts:witch_hut",

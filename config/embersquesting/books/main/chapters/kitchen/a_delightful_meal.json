@@ -7,6 +7,7 @@
   ],
   "icon": "farmersdelight:honey_glazed_ham_block",
   "x": 3,
+  "y": 3,
   "tasks": [
     {
       "type": "checkmark",
