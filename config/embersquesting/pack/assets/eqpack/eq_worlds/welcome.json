@@ -57,8 +57,8 @@
     "custom_ground": true
   },
   "land": {
-    "relief": 0.25,
-    "spread": 0.4,
+    "relief": 2.4,
+    "spread": 3.0,
     "ponds": -0.5,
     "river": 0.0,
     "pond_clear": 2.3
@@ -79,22 +79,22 @@
   "decorations": [
     {
       "type": "feature",
-      "id": "embersquesting:court"
+      "id": "embersquesting:village"
     }
   ],
   "mobs": [
     {
       "type": "minecraft:villager",
       "move": "walk",
-      "per": 140,
-      "max": 3,
+      "per": 0,
+      "max": 4,
       "variant": "townsfolk"
     },
     {
       "type": "minecraft:cat",
       "move": "walk",
       "per": 220,
-      "max": 2
+      "max": 3
     }
   ],
   "particles": {

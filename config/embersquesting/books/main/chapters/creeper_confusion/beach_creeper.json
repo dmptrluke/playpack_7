@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Beach Creeper",
+  "icon": "creeperoverhaul:beach_creeper_spawn_egg",
+  "x": 13,
+  "y": 0.75,
+  "aliases": [
+    "creeper_confusion/kill_a_beach_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:beach_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

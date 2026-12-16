@@ -1,8 +1,8 @@
 {
   "title": "Kill a Desert Enderman",
   "icon": "endermanoverhaul:desert_enderman_spawn_egg",
-  "x": 16.75,
-  "y": 6.75,
+  "x": 19.75,
+  "y": 7.25,
   "tasks": [
     {
       "entity": "endermanoverhaul:desert_enderman",

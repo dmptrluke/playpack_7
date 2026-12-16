@@ -6,7 +6,7 @@
     "You should probably figure out how to inscribe a scroll..."
   ],
   "icon": "irons_spellbooks:copper_spell_book",
-  "y": 1.5,
+  "y": 2,
   "tasks": [
     {
       "keep": true,

@@ -33,11 +33,12 @@
     }
   },
   "land": {
-    "relief": 1.0,
-    "spread": 0.4,
-    "ponds": -0.5,
+    "relief": 0.0,
+    "spread": 0.1,
+    "ponds": 1.0,
     "river": 0.0,
-    "pond_clear": 2.3
+    "pond_clear": 0.1,
+    "deep_ponds": true
   },
   "paths": {
     "laid": "minecraft:slime_block",
@@ -54,10 +55,20 @@
   "banner": "lime",
   "decorations": [
     {
+      "type": "structure",
+      "id": "eqpack:structures/tinkers.nbt",
+      "at": [
+        4,
+        0
+      ],
+      "rotation": 254
+    },
+    {
       "type": "tree",
       "log": "tconstruct:greenheart_log",
       "leaves": "tconstruct:earth_slime_leaves",
-      "count": 5
+      "count": 7,
+      "chance": 1.0
     }
   ],
   "mobs": [

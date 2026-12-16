@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Dripstone Creeper",
+  "icon": "creeperoverhaul:dripstone_creeper_spawn_egg",
+  "x": 8,
+  "y": 0.75,
+  "aliases": [
+    "creeper_confusion/kill_a_dripstone_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:dripstone_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

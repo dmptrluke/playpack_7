@@ -73,6 +73,10 @@
       ],
       "on": "minecraft:grass_block",
       "chance": 0.2
+    },
+    {
+      "type": "feature",
+      "id": "embersquesting:meadow"
     }
   ],
   "mobs": [

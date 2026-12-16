@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Dark Oak Creeper",
+  "icon": "creeperoverhaul:dark_oak_creeper_spawn_egg",
+  "x": 19.25,
+  "y": 13.5,
+  "aliases": [
+    "creeper_confusion/kill_a_dark_oak_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:dark_oak_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

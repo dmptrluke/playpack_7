@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Badlands Creeper",
+  "icon": "creeperoverhaul:badlands_creeper_spawn_egg",
+  "x": 17.5,
+  "y": 0.5,
+  "aliases": [
+    "creeper_confusion/kill_1_badlands_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:badlands_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

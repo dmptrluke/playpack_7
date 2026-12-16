@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Bamboo Creeper",
+  "icon": "creeperoverhaul:bamboo_creeper_spawn_egg",
+  "x": 19.5,
+  "y": 3,
+  "aliases": [
+    "creeper_confusion/kill_1_bamboo_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:bamboo_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

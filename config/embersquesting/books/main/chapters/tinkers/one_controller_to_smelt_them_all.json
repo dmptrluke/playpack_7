@@ -1,8 +1,7 @@
 {
   "title": "One Controller To Smelt Them All",
   "icon": "tconstruct:smeltery_controller",
-  "x": 6.75,
-  "y": 1.25,
+  "y": 3.5,
   "deps": {
     "all": [
       "tinkers/now_that_s_what_i_call_a_smeltery"

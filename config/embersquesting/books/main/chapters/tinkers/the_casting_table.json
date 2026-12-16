@@ -4,8 +4,7 @@
     "Cast parts from molten metal."
   ],
   "icon": "tconstruct:seared_table",
-  "x": 2.5,
-  "y": 2.75,
+  "y": 1,
   "deps": {
     "all": [
       "tinkers/smeltery_s"

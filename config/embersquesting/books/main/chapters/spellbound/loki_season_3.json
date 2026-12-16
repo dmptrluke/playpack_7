@@ -4,7 +4,7 @@
     "Runes can be used to create Orbs which can be used at an Arcane Anvil to make your Iron's Spells gear more powerful and more effective."
   ],
   "icon": "irons_spellbooks:blank_rune",
-  "x": 5,
+  "x": 7,
   "y": 2,
   "tasks": [
     {

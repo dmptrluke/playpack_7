@@ -1,8 +1,8 @@
 {
   "title": "Kill a Savanna Enderman",
   "icon": "endermanoverhaul:savanna_enderman_spawn_egg",
-  "x": 8.5,
-  "y": 5.25,
+  "x": 6.25,
+  "y": 4.75,
   "tasks": [
     {
       "entity": "endermanoverhaul:savanna_enderman",

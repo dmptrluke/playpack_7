@@ -6,8 +6,8 @@
     "To get parts, you need the Part Builder!"
   ],
   "icon": "tconstruct:part_builder",
-  "x": 0.25,
-  "y": -2.25,
+  "x": -0.75,
+  "y": -3,
   "deps": {
     "all": [
       "tinkers/tabling_the_discussion"

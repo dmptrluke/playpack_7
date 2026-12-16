@@ -1,0 +1,99 @@
+{
+  "form": "island",
+  "match": {
+    "priority": 80,
+    "icons": [
+      "end_stone",
+      "purpur",
+      "chorus",
+      "obsidian"
+    ],
+    "grounds": [
+      "end_stone",
+      "purpur",
+      "chorus",
+      "obsidian"
+    ]
+  },
+  "sky": {
+    "colors": [
+      "#0B0714",
+      "#1D1230",
+      "#150D24",
+      "#0D0818",
+      "#06040C"
+    ],
+    "daylit": false
+  },
+  "terrain": {
+    "top": "minecraft:end_stone",
+    "under": "minecraft:end_stone",
+    "deep": "minecraft:end_stone",
+    "tip": "minecraft:end_stone",
+    "plinth": "minecraft:end_stone_bricks",
+    "bed": "minecraft:gravel"
+  },
+  "land": {
+    "relief": 1.9,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:purpur_block",
+    "marker": "minecraft:purpur_pillar",
+    "loose": "minecraft:end_stone_bricks"
+  },
+  "pedestal": {
+    "post": "minecraft:end_stone_brick_wall",
+    "cap": "minecraft:purpur_slab",
+    "goal": "minecraft:purpur_pillar",
+    "challenge": "minecraft:pearlescent_froglight",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "purple",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:end"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:enderman",
+      "move": "walk",
+      "per": 180,
+      "max": 2
+    },
+    {
+      "type": "endermanoverhaul:cave_enderman"
+    },
+    {
+      "type": "endermanoverhaul:crimson_forest_enderman"
+    },
+    {
+      "type": "endermanoverhaul:end_enderman"
+    },
+    {
+      "type": "endermanoverhaul:mushroom_fields_enderman"
+    },
+    {
+      "type": "endermanoverhaul:snowy_enderman"
+    },
+    {
+      "type": "endermanoverhaul:warped_forest_enderman"
+    },
+    {
+      "type": "endermanoverhaul:windswept_hills_enderman"
+    },
+    {
+      "type": "endermanoverhaul:hammerhead_pet_enderman"
+    }
+  ],
+  "particles": {
+    "style": "void",
+    "count": 44,
+    "color": "#C58BFF"
+  }
+}

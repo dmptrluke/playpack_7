@@ -4,7 +4,7 @@
     "The Scroll Forge can be used to create new scrolls. Different items and inks create different categories of scrolls."
   ],
   "icon": "irons_spellbooks:scroll_forge",
-  "x": 5.5,
+  "x": 7,
   "tasks": [
     {
       "keep": true,

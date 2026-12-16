@@ -1,8 +1,8 @@
 {
   "title": "Kill a Crimson Forest Enderman",
   "icon": "endermanoverhaul:crimson_forest_enderman_spawn_egg",
-  "x": 11,
-  "y": 7,
+  "x": 10.25,
+  "y": 6.25,
   "tasks": [
     {
       "entity": "endermanoverhaul:crimson_forest_enderman",

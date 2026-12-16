@@ -1,8 +1,8 @@
 {
   "title": "Kill a Cave Enderman",
   "icon": "endermanoverhaul:cave_enderman_spawn_egg",
-  "x": 19.25,
-  "y": 2,
+  "x": 24.25,
+  "y": 0.5,
   "tasks": [
     {
       "entity": "endermanoverhaul:cave_enderman",

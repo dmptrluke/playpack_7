@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Desert Creeper",
+  "icon": "creeperoverhaul:desert_creeper_spawn_egg",
+  "x": 14.25,
+  "y": 13.75,
+  "aliases": [
+    "creeper_confusion/kill_a_desert_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:desert_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

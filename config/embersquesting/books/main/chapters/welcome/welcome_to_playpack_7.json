@@ -4,6 +4,7 @@
     "Welcome to PlayPack 7!"
   ],
   "icon": "minecraft:crafting_table",
+  "x": -1,
   "tasks": [
     {
       "keep": true,

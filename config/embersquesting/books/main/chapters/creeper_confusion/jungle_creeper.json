@@ -1,0 +1,19 @@
+{
+  "title": "Kill a Jungle Creeper",
+  "icon": "creeperoverhaul:jungle_creeper_spawn_egg",
+  "x": 9.25,
+  "y": 9,
+  "aliases": [
+    "creeper_confusion/kill_a_jungle_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:jungle_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ],
+  "lines_out": "never"
+}

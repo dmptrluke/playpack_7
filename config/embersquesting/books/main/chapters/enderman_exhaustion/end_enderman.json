@@ -1,8 +1,8 @@
 {
   "title": "Kill an End Enderman",
   "icon": "endermanoverhaul:end_enderman_spawn_egg",
-  "x": 11.25,
-  "y": 4,
+  "x": 11,
+  "y": 2.75,
   "tasks": [
     {
       "entity": "endermanoverhaul:end_enderman",

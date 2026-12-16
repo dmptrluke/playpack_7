@@ -4,7 +4,7 @@
     "Inscribe spells onto your book."
   ],
   "icon": "irons_spellbooks:inscription_table",
-  "x": 2.5,
+  "x": 3,
   "deps": {
     "all": [
       "spellbound/doom_scrolling",

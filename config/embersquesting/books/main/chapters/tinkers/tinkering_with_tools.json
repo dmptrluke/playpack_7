@@ -4,7 +4,6 @@
     "Now you have parts, you can build a tool!"
   ],
   "icon": "tconstruct:tinker_station",
-  "x": 2.5,
   "y": -3,
   "deps": {
     "all": [

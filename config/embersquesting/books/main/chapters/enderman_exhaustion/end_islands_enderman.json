@@ -1,8 +1,8 @@
 {
   "title": "Kill an End Islands Enderman",
   "icon": "endermanoverhaul:end_islands_enderman_spawn_egg",
-  "x": 16,
-  "y": 9.5,
+  "x": 18.75,
+  "y": 11,
   "tasks": [
     {
       "entity": "endermanoverhaul:end_islands_enderman",

@@ -15,7 +15,8 @@
           "type": "quest_tag"
         }
       ],
-      "type": "condition"
+      "type": "condition",
+      "title": "Kill Ever Overhauled Enderman"
     }
   ],
   "rewards": [

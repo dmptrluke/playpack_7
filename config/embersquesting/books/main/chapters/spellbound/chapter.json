@@ -6,5 +6,6 @@
   "group": "adventure",
   "defaults": {
     "progression": "flexible"
-  }
+  },
+  "world": "eqpack:irons"
 }

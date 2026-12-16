@@ -1,0 +1,18 @@
+{
+  "title": "Kill an Ocean Creeper",
+  "icon": "creeperoverhaul:ocean_creeper_spawn_egg",
+  "x": 23.5,
+  "y": 2,
+  "aliases": [
+    "creeper_confusion/kill_an_ocean_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:ocean_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ]
+}

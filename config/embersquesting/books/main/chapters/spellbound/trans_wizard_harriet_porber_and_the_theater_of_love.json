@@ -6,8 +6,8 @@
     "And NOTHING ELSE."
   ],
   "icon": "irons_spellbooks:gold_spell_book",
-  "x": 2.5,
-  "y": 1.5,
+  "x": 3,
+  "y": 2,
   "deps": {
     "all": [
       "spellbound/trans_wizard_harriet_porber_and_the_bad_boy_parasaurolophus"

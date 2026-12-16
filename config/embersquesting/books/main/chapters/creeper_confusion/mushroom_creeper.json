@@ -1,0 +1,18 @@
+{
+  "title": "Kill a Mushroom Creeper",
+  "icon": "creeperoverhaul:mushroom_creeper_spawn_egg",
+  "x": 26,
+  "y": 6.5,
+  "aliases": [
+    "creeper_confusion/kill_a_mushroom_creeper"
+  ],
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:mushroom_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ]
+}

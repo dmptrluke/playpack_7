@@ -1,8 +1,8 @@
 {
   "title": "Kill a Warped Forest Enderman",
   "icon": "endermanoverhaul:warped_forest_enderman_spawn_egg",
-  "x": 16.75,
-  "y": 0.5,
+  "x": 18.75,
+  "y": -1,
   "tasks": [
     {
       "entity": "endermanoverhaul:warped_forest_enderman",
