@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stony_shore",
+    "terralith:basalt_cliffs",
+    "terralith:granite_cliffs",
+    "terralith:white_cliffs",
+    "terralith:yosemite_cliffs"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "autumnity:maple_forest",
+    "windswept:chestnut_forest",
+    "windswept:snowy_chestnut_forest",
+    "terralith:snowy_maple_forest",
+    "terralith:skylands_autumn"
+  ]
+}

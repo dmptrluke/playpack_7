@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "environmental:blossom_valleys",
+    "environmental:blossom_woods",
+    "terralith:sakura_grove",
+    "terralith:sakura_valley",
+    "terralith:snowy_cherry_grove"
+  ]
+}

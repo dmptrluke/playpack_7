@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:grove",
+    "terralith:alpine_highlands",
+    "terralith:highlands",
+    "terralith:temperate_highlands",
+    "terralith:skylands",
+    "terralith:skylands_autumn",
+    "terralith:skylands_spring",
+    "terralith:skylands_summer"
+  ]
+}

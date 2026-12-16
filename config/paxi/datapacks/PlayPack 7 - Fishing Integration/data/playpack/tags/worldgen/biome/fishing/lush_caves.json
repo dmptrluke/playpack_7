@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "terralith:cave/underground_jungle",
+    "terralith:cave/fungal_caves",
+    "quark:glimmering_weald"
+  ]
+}

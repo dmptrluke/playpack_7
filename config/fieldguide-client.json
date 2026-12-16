@@ -2,7 +2,7 @@
   "showPauseMenuButton": false,
   "pauseButtonXOffset": 0,
   "pauseButtonYOffset": 0,
-  "showInventoryButton": true,
+  "showInventoryButton": false,
   "inventoryButtonXOffset": 126,
   "inventoryButtonYOffset": 61,
   "defaultScreen": "last_opened_screen",
