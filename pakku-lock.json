@@ -5939,6 +5939,44 @@
             ]
         },
         {
+            "pakku_id": "1lwM2zaqrH3afXYe",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "krypton-fnp"
+            },
+            "name": {
+                "modrinth": "Krypton Reno"
+            },
+            "id": {
+                "modrinth": "JkxWVYwU"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/JkxWVYwU/versions/sEH8i7QQ/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+                    "id": "sEH8i7QQ",
+                    "parent_id": "JkxWVYwU",
+                    "hashes": {
+                        "sha512": "54c4f735dd1bb743bdf740599e89bcf6c8e6fbbd5499bf7ee8a56a2d80250b41cf2bd6efddcf58f5fbf3d40e1dce04c7f9dceca3ff02fa5cae9eae25ebb27929",
+                        "sha1": "bfa957bfa1f477f2cba4bd7fdf0e803095f80621"
+                    },
+                    "required_dependencies": [],
+                    "size": 1793920,
+                    "date_published": "2026-06-07T13:57:14.216380Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "qfUXhytHpGNHYg6v",
             "pakku_links": [
                 "hHov6CAQyBLJJNSw",
@@ -7788,6 +7826,44 @@
                     "required_dependencies": [],
                     "size": 431616,
                     "date_published": "2025-08-30T15:58:36.755796Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "fjDmfc1LGxrOisSj",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "pipez-lag-fix"
+            },
+            "name": {
+                "curseforge": "Pipez Lag Fix"
+            },
+            "id": {
+                "curseforge": "1446489"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "pipezlagfix-1.20.1-1.1.0-all.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8113/994/pipezlagfix-1.20.1-1.1.0-all.jar",
+                    "id": "8113994",
+                    "parent_id": "1446489",
+                    "hashes": {
+                        "sha1": "ca90d31a38781d5f522ece67aa99e5e3d8158b69",
+                        "md5": "64bd4b5f2c492ae8be6e5d6dc6b511f6"
+                    },
+                    "required_dependencies": [
+                        "443900"
+                    ],
+                    "size": 647302,
+                    "date_published": "2026-05-19T14:17:07.503Z"
                 }
             ]
         },
