@@ -100,6 +100,9 @@ jobs:
           java -jar "$RUNNER_TEMP/pakku.jar" export
           git diff --exit-code -- pakku-lock.json
 
+      - name: Validate fish habitats
+        run: python3 scripts/fish-habitats.py --check build/serverpack/*.zip
+
       - name: Validate archive
         run: |
           shopt -s nullglob

@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Regenerate regional fish overrides with python3 scripts/fish-habitats.py mods/starcatcher-*.jar."""
+"""Regenerate regional fish overrides from a Starcatcher JAR or Pakku server ZIP."""
 
+import argparse
 import json
-import sys
+import shutil
+import subprocess
 from collections import defaultdict
+from io import BytesIO
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 
 DATA = (Path(__file__).resolve().parents[1] / "config/paxi/datapacks"
-        / "PlayPack 7 - Fishing Integration/data")
+        / "PlayPack 7 - Fish Habitats/data")
 
 # Each row extends the fish's existing biome whitelist. Keep the lake and cherry
 # tags themselves narrow because other species use them as exclusions.
@@ -66,28 +70,61 @@ HABITATS = {
 }
 
 
-def main(jar):
+def open_starcatcher(path):
+    if path.suffix.lower() != ".zip":
+        return ZipFile(path)
+
+    with ZipFile(path) as pack:
+        jars = [name for name in pack.namelist() if Path(name).match("mods/starcatcher-*.jar")]
+        if len(jars) != 1:
+            raise SystemExit(f"Expected one Starcatcher JAR in {path}, found {len(jars)}")
+        return ZipFile(BytesIO(pack.read(jars[0])))
+
+
+def generate(source, output):
     additions = defaultdict(list)
     for habitat, species in HABITATS.items():
         for name in species:
             additions[name].append(habitat)
 
-    with ZipFile(jar) as source:
-        for name, habitats in additions.items():
-            namespace, _, path = name.rpartition(":")
-            resource = f"{namespace or 'starcatcher'}/starcatcher/fish/{path}.json"
-            fish = json.loads(source.read("data/" + resource))
-            biome, = (r for r in fish["restrictions"] if r["type"] == "starcatcher:biome")
-            if not biome["biomes"]:
-                raise ValueError(f"{name} has no biome whitelist to extend")
-            biome["biomes"].extend(habitats)
+    for name, habitats in additions.items():
+        namespace, _, path = name.rpartition(":")
+        resource = f"{namespace or 'starcatcher'}/starcatcher/fish/{path}.json"
+        fish = json.loads(source.read("data/" + resource))
+        biome, = (r for r in fish["restrictions"] if r["type"] == "starcatcher:biome")
+        if not biome["biomes"]:
+            raise ValueError(f"{name} has no biome whitelist to extend")
+        biome["biomes"].extend(habitats)
 
-            target = DATA / resource
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(json.dumps(fish, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        target = output / resource
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(fish, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("archive", type=Path, help="Starcatcher JAR or Pakku server ZIP")
+    parser.add_argument("--check", action="store_true", help="Report differences without writing files")
+    args = parser.parse_args()
+
+    with TemporaryDirectory(dir=DATA.parent, prefix="generated-") as tmp:
+        output = Path(tmp) / "data"
+        output.mkdir()
+        with open_starcatcher(args.archive) as source:
+            generate(source, output)
+
+        if args.check:
+            diff = subprocess.run([
+                "git", "diff", "--no-index", "--no-renames", "--name-status",
+                DATA.name, output.relative_to(DATA.parent),
+            ], cwd=DATA.parent)
+            if diff.returncode:
+                raise SystemExit("Regenerate with python3 scripts/fish-habitats.py build/serverpack/*.zip")
+        else:
+            if DATA.exists():
+                shutil.rmtree(DATA)
+            output.rename(DATA)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    main(sys.argv[1])
+    main()
