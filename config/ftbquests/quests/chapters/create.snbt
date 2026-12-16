@@ -1,0 +1,194 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "0B89A3B6AFA2F3C1"
+	icon: "create:cogwheel"
+	id: "46AAA396AF78BA13"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Place a water wheel on flowing water and power something with it."]
+			id: "4E67A67669BA4346"
+			rewards: [
+				{
+					count: 8
+					id: "51F0F9C3876EAC56"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4D37ADA5440F4029"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6ED901FE5055BBD6"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Spin something"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Brass is the key to most of Create."]
+			id: "6BA7E3171BB6585B"
+			rewards: [
+				{
+					count: 4
+					id: "766B056B107504A3"
+					item: "create:brass_sheet"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7AC75E73A5BB2EAB"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5E5374E5C200CD97"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			title: "Make brass"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Let a machine do the farming."]
+			id: "129F3BD562B62F47"
+			rewards: [
+				{
+					count: 16
+					id: "6BBD11399420CEBD"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7BCD5D9E819E8FB7"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2934AB1EF1FAE072"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "Harvest for you"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Sequenced Assembly builds this. AE2 crafting uses the same trick."]
+			id: "176FD460796E2FE3"
+			rewards: [
+				{
+					count: 8
+					id: "58B3688DA81C4173"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77B815C60A06E641"
+					item: "create:copper_sheet"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "07EEF2DB67C89627"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "Precise work"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: ["Turn electricity into rotation."]
+			id: "0DD11B64C348E3FA"
+			rewards: [{
+				count: 16
+				id: "4C5DAF14D13EF3A2"
+				item: "createaddition:copper_wire"
+				type: "item"
+			}]
+			tasks: [{
+				id: "76A05785834522DB"
+				item: "createaddition:electric_motor"
+				type: "item"
+			}]
+			title: "Wire it up"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			description: ["Cook with machines."]
+			id: "5DE001D6B7AA0338"
+			rewards: [
+				{
+					count: 8
+					id: "679B0C8B3DA7BA71"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1EA2E29A89D32243"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "12EF1FBA99A32E27"
+				item: "sliceanddice:slicer"
+				type: "item"
+			}]
+			title: "Slice and dice"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			description: ["Build a station and a train, then ride it."]
+			id: "603194691753EC8B"
+			rewards: [
+				{
+					id: "50D4CA33DE6A2106"
+					item: "numismatics:bevel"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4A63B75F8AD2610B"
+					item: "create:track"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C798B8270270A8A"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					id: "38D81D2CDD48879C"
+					item: "create:controls"
+					type: "item"
+				}
+			]
+			title: "All aboard"
+			x: 2.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["Gears, belts and trains"]
+	title: "Create"
+}

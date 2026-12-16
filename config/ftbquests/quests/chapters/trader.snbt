@@ -1,0 +1,85 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trader"
+	group: "51A6556C22AF4FCF"
+	icon: "numismatics:cog"
+	id: "60AE2384A04766C4"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Buy and sell unwanted items and resources with Vendors"
+				""
+				"You can get more coins from handing in bounties at Bounty Boards"
+			]
+			id: "01BB43B9F3853C65"
+			rewards: [
+				{
+					count: 16
+					id: "2FA7C15B716129DE"
+					item: "numismatics:spur"
+					type: "item"
+				}
+				{
+					id: "1F79A914CE858146"
+					item: "numismatics:sprocket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "167B630150320A31"
+				item: "numismatics:vendor"
+				type: "item"
+			}]
+			title: "Kapitalism In Action"
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			description: ["Trading Posts can be used to trade with all nearby villagers within range at once, no more village rights violating trading halls!"]
+			id: "3F442C92A2559D01"
+			rewards: [{
+				count: 5
+				id: "72465615ACE0299D"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "playpack:interact/tradingpost/trading_post"
+				criterion: ""
+				id: "36F77A7D4464B07D"
+				type: "advancement"
+			}]
+			title: "A Wretched Hive Of Scum And Villainy"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			id: "707803CE0020D5F6"
+			rewards: [{
+				id: "06DF5381149FBCC6"
+				item: {
+					Count: 1
+					id: "bountiful:decree"
+					tag: {
+						"bountiful:decree_data": "{}"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "playpack:interact/bountiful/bountyboard"
+				criterion: ""
+				id: "69EABC832BDFB2DF"
+				type: "advancement"
+			}]
+			title: "Wish.com Boba Fett"
+			x: 1.0d
+			y: -0.5d
+		}
+	]
+	subtitle: ["Money makes the world go round"]
+	title: "Bounties \\& Buying \\(And Selling!)"
+}

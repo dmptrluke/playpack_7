@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explorers"
+	group: "66439F292D3A0E66"
+	icon: "minecraft:compass"
+	id: "0C4CE6D7EA745063"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Find and enter one."]
+			id: "44C6C0615A89BB81"
+			rewards: [{
+				count: 8
+				id: "12A941B1BB345125"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "12D862F1CD35BA12"
+				structure: "betterdungeons:small_dungeon"
+				type: "structure"
+			}]
+			title: "Visit a Better Dungeon"
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			description: ["Find and enter one."]
+			id: "74D483C6CFC9AB6A"
+			rewards: [{
+				count: 4
+				id: "662B21EB27B81DB1"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "561E6E247C3BC24A"
+				structure: "betterstrongholds:stronghold"
+				type: "structure"
+			}]
+			title: "Visit a Better Stronghold"
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			description: ["Find and enter one."]
+			id: "59A71E67009EA4FC"
+			rewards: [{
+				count: 8
+				id: "074EDDD08F9C0D2D"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41331856A50C438F"
+				structure: "betterdeserttemples:desert_temple"
+				type: "structure"
+			}]
+			title: "Visit a Better Desert Temple"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			description: ["Find and enter one."]
+			id: "1F78012046A99841"
+			rewards: [{
+				count: 8
+				id: "33CDCFFE9DBD5A53"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C82EE55895E4BC6"
+				structure: "betterjungletemples:jungle_temple"
+				type: "structure"
+			}]
+			title: "Visit a Better Jungle Temple"
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			description: ["Find and enter one."]
+			id: "75D749C5B74F06BC"
+			rewards: [
+				{
+					count: 8
+					id: "0C6500BC480E39C0"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5FA294C0CDA10ACE"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5D9CFC5759449343"
+				structure: "betterwitchhuts:witch_hut"
+				type: "structure"
+			}]
+			title: "Visit a Better Witch Hut"
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			description: ["Find and enter one."]
+			id: "5C9E9AC3E433F9CE"
+			rewards: [{
+				count: 16
+				id: "6E08CE47C5FC562C"
+				item: "minecraft:prismarine_shard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1422BA40DD8DF292"
+				structure: "betteroceanmonuments:ocean_monument"
+				type: "structure"
+			}]
+			title: "Visit a Better Ocean Monument"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			description: ["Find and enter one."]
+			id: "2C95AA5E32EB535A"
+			rewards: [{
+				count: 4
+				id: "36130477C02CA04D"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			tasks: [{
+				id: "426A5F3DCA23003D"
+				structure: "betterfortresses:fortress"
+				type: "structure"
+			}]
+			title: "Visit a Better Nether Fortress"
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			id: "55E68F65F3CFD79A"
+			tasks: [{
+				id: "7DE178C5AD2D21B6"
+				structure: "#bettermineshafts:better_mineshafts"
+				type: "structure"
+			}]
+			title: "Visit a Better Mineshaft"
+			x: 1.5d
+			y: 8.0d
+		}
+	]
+	subtitle: ["Go look at things"]
+	title: "Explorer's Log"
+}

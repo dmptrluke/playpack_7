@@ -3553,6 +3553,48 @@
             ]
         },
         {
+            "pakku_id": "UY8VNXHzqmbUNKfa",
+            "pakku_links": [
+                "Sytt7nNZOvkVdphp"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "embers-questing"
+            },
+            "name": {
+                "modrinth": "Ember's Questing"
+            },
+            "id": {
+                "modrinth": "f456ZrGZ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "embersquesting-forge-1.20.1-1.12.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/f456ZrGZ/versions/DYa706t8/embersquesting-forge-1.20.1-1.12.0.jar",
+                    "id": "DYa706t8",
+                    "parent_id": "f456ZrGZ",
+                    "hashes": {
+                        "sha512": "967fba8c3f18fb96ed0ac7d0e8a1b02581815c4ce8c07589c0b2b453f2b33678a9eff924b25cf8395258c8296a9b4e9d1af7f51af19fe5be8eb9e2111164d28e",
+                        "sha1": "fdb9b2c532e38209d88a75f66738c636117c885e"
+                    },
+                    "required_dependencies": [
+                        "ordsPcFz"
+                    ],
+                    "size": 11739969,
+                    "date_published": "2026-12-09T03:33:40.069132Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Db6pKTNG1fVKPWCy",
             "pakku_links": [
                 "wOm8wht0c6lGUcpe"

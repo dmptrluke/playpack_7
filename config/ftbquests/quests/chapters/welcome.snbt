@@ -1,0 +1,31 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: ""
+	icon: "minecraft:crafting_table"
+	id: "45201796A09A7A85"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		description: ["Welcome to PlayPack 7!"]
+		id: "4B8C9D73BBA9314B"
+		rewards: [{
+			exclude_from_claim_all: true
+			id: "79B43391164B552F"
+			table_id: 8568806863556962748L
+			title: "Starter Box"
+			type: "choice"
+		}]
+		tasks: [{
+			id: "386BA0E21C79FAF5"
+			item: "minecraft:crafting_table"
+			type: "item"
+		}]
+		title: "Welcome To PlayPack 7"
+		x: 0.0d
+		y: 0.0d
+	}]
+	subtitle: ["Start here"]
+	title: "Welcome"
+}

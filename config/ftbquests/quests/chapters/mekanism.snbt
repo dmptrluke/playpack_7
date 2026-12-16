@@ -1,0 +1,86 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "0B89A3B6AFA2F3C1"
+	icon: "mekanism:digital_miner"
+	id: "1AC43E5530E6A6D2"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["An enrichment chamber turns one ore into two."]
+			id: "24C51CF5B7BFC705"
+			rewards: [{
+				count: 16
+				id: "1ECFAEDD39FC94E3"
+				item: "mekanism:dust_iron"
+				type: "item"
+			}]
+			tasks: [{
+				id: "713EC990898C74E8"
+				item: "mekanism:enriched_iron"
+				type: "item"
+			}]
+			title: "Double your ore"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Split water into hydrogen and oxygen."]
+			id: "6559A4090CDEA0D6"
+			rewards: [{
+				count: 16
+				id: "767457B0EB210402"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "255C39462E26B15B"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			title: "Something from nothing"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["A digital miner digs for you."]
+			id: "43F1E2BF3ADBD5BE"
+			rewards: [{
+				count: 2
+				id: "1241CA5E4BAA580A"
+				item: "mekanism:energy_tablet"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C8639142A4172F2"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "Let the machine dig"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			description: ["The best tool in the mod."]
+			id: "258C730988DBFAEE"
+			rewards: [{
+				count: 4
+				id: "4D3E8D60D1C2C57E"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				id: "580A1B5605782D95"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			title: "Gear up"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Ore, gas and machines"]
+	title: "Mekanism"
+}

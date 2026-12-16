@@ -1,0 +1,231 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tinkers"
+	group: "66439F292D3A0E66"
+	icon: "tconstruct:tinker_station"
+	id: "5DCADEE4469C8510"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["257CE1DE0B23BB7E"]
+			description: ["Now you have parts, you can build a tool!"]
+			id: "072F73606E1C4A27"
+			rewards: [
+				{
+					count: 2
+					id: "44E56D26E063BA68"
+					item: "tconstruct:pattern"
+					type: "item"
+				}
+				{
+					id: "6C85E18CC0845556"
+					item: "tconstruct:part_chest"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "74FCE1D7588748A3"
+				item: "tconstruct:tinker_station"
+				type: "item"
+			}]
+			title: "Tinkering With Tools"
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["460F08564FF2CF91"]
+			description: ["Melt metal into liquid."]
+			id: "70AE633AD6EA77EB"
+			rewards: [{
+				count: 8
+				id: "6AD3F44D8184493C"
+				item: "tconstruct:seared_brick"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7832AB0138CCDCB9"
+				item: "tconstruct:seared_melter"
+				type: "item"
+			}]
+			title: "Smeltery -S"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70AE633AD6EA77EB"]
+			description: ["Cast parts from molten metal."]
+			id: "64FBF325775223DA"
+			rewards: [{
+				count: 8
+				id: "2F228B06B6B93FCF"
+				item: "tconstruct:seared_brick"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "06303B78651A8B98"
+					item: "tconstruct:seared_table"
+					type: "item"
+				}
+				{
+					id: "6CF7FBF6D423B1C3"
+					item: "tconstruct:seared_basin"
+					type: "item"
+				}
+			]
+			title: "The Casting... Table?"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Tinker's Pickaxes are the beginning to bigger, better, faster, stronger mining."]
+			id: "4A13B663788BFE1A"
+			rewards: [{
+				count: 3
+				id: "008B3B6E2DBA2551"
+				item: "tconstruct:pattern"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FEB45BF691E453A"
+				item: {
+					Count: 1
+					id: "tconstruct:pickaxe"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+					}
+				}
+				type: "item"
+			}]
+			title: "Tinker's Tools"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5BD646671EED2F93"]
+			id: "7ACF51DB0631ECFB"
+			rewards: [
+				{
+					id: "551A60544581A7F6"
+					item: "tconstruct:seared_faucet"
+					type: "item"
+				}
+				{
+					id: "3BFC8EFC6FEBABE4"
+					item: "tconstruct:seared_drain"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "34583D5D895D56C0"
+				item: "tconstruct:smeltery_controller"
+				type: "item"
+			}]
+			title: "One Controller To Smelt Them All"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"To make anything in Tinker's Construct, you need parts!"
+				""
+				"To get parts, you need the Part Builder!"
+			]
+			id: "257CE1DE0B23BB7E"
+			rewards: [{
+				count: 4
+				id: "7C1ED3B07045BAC2"
+				item: "tconstruct:pattern"
+				type: "item"
+			}]
+			tasks: [{
+				id: "24FB2FB1500F328A"
+				item: "tconstruct:part_builder"
+				type: "item"
+			}]
+			title: "An Integral Part"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["64FBF325775223DA"]
+			id: "5BD646671EED2F93"
+			rewards: [{
+				count: 12
+				id: "09104BD330F1BB15"
+				item: "tconstruct:seared_bricks"
+				type: "item"
+			}]
+			tasks: [{
+				count: 20L
+				id: "6043F01A9B07BCAA"
+				item: { Count: 20, id: "tconstruct:seared_bricks" }
+				type: "item"
+			}]
+			title: "Now That's What I Call A Smeltery"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "460F08564FF2CF91"
+			rewards: [{
+				id: "67659C27365C9A40"
+				item: "tconstruct:puny_smelting"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5960C16B6C320412"
+				item: "tconstruct:grout"
+				type: "item"
+			}]
+			title: "First Smelting Steps"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Tinker's Weapons open the door to hitting harder and swinging faster without any enchantments at all."]
+			id: "535F3256C8CA89D2"
+			tasks: [{
+				id: "5156545725487A0A"
+				item: {
+					Count: 1
+					id: "tconstruct:sword"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+						tic_persistent: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "Tinker's Weaponry"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: ["Tinker's Armour can protect you from the heaviest of hits, and can be mixed and matched with anything to make the best gear for you."]
+			id: "21B1F84EE7949C5C"
+			tasks: [{
+				id: "38216094B4D0CDE9"
+				item: {
+					Count: 1
+					id: "tconstruct:plate_chestplate"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+						tic_persistent: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "Tinker's Armoury"
+			x: 2.0d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Build your own tools"]
+	title: "Tinkers' Construct"
+}

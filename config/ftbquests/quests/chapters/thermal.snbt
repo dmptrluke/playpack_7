@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thermal"
+	group: "0B89A3B6AFA2F3C1"
+	icon: "thermal:machine_smelter"
+	id: "382DB08637AF5C0D"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Build any Thermal machine to get started."]
+			id: "4DAED9E947B7663D"
+			rewards: [
+				{
+					count: 16
+					id: "04794296E1292449"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "29FC95651FD9A874"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A446F92BCC70DF7"
+				item: "thermal:machine_furnace"
+				type: "item"
+			}]
+			title: "Machine time"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["The induction smelter makes alloys."]
+			id: "07DFEA52F3E4BCCC"
+			rewards: [
+				{
+					count: 8
+					id: "41FDA5E38F32E14E"
+					item: "thermal:tin_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2CC4288888C4B9D1"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1C7267511C2FC024"
+				item: "thermal:machine_smelter"
+				type: "item"
+			}]
+			title: "Alloy work"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Grow crops with machines."]
+			id: "2AF940A81D5ED59E"
+			rewards: [{
+				count: 16
+				id: "2901A5B9A5EC8FBE"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3BD42880354D4C45"
+				item: "thermal:machine_insolator"
+				type: "item"
+			}]
+			title: "Grow it"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			description: ["Ducts carry energy, fluids and more."]
+			id: "3912D6C42DBFDFBD"
+			rewards: [{
+				count: 8
+				id: "5240605A66BAA47B"
+				item: "thermal:fluid_duct"
+				type: "item"
+			}]
+			tasks: [{
+				id: "49C243B6BAB9B3CA"
+				item: "thermal:energy_duct"
+				type: "item"
+			}]
+			title: "Move it"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			description: ["The first alloy rung."]
+			id: "1ADCA920485230BB"
+			rewards: [{
+				count: 4
+				id: "07A89053BD95C299"
+				item: "thermal:bronze_gear"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C4C1ED9D7BD8587"
+				item: "thermal:bronze_ingot"
+				type: "item"
+			}]
+			title: "Bronze"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1ADCA920485230BB"]
+			description: ["A sturdy alloy, and the key to several machines."]
+			id: "07701AC12F947230"
+			rewards: [{
+				id: "1EBF6F4A884872EF"
+				item: "thermal:rf_coil"
+				type: "item"
+			}]
+			tasks: [{
+				id: "25C763EEE9029FC6"
+				item: "thermal:invar_ingot"
+				type: "item"
+			}]
+			title: "Invar"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Electrum conducts energy well."]
+			id: "0BE27B5246DCADD7"
+			rewards: [{
+				id: "46A61FFFC3F42144"
+				item: "thermal:redstone_servo"
+				type: "item"
+			}]
+			tasks: [{
+				id: "367AF9CA45896E51"
+				item: "thermal:electrum_ingot"
+				type: "item"
+			}]
+			title: "Electrum"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0BE27B5246DCADD7"]
+			description: ["A redstone-rich alloy."]
+			id: "0788CAD18BCFFB1D"
+			rewards: [{
+				id: "7A1304C08C63E989"
+				item: "thermal:flux_capacitor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A63E215D18653D7"
+				item: "thermal:signalum_ingot"
+				type: "item"
+			}]
+			title: "Signalum"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0788CAD18BCFFB1D"]
+			description: ["The top of the ladder."]
+			id: "458FC174FA97CFA4"
+			rewards: [
+				{
+					count: 8
+					id: "3553B0D734BDDA0B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3DBFE1E57735D814"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0926A47F2AB0D092"
+				item: "thermal:enderium_ingot"
+				type: "item"
+			}]
+			title: "Enderium"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Machines, alloys and flux"]
+	title: "Thermal"
+}

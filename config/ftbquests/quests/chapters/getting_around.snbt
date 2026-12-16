@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_around"
+	group: "536605143DDD677F"
+	icon: "waystones:waystone"
+	id: "1E8204B78996A8AD"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Waystones let you teleport between places."]
+			id: "1BB60E941D419EE3"
+			rewards: [{
+				count: 4
+				id: "2EBF7C82333E42D9"
+				item: "waystones:warp_scroll"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7057FEDAE0C22985"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Mark your spot"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Elevators move you between floors."]
+			id: "50EF10D41E891B86"
+			rewards: [{
+				count: 2
+				id: "3CD425B34160F13E"
+				item: "movingelevators:button_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0BA2161243C2F508"
+				item: "movingelevators:elevator_block"
+				type: "item"
+			}]
+			title: "Going up"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: ["Build and fly a biplane."]
+			id: "0FEE71CEC4C04164"
+			rewards: [{
+				count: 8
+				id: "4155D328A1C45609"
+				item: "immersive_aircraft:boiler"
+				type: "item"
+			}]
+			tasks: [{
+				id: "65C78B33C4BD65FE"
+				item: "immersive_aircraft:biplane"
+				type: "item"
+			}]
+			title: "Take to the skies"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["Go further, faster"]
+	title: "Getting Around"
+}

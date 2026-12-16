@@ -1,0 +1,101 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "builders"
+	group: "51A6556C22AF4FCF"
+	icon: "valhelsia_furniture:oak_chair"
+	id: "6FB2D98F1D5045A9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["DIY your home's interior with Valhelsia Furniture!"]
+			id: "575AAF1C3FA2FA3D"
+			rewards: [
+				{
+					count: 32
+					id: "06AB874E8BFDDABA"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "45B14111AC0D9775"
+					item: "minecraft:white_carpet"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2C7D1F1DA49D33EE"
+				item: "valhelsia_furniture:oak_chair"
+				type: "item"
+			}]
+			title: "DIY Furniture Is Cheaper Than Harvey Norman"
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			description: ["Supplementaries adds a bunch of smaller, decorative blocks, perfect for breathing life into your base!"]
+			id: "14754F001BE14192"
+			rewards: [{
+				count: 4
+				id: "7FFD77B3D405BCC0"
+				item: "minecraft:lantern"
+				type: "item"
+			}]
+			tasks: [{
+				id: "054EDA24A3450FCA"
+				item: "supplementaries:rope"
+				type: "item"
+			}]
+			title: "A Touch Of Character"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			description: ["Copycat Blocks can be made by Zinc Ingots in a stonecutter and you can disguise them as any other block in the game!"]
+			id: "7F53B91C31390E74"
+			rewards: [{
+				count: 16
+				id: "7DE1BFCB341C8296"
+				item: "create:zinc_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C7F4F0719F8359B"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(copycats:copycat_block)"
+					}
+				}
+				title: "Any #copycats:copycat_block"
+				type: "item"
+			}]
+			title: "CTRL + C"
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			description: ["Building Gadgets let you place a LOT of blocks all at once in different shapes and orientations, as long as you have some to use."]
+			id: "62F806BA6614F942"
+			rewards: [{
+				count: 32
+				id: "52F0DD04688A268A"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			tasks: [{
+				id: "40797D535F72048D"
+				item: "buildinggadgets2:gadget_building"
+				type: "item"
+			}]
+			title: "Go Go Gadget Building Tools"
+			x: 1.0d
+			y: 1.0d
+		}
+	]
+	subtitle: ["Make it yours"]
+	title: "Builder's Corner"
+}
