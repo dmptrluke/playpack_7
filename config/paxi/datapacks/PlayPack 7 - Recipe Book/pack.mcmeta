@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Skip recipe unlock advancements"
+  },
+  "filter": {
+    "block": [
+      { "path": "^advancements/recipes?/(?!root\\.json$).*\\.json$" }
+    ]
+  }
+}

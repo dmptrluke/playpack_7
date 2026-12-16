@@ -26,32 +26,4 @@ ServerEvents.highPriorityData(event => {
         ingredients: [{ item: 'starcatcher:clam' }],
         result: { item: 'minecraft:bone_meal', count: 3 }
     });
-
-    function unlockWithPearl(mod, name) {
-        const recipe = mod + ':' + name;
-        event.addJson(mod + ':advancements/recipes/misc/' + name, {
-            parent: 'minecraft:recipes/root',
-            criteria: {
-                has_pearl: {
-                    trigger: 'minecraft:inventory_changed',
-                    conditions: { items: [{ tag: 'forge:pearls' }] }
-                },
-                has_the_recipe: {
-                    trigger: 'minecraft:recipe_unlocked',
-                    conditions: { recipe: recipe }
-                }
-            },
-            requirements: [['has_pearl', 'has_the_recipe']],
-            rewards: { recipes: [recipe] },
-            sends_telemetry_event: false
-        });
-    }
-
-    const colours = [
-        'white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray',
-        'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'
-    ];
-    colours.forEach(colour => unlockWithPearl('starcatcher', 'fisherman_hat_' + colour));
-    unlockWithPearl('crittersandcompanions', 'ender_pearl_from_pearl');
-    unlockWithPearl('crittersandcompanions', 'pearl_necklace_1');
 });

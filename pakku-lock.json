@@ -7312,6 +7312,49 @@
             ]
         },
         {
+            "pakku_id": "HtcaPMJG76ZtoSja",
+            "pakku_links": [
+                "6NDbfqaUFc3zoc4L"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "notenoughrecipebook"
+            },
+            "name": {
+                "modrinth": "Not Enough Recipe Book [NERB]"
+            },
+            "id": {
+                "modrinth": "bQh7xzFq"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Not Enough Recipe Book-FORGE-0.4.1+1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/xXV9YBzF/Not Enough Recipe Book-FORGE-0.4.1+1.20.1.jar",
+                    "id": "xXV9YBzF",
+                    "parent_id": "bQh7xzFq",
+                    "hashes": {
+                        "sha512": "599e085062c6d7a7368a4cf0d47ce319bcaf570bf5966ec6f8b9529f006e315a7f4ab3d2f263c38564a501b9d7031e956d4ee881ed2e13999869d61cbc079702",
+                        "sha1": "c0806369f4257149664904db44efc60bd1785c17"
+                    },
+                    "required_dependencies": [
+                        "RH2KUdKJ"
+                    ],
+                    "size": 21667,
+                    "date_published": "2024-09-26T23:46:19.242894Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "miWJgOI31SihTCkI",
             "type": "MOD",
             "side": "SERVER",
