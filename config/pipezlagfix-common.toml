@@ -1,0 +1,4 @@
+[general]
+enabled = true
+baseBackoffTicks = 2
+maxBackoffTicks = 8

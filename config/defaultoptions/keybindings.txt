@@ -39,7 +39,8 @@ key_key.curios.open.desc:key.keyboard.unknown:NONE
 key_iris.keybind.reload:key.keyboard.unknown:NONE
 key_iris.keybind.toggleShaders:key.keyboard.home:NONE
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown:NONE
-key_key.lighty.enable:key.keyboard.f7:NONE
+key_key.embersquesting.open:key.keyboard.f7:NONE
+key_key.lighty.enable:key.keyboard.unknown:NONE
 key_key.lighty.toggle:key.keyboard.f8:NONE
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown:NONE
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown:NONE
