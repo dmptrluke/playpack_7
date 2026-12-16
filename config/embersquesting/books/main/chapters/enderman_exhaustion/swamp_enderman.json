@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Swamp Enderman",
+  "icon": "endermanoverhaul:swamp_enderman_spawn_egg",
+  "x": 8.75,
+  "y": 2.25,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:swamp_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

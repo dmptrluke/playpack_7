@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Swamp Creeper",
+  "icon": "creeperoverhaul:swamp_creeper_spawn_egg",
+  "x": 15.75,
+  "y": 6.5,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:swamp_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Dark Oak Enderman",
+  "icon": "endermanoverhaul:dark_oak_enderman_spawn_egg",
+  "x": 12,
+  "y": 9.5,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:dark_oak_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

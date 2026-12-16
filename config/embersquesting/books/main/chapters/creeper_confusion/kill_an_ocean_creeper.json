@@ -8,5 +8,8 @@
       "entity": "creeperoverhaul:ocean_creeper",
       "type": "kill"
     }
+  ],
+  "tags": [
+    "creepers"
   ]
 }

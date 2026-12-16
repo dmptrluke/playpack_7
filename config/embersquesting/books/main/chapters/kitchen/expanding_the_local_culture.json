@@ -1,0 +1,21 @@
+{
+  "title": "Expanding The Local Culture",
+  "x": 6,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "aliases": [
+    "kitchen/definitely_not_white_people_food"
+  ],
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/culturaldelights",
+      "type": "item",
+      "title": "Submit any Cultural Delight's Food Item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,76 @@
+{
+  "form": "island",
+  "match": {
+    "priority": 0
+  },
+  "sky": {
+    "colors": [
+      "#6CA9EE",
+      "#CFE6FA",
+      "#9CCBF5",
+      "#5B9DE8",
+      "#2F6FD0"
+    ],
+    "daylit": true,
+    "clouds": {
+      "color": "#F6FAFF",
+      "opacity": 0.9
+    }
+  },
+  "terrain": {
+    "top": "tconstruct:earth_earth_slime_grass",
+    "under": "tconstruct:earth_slime_dirt",
+    "deep": "tconstruct:earth_slime_dirt",
+    "tip": "tconstruct:earth_slime_dirt",
+    "plinth": "minecraft:stone_bricks",
+    "fluid": "tconstruct:earth_slime_fluid",
+    "bed": "minecraft:sand",
+    "underside": {
+      "block": "minecraft:hanging_roots",
+      "chance": 0.3,
+      "max_thick": 3,
+      "natural": true
+    }
+  },
+  "land": {
+    "relief": 1.0,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:slime_block",
+    "marker": "tconstruct:earth_earth_slime_grass",
+    "loose": "tconstruct:earth_congealed_slime"
+  },
+  "pedestal": {
+    "post": "minecraft:stone_brick_wall",
+    "cap": "minecraft:smooth_stone_slab",
+    "goal": "minecraft:chiseled_stone_bricks",
+    "challenge": "minecraft:gold_block",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "lime",
+  "decorations": [
+    {
+      "type": "tree",
+      "log": "tconstruct:greenheart_log",
+      "leaves": "tconstruct:earth_slime_leaves",
+      "count": 5
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:slime",
+      "move": "hop",
+      "per": 0,
+      "max": 6
+    }
+  ],
+  "particles": {
+    "style": "fireflies",
+    "count": 48,
+    "color": "#D8F56A"
+  }
+}

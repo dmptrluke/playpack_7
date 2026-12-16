@@ -1,0 +1,32 @@
+{
+  "title": "Kill The Enderman",
+  "icon": "supplementaries:enderman_head",
+  "x": 13.5,
+  "y": -6.75,
+  "aliases": [
+    "enderman_exhaustion/quest"
+  ],
+  "tasks": [
+    {
+      "when": [
+        {
+          "tag": "endermen",
+          "count": 19,
+          "type": "quest_tag"
+        }
+      ],
+      "type": "condition"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "supplementaries:enderman_head",
+      "type": "item"
+    },
+    {
+      "item": "plushie_buddies:plushie_enderman",
+      "type": "item"
+    }
+  ],
+  "invisible_until_complete": true
+}

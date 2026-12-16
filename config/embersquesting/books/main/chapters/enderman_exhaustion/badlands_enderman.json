@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Badlands Enderman",
+  "icon": "endermanoverhaul:badlands_enderman_spawn_egg",
+  "x": 16.25,
+  "y": 3.5,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:badlands_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

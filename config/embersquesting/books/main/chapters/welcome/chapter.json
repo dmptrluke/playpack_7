@@ -1,10 +1,11 @@
 {
   "title": "Welcome",
   "icon": "minecraft:crafting_table",
-  "order": 1,
+  "scope": "team",
+  "center_on": "welcome/welcome_to_playpack_7",
   "defaults": {
     "progression": "flexible"
   },
-  "world": "eqpack:test",
+  "world": "eqpack:welcome",
   "style": "world"
 }

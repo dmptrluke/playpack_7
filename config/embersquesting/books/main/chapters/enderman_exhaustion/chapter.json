@@ -1,0 +1,8 @@
+{
+  "title": "Enderman Exhaustion",
+  "icon": "tconstruct:enderman_head",
+  "order": 9,
+  "scope": "team",
+  "group": "adventure",
+  "world": "eqpack:creeper_confusion"
+}

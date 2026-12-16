@@ -4,8 +4,8 @@
     "Melt metal into liquid."
   ],
   "icon": "tconstruct:seared_melter",
-  "x": 2,
-  "y": 3,
+  "x": 0.25,
+  "y": 1.75,
   "deps": {
     "all": [
       "tinkers/first_smelting_steps"

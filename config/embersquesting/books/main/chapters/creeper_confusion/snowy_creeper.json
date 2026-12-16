@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Snowy Creeper",
+  "icon": "creeperoverhaul:snowy_creeper_spawn_egg",
+  "x": 17.25,
+  "y": 8.5,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:snowy_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ]
+}

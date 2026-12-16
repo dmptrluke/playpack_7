@@ -4,8 +4,8 @@
     "Tinker's Weapons open the door to hitting harder and swinging faster without any enchantments at all."
   ],
   "icon": "tconstruct:sword{Damage:0,tic_broken:0b,tic_persistent:{}}",
-  "x": 4,
-  "y": 5,
+  "x": 6,
+  "y": -2,
   "tasks": [
     {
       "keep": true,

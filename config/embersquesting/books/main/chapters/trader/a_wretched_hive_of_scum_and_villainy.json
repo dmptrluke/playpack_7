@@ -4,7 +4,7 @@
     "Trading Posts can be used to trade with all nearby villagers within range at once, no more village rights violating trading halls!"
   ],
   "x": 1,
-  "y": 2,
+  "y": 3,
   "tasks": [
     {
       "block": "tradingpost:trading_post",

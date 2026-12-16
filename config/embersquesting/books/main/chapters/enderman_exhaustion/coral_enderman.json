@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Coral Enderman",
+  "icon": "endermanoverhaul:coral_enderman_spawn_egg",
+  "x": 14,
+  "y": 12,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:coral_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

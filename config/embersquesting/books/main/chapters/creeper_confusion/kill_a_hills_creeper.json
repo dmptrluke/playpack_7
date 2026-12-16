@@ -9,5 +9,8 @@
       "type": "kill"
     }
   ],
+  "tags": [
+    "creepers"
+  ],
   "lines_out": "never"
 }

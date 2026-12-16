@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Flower Fields Enderman",
+  "icon": "endermanoverhaul:flower_fields_enderman_spawn_egg",
+  "x": 14,
+  "y": 2,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:flower_fields_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

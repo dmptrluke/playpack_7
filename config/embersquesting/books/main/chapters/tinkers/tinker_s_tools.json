@@ -4,8 +4,8 @@
     "Tinker's Pickaxes are the beginning to bigger, better, faster, stronger mining."
   ],
   "icon": "tconstruct:pickaxe{Damage:0,tic_broken:0b}",
-  "x": 2,
-  "y": 5,
+  "x": 7,
+  "y": -0.5,
   "tasks": [
     {
       "keep": true,

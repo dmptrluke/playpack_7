@@ -5,8 +5,7 @@
     "",
     "It lets you keep your items in the table after you leave, so you don't have to worry about dropping everything when you're done!"
   ],
-  "x": 2,
-  "y": 1,
+  "x": 3.5,
   "tasks": [
     {
       "block": "tconstruct:crafting_station",

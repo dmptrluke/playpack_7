@@ -4,8 +4,8 @@
     "Now you have parts, you can build a tool!"
   ],
   "icon": "tconstruct:tinker_station",
-  "x": 6,
-  "y": 1,
+  "x": 2.5,
+  "y": -3,
   "deps": {
     "all": [
       "tinkers/an_integral_part"

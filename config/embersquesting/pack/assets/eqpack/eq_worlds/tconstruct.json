@@ -1,0 +1,83 @@
+{
+  "name": "Tconstruct",
+  "form": "island",
+  "match": {
+    "priority": 0
+  },
+  "sky": {
+    "colors": [
+      "#6CA9EE",
+      "#CFE6FA",
+      "#9CCBF5",
+      "#5B9DE8",
+      "#2F6FD0"
+    ],
+    "daylit": true,
+    "clouds": {
+      "color": "#F6FAFF",
+      "opacity": 0.9
+    }
+  },
+  "terrain": {
+    "top": "tconstruct:sky_sky_slime_grass",
+    "under": "tconstruct:sky_slime_dirt",
+    "deep": "tconstruct:sky_slime_dirt",
+    "tip": "tconstruct:sky_slime_dirt",
+    "plinth": "minecraft:stone_bricks",
+    "fluid": "tconstruct:sky_slime_fluid",
+    "bed": "tconstruct:sky_congealed_slime",
+    "custom_ground": false,
+    "underside": {
+      "block": "tconstruct:sky_slime_vine",
+      "chance": 0.3,
+      "max_thick": 11,
+      "natural": false
+    }
+  },
+  "land": {
+    "relief": 0.0,
+    "spread": 0.0,
+    "ponds": -1.0,
+    "river": 0.0,
+    "pond_clear": 0.1,
+    "deep_ponds": true,
+    "dunes": false
+  },
+  "paths": {
+    "laid": "minecraft:dirt_path",
+    "marker": "tconstruct:slimesteel_block",
+    "loose": "minecraft:coarse_dirt"
+  },
+  "pedestal": {
+    "post": "minecraft:stone_brick_wall",
+    "cap": "minecraft:smooth_stone_slab",
+    "goal": "minecraft:chiseled_stone_bricks",
+    "challenge": "minecraft:gold_block",
+    "pad": "minecraft:lodestone",
+    "height": 0
+  },
+  "banner": "cyan",
+  "mobs": [
+    {
+      "type": "tconstruct:sky_slime",
+      "move": "walk",
+      "per": 0,
+      "max": 8
+    }
+  ],
+  "particles": {
+    "style": "fireflies",
+    "count": 48,
+    "color": "#D8F56A"
+  },
+  "decorations": [
+    {
+      "type": "tree",
+      "log": "tconstruct:skyroot_log",
+      "leaves": "tconstruct:sky_slime_leaves",
+      "count": 0,
+      "per_cells": 15,
+      "chance": 1.0
+    }
+  ]
+}

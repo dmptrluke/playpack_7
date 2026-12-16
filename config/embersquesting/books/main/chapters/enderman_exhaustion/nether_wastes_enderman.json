@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Nether Wastes Enderman",
+  "icon": "endermanoverhaul:nether_wastes_enderman_spawn_egg",
+  "x": 19.75,
+  "y": 8.75,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:nether_wastes_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

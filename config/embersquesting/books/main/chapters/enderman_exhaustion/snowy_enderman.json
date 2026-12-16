@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Snowy Enderman",
+  "icon": "endermanoverhaul:snowy_enderman_spawn_egg",
+  "x": 10.25,
+  "y": 12,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:snowy_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

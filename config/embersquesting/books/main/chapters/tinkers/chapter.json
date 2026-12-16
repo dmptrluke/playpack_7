@@ -1,10 +1,11 @@
 {
   "title": "Tinkers' Construct",
   "icon": "tconstruct:tinker_station",
-  "order": 15,
+  "order": 7,
   "scope": "team",
   "group": "adventure",
   "defaults": {
     "progression": "flexible"
-  }
+  },
+  "world": "eqpack:tinkersconstruct"
 }

@@ -1,8 +1,9 @@
 {
   "title": "Kitchen and Brewery",
   "icon": "farmersdelight:cooking_pot",
-  "order": 9,
+  "order": 1,
   "scope": "team",
+  "center_on": "kitchen/a_delightful_meal",
   "group": "everyday_life",
   "defaults": {
     "progression": "flexible"

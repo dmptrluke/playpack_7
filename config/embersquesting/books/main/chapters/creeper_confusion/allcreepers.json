@@ -1,0 +1,35 @@
+{
+  "title": "Creepers Crawled!",
+  "x": 15.5,
+  "y": -5.5,
+  "aliases": [
+    "creeper_confusion/you_have_killed_the_creepers"
+  ],
+  "tasks": [
+    {
+      "when": [
+        {
+          "tag": "creepers",
+          "count": 11,
+          "type": "quest_tag"
+        }
+      ],
+      "type": "condition",
+      "title": "Kill Every Overhauled Creeper",
+      "icon": "minecraft:creeper_head"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_creeper",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:creeper_head",
+      "type": "item"
+    }
+  ],
+  "lines_in": "never",
+  "lines_out": "never",
+  "invisible_until_complete": true
+}

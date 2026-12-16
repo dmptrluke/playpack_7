@@ -4,8 +4,8 @@
     "Tinker's Armour can protect you from the heaviest of hits, and can be mixed and matched with anything to make the best gear for you."
   ],
   "icon": "tconstruct:plate_chestplate{Damage:0,tic_broken:0b,tic_persistent:{}}",
-  "x": 6,
-  "y": 5,
+  "x": 4.25,
+  "y": -3,
   "tasks": [
     {
       "keep": true,

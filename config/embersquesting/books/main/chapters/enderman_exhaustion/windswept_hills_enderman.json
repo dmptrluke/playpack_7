@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Windswept Hills Enderman",
+  "icon": "endermanoverhaul:windswept_hills_enderman_spawn_egg",
+  "x": 11.25,
+  "y": 1,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:windswept_hills_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

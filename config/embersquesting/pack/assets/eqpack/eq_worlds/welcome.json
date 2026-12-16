@@ -1,8 +1,26 @@
 {
-  "extends": "fortress",
-  "name": "nether",
+  "name": "Court",
+  "form": "island",
   "match": {
-    "priority": 0
+    "priority": 1,
+    "icons": [
+      "stone",
+      "brick",
+      "andesite",
+      "diorite",
+      "granite",
+      "terracotta",
+      "copper"
+    ],
+    "grounds": [
+      "stone",
+      "brick",
+      "andesite",
+      "diorite",
+      "granite",
+      "terracotta",
+      "copper"
+    ]
   },
   "sky": {
     "colors": [
@@ -11,11 +29,22 @@
       "#9CCBF5",
       "#5B9DE8",
       "#2F6FD0"
-    ]
+    ],
+    "daylit": true,
+    "clouds": {
+      "color": "#F6FAFF",
+      "opacity": 0.9
+    }
   },
   "terrain": {
+    "top": "minecraft:stone_bricks",
+    "under": "minecraft:stone_bricks",
     "deep": "minecraft:stone",
     "tip": "minecraft:deepslate",
+    "patches": [
+      "minecraft:cracked_stone_bricks",
+      "minecraft:mossy_stone_bricks"
+    ],
     "ores": [
       "minecraft:coal_ore",
       "minecraft:iron_ore",
@@ -23,23 +52,51 @@
       "minecraft:andesite",
       "minecraft:gravel"
     ],
-    "plinth": "minecraft:red_nether_bricks",
-    "fluid": "minecraft:water",
+    "plinth": "minecraft:polished_andesite",
     "bed": "minecraft:sand",
-    "custom_ground": false
+    "custom_ground": true
+  },
+  "land": {
+    "relief": 0.25,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
   },
   "paths": {
-    "laid": "minecraft:stripped_crimson_hyphae",
-    "marker": "minecraft:mossy_cobblestone",
-    "loose": "minecraft:coarse_dirt"
+    "laid": "minecraft:smooth_stone",
+    "marker": "minecraft:cobblestone",
+    "loose": "minecraft:gravel"
   },
   "pedestal": {
-    "post": "minecraft:nether_brick_wall",
-    "cap": "minecraft:red_nether_brick_slab",
-    "goal": "minecraft:netherite_block",
-    "challenge": "minecraft:gold_block"
+    "post": "minecraft:stone_brick_wall",
+    "cap": "minecraft:smooth_stone_slab",
+    "goal": "minecraft:chiseled_stone_bricks",
+    "challenge": "minecraft:gold_block",
+    "pad": "minecraft:lodestone"
   },
-  "mobs": [],
+  "banner": "white",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:court"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:villager",
+      "move": "walk",
+      "per": 140,
+      "max": 3,
+      "variant": "townsfolk"
+    },
+    {
+      "type": "minecraft:cat",
+      "move": "walk",
+      "per": 220,
+      "max": 2
+    }
+  ],
   "particles": {
     "style": "fireflies",
     "count": 48,

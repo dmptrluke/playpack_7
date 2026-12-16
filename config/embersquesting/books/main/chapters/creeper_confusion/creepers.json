@@ -1,0 +1,16 @@
+{
+  "title": "Kill 10 Creepers",
+  "icon": "minecraft:creeper_spawn_egg",
+  "x": 19,
+  "y": 5.75,
+  "tasks": [
+    {
+      "entity": "minecraft:creeper",
+      "count": 10,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ]
+}

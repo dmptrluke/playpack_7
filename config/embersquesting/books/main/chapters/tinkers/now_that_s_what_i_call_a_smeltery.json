@@ -1,8 +1,8 @@
 {
   "title": "Now That's What I Call A Smeltery",
   "icon": "tconstruct:seared_bricks",
-  "x": 6,
-  "y": 3,
+  "x": 4.75,
+  "y": 2.5,
   "deps": {
     "all": [
       "tinkers/the_casting_table"

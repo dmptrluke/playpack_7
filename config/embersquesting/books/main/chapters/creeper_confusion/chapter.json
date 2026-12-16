@@ -1,8 +1,13 @@
 {
   "title": "Creeper Confusion",
   "icon": "minecraft:creeper_head",
-  "order": 16,
+  "order": 8,
   "scope": "team",
+  "marker": {
+    "particle": "savage_and_ravage:creeper_spores",
+    "color": "#00FFF9",
+    "type": "particles"
+  },
   "group": "adventure",
-  "world": "eqpack:creepers"
+  "world": "eqpack:creeper_confusion"
 }

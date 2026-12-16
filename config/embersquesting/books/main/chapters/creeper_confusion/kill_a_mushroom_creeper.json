@@ -8,5 +8,8 @@
       "entity": "creeperoverhaul:mushroom_creeper",
       "type": "kill"
     }
+  ],
+  "tags": [
+    "creepers"
   ]
 }

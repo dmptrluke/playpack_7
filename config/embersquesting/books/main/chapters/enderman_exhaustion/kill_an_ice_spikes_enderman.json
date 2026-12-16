@@ -1,0 +1,15 @@
+{
+  "title": "Kill an Ice Spikes Enderman",
+  "icon": "endermanoverhaul:ice_spikes_enderman_spawn_egg",
+  "x": 19.5,
+  "y": 5.25,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:ice_spikes_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

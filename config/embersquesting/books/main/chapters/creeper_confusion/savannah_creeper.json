@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Savannah Creeper",
+  "icon": "creeperoverhaul:savannah_creeper_spawn_egg",
+  "x": 13.75,
+  "y": 9,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:savannah_creeper",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "creepers"
+  ]
+}

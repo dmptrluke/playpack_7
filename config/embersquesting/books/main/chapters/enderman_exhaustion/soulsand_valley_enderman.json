@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Soulsand Valley Enderman",
+  "icon": "endermanoverhaul:soulsand_valley_enderman_spawn_egg",
+  "x": 17.75,
+  "y": 11.25,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:soulsand_valley_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}

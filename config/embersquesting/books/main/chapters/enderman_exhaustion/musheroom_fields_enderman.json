@@ -1,0 +1,15 @@
+{
+  "title": "Kill a Musheroom Fields Enderman",
+  "icon": "endermanoverhaul:mushroom_fields_enderman_spawn_egg",
+  "x": 8.5,
+  "y": 9,
+  "tasks": [
+    {
+      "entity": "endermanoverhaul:mushroom_fields_enderman",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "endermen"
+  ]
+}
