@@ -1,0 +1,22 @@
+{
+  "title": "Industrial Foregoing",
+  "description": [
+    "Machines that farm, craft and grind for you."
+  ],
+  "icon": "industrialforegoing:plant_gatherer",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "industrialforegoing:plant_gatherer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "industrialforegoing:machine_frame_pity",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

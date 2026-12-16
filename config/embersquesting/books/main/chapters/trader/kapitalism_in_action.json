@@ -1,0 +1,29 @@
+{
+  "title": "Kapitalism In Action",
+  "description": [
+    "Buy and sell unwanted items and resources with Vendors",
+    "",
+    "You can get more coins from handing in bounties at Bounty Boards"
+  ],
+  "icon": "numismatics:vendor",
+  "y": 0.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "numismatics:vendor",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:spur",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "numismatics:sprocket",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

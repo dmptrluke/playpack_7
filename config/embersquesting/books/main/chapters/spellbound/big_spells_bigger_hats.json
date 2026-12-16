@@ -1,0 +1,23 @@
+{
+  "title": "Big Spells & Bigger Hats",
+  "description": [
+    "The Arcane Anvil can be used to apply upgrades to gear or you can mix a scroll with ink to make it more powerful!"
+  ],
+  "icon": "irons_spellbooks:arcane_anvil",
+  "x": 4,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:arcane_anvil",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:experience_bottle",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

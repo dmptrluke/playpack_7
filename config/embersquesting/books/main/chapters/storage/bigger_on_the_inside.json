@@ -1,0 +1,23 @@
+{
+  "title": "Bigger on the inside",
+  "description": [
+    "Upgrade your backpack for more room. The mod docs explain tiers."
+  ],
+  "icon": "travelersbackpack:iron_tier_upgrade",
+  "x": 4,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "travelersbackpack:iron_tier_upgrade",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

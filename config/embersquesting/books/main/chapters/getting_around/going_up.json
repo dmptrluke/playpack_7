@@ -1,0 +1,23 @@
+{
+  "title": "Going up",
+  "description": [
+    "Elevators move you between floors."
+  ],
+  "icon": "movingelevators:elevator_block",
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "movingelevators:elevator_block",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "movingelevators:button_block",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Take it with you",
+  "description": [
+    "Optional. Reach your network from anywhere."
+  ],
+  "icon": "ae2wtlib:wireless_universal_terminal",
+  "x": 8,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "ae2/a_window_in"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "ae2wtlib:wireless_universal_terminal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:experience_bottle",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

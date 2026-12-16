@@ -1,0 +1,18 @@
+{
+  "title": "Farmer Wants A Delicious Home Cooked Meal",
+  "y": 2,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/farmersdelight",
+      "type": "item",
+      "title": "Any #playpack:foods/farmersdelight"
+    }
+  ],
+  "shape": "circle"
+}

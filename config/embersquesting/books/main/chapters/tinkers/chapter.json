@@ -1,0 +1,10 @@
+{
+  "title": "Tinkers' Construct",
+  "icon": "tconstruct:tinker_station",
+  "order": 14,
+  "scope": "team",
+  "group": "adventure",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

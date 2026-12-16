@@ -1,0 +1,29 @@
+{
+  "title": "Slice and dice",
+  "description": [
+    "Cook with machines."
+  ],
+  "icon": "sliceanddice:slicer",
+  "x": 4,
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "sliceanddice:slicer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:bread",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:cooked_beef",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

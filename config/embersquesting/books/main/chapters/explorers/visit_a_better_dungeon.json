@@ -1,0 +1,20 @@
+{
+  "title": "Visit a Better Dungeon",
+  "description": [
+    "Find and enter one."
+  ],
+  "tasks": [
+    {
+      "structure": "betterdungeons:small_dungeon",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

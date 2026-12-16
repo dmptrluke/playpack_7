@@ -1,0 +1,10 @@
+{
+  "title": "Bounties & Buying \\(And Selling!)",
+  "icon": "numismatics:cog",
+  "order": 10,
+  "scope": "team",
+  "group": "everyday_life",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

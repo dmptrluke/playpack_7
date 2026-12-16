@@ -1,0 +1,24 @@
+{
+  "title": "Welcome To PlayPack 7",
+  "description": [
+    "Welcome to PlayPack 7!"
+  ],
+  "icon": "minecraft:crafting_table",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "minecraft:crafting_table",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "title": "Starter Box",
+      "table": "starter_boxes",
+      "mode": "choice",
+      "type": "table",
+      "claim_all": false
+    }
+  ],
+  "shape": "circle"
+}

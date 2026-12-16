@@ -1,0 +1,26 @@
+{
+  "title": "Ending World Hunger",
+  "x": 3,
+  "y": 6,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/ends_delight",
+      "type": "item",
+      "title": "Any #playpack:foods/ends_delight"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:sweet_berries",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

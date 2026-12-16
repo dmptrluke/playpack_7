@@ -1,0 +1,9 @@
+{
+  "title": "Extras",
+  "order": 11,
+  "scope": "team",
+  "group": "everyday_life",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Print a processor",
+  "description": [
+    "In this pack processors are built with Create Sequenced Assembly."
+  ],
+  "icon": "ae2:logic_processor",
+  "x": 2,
+  "deps": {
+    "all": [
+      "create/precise_work"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "ae2:logic_processor",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:silicon",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "ae2:certus_quartz_dust",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

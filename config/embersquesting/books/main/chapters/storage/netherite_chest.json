@@ -1,0 +1,28 @@
+{
+  "title": "Netherite chest",
+  "description": [
+    "The biggest chest."
+  ],
+  "icon": "ironchests:netherite_chest",
+  "x": 4,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "storage/diamond_chest"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "ironchests:netherite_chest",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

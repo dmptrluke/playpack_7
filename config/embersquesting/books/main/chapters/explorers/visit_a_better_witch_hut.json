@@ -1,0 +1,27 @@
+{
+  "title": "Visit a Better Witch Hut",
+  "description": [
+    "Find and enter one."
+  ],
+  "x": 1.5,
+  "y": 1.5,
+  "tasks": [
+    {
+      "structure": "betterwitchhuts:witch_hut",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

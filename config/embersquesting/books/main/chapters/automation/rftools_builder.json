@@ -1,0 +1,23 @@
+{
+  "title": "RFTools Builder",
+  "description": [
+    "Build and dig huge shapes automatically."
+  ],
+  "icon": "rftoolsbuilder:builder",
+  "y": 3,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "rftoolsbuilder:builder",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "rftoolsbuilder:shape_card_def",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

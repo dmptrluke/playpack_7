@@ -1,0 +1,10 @@
+{
+  "title": "Storage",
+  "icon": "storagedrawers:compacting_drawers_3",
+  "order": 7,
+  "scope": "team",
+  "group": "storage_and_travel",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

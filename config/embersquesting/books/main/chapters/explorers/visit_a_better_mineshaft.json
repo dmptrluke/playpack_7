@@ -1,0 +1,11 @@
+{
+  "title": "Visit a Better Mineshaft",
+  "x": 4.5,
+  "tasks": [
+    {
+      "structure": "#bettermineshafts:better_mineshafts",
+      "type": "location"
+    }
+  ],
+  "shape": "circle"
+}

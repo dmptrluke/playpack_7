@@ -1,0 +1,26 @@
+{
+  "title": "An Integral Part",
+  "description": [
+    "To make anything in Tinker's Construct, you need parts!",
+    "",
+    "To get parts, you need the Part Builder!"
+  ],
+  "icon": "tconstruct:part_builder",
+  "x": 3,
+  "y": 0.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "tconstruct:part_builder",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:pattern",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

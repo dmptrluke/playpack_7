@@ -1,0 +1,23 @@
+{
+  "title": "CTRL + C",
+  "description": [
+    "Copycat Blocks can be made by Zinc Ingots in a stonecutter and you can disguise them as any other block in the game!"
+  ],
+  "y": 2,
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "copycats:copycat_block",
+      "type": "item",
+      "title": "Any #copycats:copycat_block"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:zinc_ingot",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

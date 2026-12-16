@@ -1,0 +1,10 @@
+{
+  "title": "Automation",
+  "icon": "industrialforegoing:plant_gatherer",
+  "order": 4,
+  "scope": "team",
+  "group": "machines",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

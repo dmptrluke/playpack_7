@@ -1,0 +1,28 @@
+{
+  "title": "Precise work",
+  "description": [
+    "Sequenced Assembly builds this. AE2 crafting uses the same trick."
+  ],
+  "icon": "create:precision_mechanism",
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "create:precision_mechanism",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:iron_sheet",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:copper_sheet",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Visit a Better Jungle Temple",
+  "description": [
+    "Find and enter one."
+  ],
+  "y": 1.5,
+  "tasks": [
+    {
+      "structure": "betterjungletemples:jungle_temple",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

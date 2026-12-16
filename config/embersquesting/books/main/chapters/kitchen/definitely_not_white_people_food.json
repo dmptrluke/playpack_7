@@ -1,0 +1,19 @@
+{
+  "title": "Definitely Not White People Food",
+  "x": 6,
+  "y": 2,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/culturaldelights",
+      "type": "item",
+      "title": "Any #playpack:foods/culturaldelights"
+    }
+  ],
+  "shape": "circle"
+}

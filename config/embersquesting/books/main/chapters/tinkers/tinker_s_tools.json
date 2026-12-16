@@ -1,0 +1,26 @@
+{
+  "title": "Tinker's Tools",
+  "description": [
+    "Tinker's Pickaxes are the beginning to bigger, better, faster, stronger mining."
+  ],
+  "icon": "tconstruct:pickaxe{Damage:0,tic_broken:0b}",
+  "x": 2,
+  "y": 3.5,
+  "tasks": [
+    {
+      "keep": true,
+      "match_components": "none",
+      "item": "tconstruct:pickaxe",
+      "components": "{Damage:0,tic_broken:0b}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:pattern",
+      "count": 3,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

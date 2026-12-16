@@ -1,0 +1,27 @@
+{
+  "title": "Spin something",
+  "description": [
+    "Place a water wheel on flowing water and power something with it."
+  ],
+  "icon": "create:water_wheel",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "create:water_wheel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:cogwheel",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Trans Wizard Harriet Porber And The Bad Boy Parasaurolophus",
+  "description": [
+    "Spellbooks are powerful tomes that hold all your inscribed spells!",
+    "",
+    "You should probably figure out how to inscribe a scroll..."
+  ],
+  "icon": "irons_spellbooks:copper_spell_book",
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:copper_spell_book",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "irons_spellbooks:common_ink",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

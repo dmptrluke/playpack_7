@@ -1,0 +1,10 @@
+{
+  "title": "Kitchen and Brewery",
+  "icon": "farmersdelight:cooking_pot",
+  "order": 8,
+  "scope": "team",
+  "group": "everyday_life",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

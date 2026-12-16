@@ -1,0 +1,33 @@
+{
+  "title": "All aboard",
+  "description": [
+    "Build a station and a train, then ride it."
+  ],
+  "icon": "create:track_station",
+  "x": 2,
+  "y": 3,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "create:track_station",
+      "type": "item"
+    },
+    {
+      "keep": true,
+      "item": "create:controls",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:bevel",
+      "type": "item"
+    },
+    {
+      "item": "create:track",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

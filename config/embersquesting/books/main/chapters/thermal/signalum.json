@@ -1,0 +1,27 @@
+{
+  "title": "Signalum",
+  "description": [
+    "A redstone-rich alloy."
+  ],
+  "icon": "thermal:signalum_ingot",
+  "x": 10,
+  "deps": {
+    "all": [
+      "thermal/electrum"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "thermal:signalum_ingot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:flux_capacitor",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

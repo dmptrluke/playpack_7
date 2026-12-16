@@ -1,0 +1,29 @@
+{
+  "title": "May Contain Alcohol",
+  "description": [
+    "Brew a drink at the keg."
+  ],
+  "x": 4,
+  "y": 4,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "brewinandchewin:fermented_drinks",
+      "type": "item",
+      "title": "Any Fermented Drink"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:wheat",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

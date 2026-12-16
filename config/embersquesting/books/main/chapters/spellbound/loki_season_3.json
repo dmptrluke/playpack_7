@@ -1,0 +1,24 @@
+{
+  "title": "Loki Season 3",
+  "description": [
+    "Runes can be used to create Orbs which can be used at an Arcane Anvil to make your Iron's Spells gear more powerful and more effective."
+  ],
+  "icon": "irons_spellbooks:blank_rune",
+  "x": 5.5,
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:blank_rune",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "irons_spellbooks:blank_rune",
+      "count": 7,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Take to the skies",
+  "description": [
+    "Build and fly a biplane."
+  ],
+  "icon": "immersive_aircraft:biplane",
+  "y": 3,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "immersive_aircraft:biplane",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "immersive_aircraft:boiler",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

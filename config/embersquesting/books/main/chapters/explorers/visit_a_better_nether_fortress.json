@@ -1,0 +1,22 @@
+{
+  "title": "Visit a Better Nether Fortress",
+  "description": [
+    "Find and enter one."
+  ],
+  "x": 4.5,
+  "y": 1.5,
+  "tasks": [
+    {
+      "structure": "betterfortresses:fortress",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:blaze_rod",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Plug in your drawers",
+  "description": [
+    "Optional. A storage bus attaches to drawers and chests."
+  ],
+  "icon": "ae2:storage_bus",
+  "x": 8,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "ae2/somewhere_to_put_it"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "ae2:storage_bus",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:fluix_glass_cable",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

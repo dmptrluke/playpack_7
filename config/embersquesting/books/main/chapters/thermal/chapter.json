@@ -1,0 +1,10 @@
+{
+  "title": "Thermal",
+  "icon": "thermal:machine_smelter",
+  "order": 5,
+  "scope": "team",
+  "group": "machines",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

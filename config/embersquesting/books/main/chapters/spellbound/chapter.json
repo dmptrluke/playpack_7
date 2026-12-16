@@ -1,0 +1,10 @@
+{
+  "title": "Magic & Mana",
+  "icon": "irons_spellbooks:iron_spell_book{\"irons_spellbooks:spell_container\":{data:[],maxSpells:6,mustEquip:1b,spellWheel:1b}}",
+  "order": 13,
+  "scope": "team",
+  "group": "adventure",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

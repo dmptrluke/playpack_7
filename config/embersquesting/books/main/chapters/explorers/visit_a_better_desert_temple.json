@@ -1,0 +1,21 @@
+{
+  "title": "Visit a Better Desert Temple",
+  "description": [
+    "Find and enter one."
+  ],
+  "x": 3,
+  "tasks": [
+    {
+      "structure": "betterdeserttemples:desert_temple",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

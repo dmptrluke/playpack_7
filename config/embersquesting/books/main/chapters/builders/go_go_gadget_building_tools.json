@@ -1,0 +1,24 @@
+{
+  "title": "Go Go Gadget Building Tools",
+  "description": [
+    "Building Gadgets let you place a LOT of blocks all at once in different shapes and orientations, as long as you have some to use."
+  ],
+  "icon": "buildinggadgets2:gadget_building",
+  "x": 2,
+  "y": 2,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "buildinggadgets2:gadget_building",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:glass",
+      "count": 32,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "XNet",
+  "description": [
+    "Move items, fluids and energy over one network."
+  ],
+  "icon": "xnet:controller",
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "xnet:controller",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "xnet:netcable_blue",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

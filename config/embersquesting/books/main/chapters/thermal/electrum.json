@@ -1,0 +1,22 @@
+{
+  "title": "Electrum",
+  "description": [
+    "Electrum conducts energy well."
+  ],
+  "icon": "thermal:electrum_ingot",
+  "x": 8,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "thermal:electrum_ingot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:redstone_servo",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "A Touch Of Character",
+  "description": [
+    "Supplementaries adds a bunch of smaller, decorative blocks, perfect for breathing life into your base!"
+  ],
+  "icon": "supplementaries:rope",
+  "x": 2,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "supplementaries:rope",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:lantern",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

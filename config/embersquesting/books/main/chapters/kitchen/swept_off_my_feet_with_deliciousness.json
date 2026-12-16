@@ -1,0 +1,19 @@
+{
+  "title": "Swept Off My Feet... With Deliciousness!",
+  "x": 4,
+  "y": 2,
+  "deps": {
+    "any": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/windswept_delights",
+      "type": "item",
+      "title": "Any #playpack:foods/windswept_delights"
+    }
+  ],
+  "shape": "circle"
+}

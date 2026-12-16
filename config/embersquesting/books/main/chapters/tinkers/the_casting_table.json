@@ -1,0 +1,34 @@
+{
+  "title": "The Casting... Table?",
+  "description": [
+    "Cast parts from molten metal."
+  ],
+  "icon": "tconstruct:seared_table",
+  "x": 4,
+  "y": 2,
+  "deps": {
+    "all": [
+      "tinkers/smeltery_s"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "tconstruct:seared_table",
+      "type": "item"
+    },
+    {
+      "keep": true,
+      "item": "tconstruct:seared_basin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:seared_brick",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

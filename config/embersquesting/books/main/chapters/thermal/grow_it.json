@@ -1,0 +1,24 @@
+{
+  "title": "Grow it",
+  "description": [
+    "Grow crops with machines."
+  ],
+  "icon": "thermal:machine_insolator",
+  "x": 2,
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "thermal:machine_insolator",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:bone_meal",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

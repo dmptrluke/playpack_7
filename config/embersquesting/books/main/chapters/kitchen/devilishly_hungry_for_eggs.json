@@ -1,0 +1,18 @@
+{
+  "title": "Devilishly Hungry (For Eggs)",
+  "y": 4,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/mynethersdelight",
+      "type": "item",
+      "title": "Any #playpack:foods/mynethersdelight"
+    }
+  ],
+  "shape": "circle"
+}

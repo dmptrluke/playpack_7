@@ -1,0 +1,22 @@
+{
+  "title": "Double your ore",
+  "description": [
+    "An enrichment chamber turns one ore into two."
+  ],
+  "icon": "mekanism:enriched_iron",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "mekanism:enriched_iron",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "mekanism:dust_iron",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

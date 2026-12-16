@@ -1,0 +1,22 @@
+{
+  "title": "Mark your spot",
+  "description": [
+    "Waystones let you teleport between places."
+  ],
+  "icon": "waystones:waystone",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "waystones:waystone",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "waystones:warp_scroll",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

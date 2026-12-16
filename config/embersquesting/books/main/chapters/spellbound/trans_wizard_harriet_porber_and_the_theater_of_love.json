@@ -1,0 +1,31 @@
+{
+  "title": "Trans Wizard Harriet Porber And The Theater Of Love",
+  "description": [
+    "Big spell books hold bigger spells!",
+    "",
+    "And NOTHING ELSE."
+  ],
+  "icon": "irons_spellbooks:gold_spell_book",
+  "x": 2.5,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "spellbound/trans_wizard_harriet_porber_and_the_bad_boy_parasaurolophus"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:gold_spell_book",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:experience_bottle",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Visit a Better Ocean Monument",
+  "description": [
+    "Find and enter one."
+  ],
+  "x": 3,
+  "y": 1.5,
+  "tasks": [
+    {
+      "structure": "betteroceanmonuments:ocean_monument",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:prismarine_shard",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

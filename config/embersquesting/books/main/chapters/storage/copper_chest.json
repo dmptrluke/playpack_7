@@ -1,0 +1,23 @@
+{
+  "title": "Copper chest",
+  "description": [
+    "A bigger chest."
+  ],
+  "icon": "ironchests:copper_chest",
+  "y": 1.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "ironchests:copper_chest",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

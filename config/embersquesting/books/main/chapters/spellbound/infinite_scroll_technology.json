@@ -1,0 +1,42 @@
+{
+  "title": "Infinite Scroll Technology",
+  "description": [
+    "The Scroll Forge can be used to create new scrolls. Different items and inks create different categories of scrolls."
+  ],
+  "icon": "irons_spellbooks:scroll_forge",
+  "x": 5.5,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:scroll_forge",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "irons_spellbooks:common_ink",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "irons_spellbooks:uncommon_ink",
+      "count": 10,
+      "type": "item"
+    },
+    {
+      "item": "irons_spellbooks:rare_ink",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "irons_spellbooks:epic_ink",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "irons_spellbooks:legendary_ink",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

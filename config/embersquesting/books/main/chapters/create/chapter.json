@@ -1,0 +1,10 @@
+{
+  "title": "Create",
+  "icon": "create:cogwheel",
+  "order": 1,
+  "scope": "team",
+  "group": "machines",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

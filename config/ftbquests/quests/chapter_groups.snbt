@@ -1,8 +1,0 @@
-{
-	chapter_groups: [
-		{ icon: "create:cogwheel", id: "0B89A3B6AFA2F3C1", title: "Machines" }
-		{ icon: "minecraft:chest", id: "536605143DDD677F", title: "Storage and Travel" }
-		{ icon: "farmersdelight:cooking_pot", id: "51A6556C22AF4FCF", title: "Everyday Life" }
-		{ icon: "minecraft:compass", id: "66439F292D3A0E66", title: "Adventure" }
-	]
-}

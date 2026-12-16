@@ -1,0 +1,22 @@
+{
+  "title": "Doom Scrolling",
+  "description": [
+    "Scrolls are single-use magic, hold onto them until you can put them into a spell book!"
+  ],
+  "icon": "irons_spellbooks:scroll",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:scroll",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "irons_spellbooks:uncommon_ink",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Squeeze it down",
+  "description": [
+    "A compacting drawer stores ingots, blocks and nuggets together."
+  ],
+  "icon": "storagedrawers:compacting_drawers_3",
+  "x": 2,
+  "y": 3,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "storagedrawers:compacting_drawers_3",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "storagedrawers:upgrade_template",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

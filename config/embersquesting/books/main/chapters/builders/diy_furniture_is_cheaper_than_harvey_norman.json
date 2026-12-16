@@ -1,0 +1,27 @@
+{
+  "title": "DIY Furniture Is Cheaper Than Harvey Norman",
+  "description": [
+    "DIY your home's interior with Valhelsia Furniture!"
+  ],
+  "icon": "valhelsia_furniture:oak_chair",
+  "tasks": [
+    {
+      "keep": true,
+      "item": "valhelsia_furniture:oak_chair",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:oak_planks",
+      "count": 32,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:white_carpet",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

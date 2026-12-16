@@ -1,0 +1,33 @@
+{
+  "title": "Tinkering With Tools",
+  "description": [
+    "Now you have parts, you can build a tool!"
+  ],
+  "icon": "tconstruct:tinker_station",
+  "x": 5,
+  "y": 0.5,
+  "deps": {
+    "all": [
+      "tinkers/an_integral_part"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "tconstruct:tinker_station",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:pattern",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "tconstruct:part_chest",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

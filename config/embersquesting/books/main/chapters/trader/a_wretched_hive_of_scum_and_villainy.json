@@ -1,0 +1,22 @@
+{
+  "title": "A Wretched Hive Of Scum And Villainy",
+  "description": [
+    "Trading Posts can be used to trade with all nearby villagers within range at once, no more village rights violating trading halls!"
+  ],
+  "x": 1,
+  "y": 1.5,
+  "tasks": [
+    {
+      "type": "use_on_block",
+      "block": "tradingpost:trading_post"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:emerald",
+      "count": 5,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

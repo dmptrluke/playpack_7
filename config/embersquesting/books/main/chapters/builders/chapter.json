@@ -1,0 +1,10 @@
+{
+  "title": "Builder's Corner",
+  "icon": "valhelsia_furniture:oak_chair",
+  "order": 9,
+  "scope": "team",
+  "group": "everyday_life",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

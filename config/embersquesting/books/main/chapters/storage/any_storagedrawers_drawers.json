@@ -1,0 +1,13 @@
+{
+  "title": "Any #storagedrawers:drawers",
+  "y": 3,
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "storagedrawers:drawers",
+      "type": "item",
+      "title": "Any #storagedrawers:drawers"
+    }
+  ],
+  "shape": "circle"
+}

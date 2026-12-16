@@ -1,0 +1,29 @@
+{
+  "title": "Smeltery -S",
+  "description": [
+    "Melt metal into liquid."
+  ],
+  "icon": "tconstruct:seared_melter",
+  "x": 2,
+  "y": 2,
+  "deps": {
+    "all": [
+      "tinkers/first_smelting_steps"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "tconstruct:seared_melter",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:seared_brick",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

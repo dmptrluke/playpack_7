@@ -1,0 +1,19 @@
+{
+  "title": "Rewritten in Rust-ic",
+  "x": 6,
+  "y": 4,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/rusticdelight",
+      "type": "item",
+      "title": "Any #playpack:foods/rusticdelight"
+    }
+  ],
+  "shape": "circle"
+}

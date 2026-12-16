@@ -1,0 +1,23 @@
+{
+  "groups": {
+    "machines": {
+      "title": "Machines",
+      "icon": "create:cogwheel"
+    },
+    "storage_and_travel": {
+      "title": "Storage and Travel",
+      "icon": "minecraft:chest"
+    },
+    "everyday_life": {
+      "title": "Everyday Life",
+      "icon": "farmersdelight:cooking_pot"
+    },
+    "adventure": {
+      "title": "Adventure",
+      "icon": "minecraft:compass"
+    }
+  },
+  "inventory": {
+    "mode": "icon"
+  }
+}

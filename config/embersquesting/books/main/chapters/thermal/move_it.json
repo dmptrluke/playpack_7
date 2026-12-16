@@ -1,0 +1,24 @@
+{
+  "title": "Move it",
+  "description": [
+    "Ducts carry energy, fluids and more."
+  ],
+  "icon": "thermal:energy_duct",
+  "x": 2,
+  "y": 3,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "thermal:energy_duct",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:fluid_duct",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

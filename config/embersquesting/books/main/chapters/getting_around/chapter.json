@@ -1,0 +1,10 @@
+{
+  "title": "Getting Around",
+  "icon": "waystones:waystone",
+  "order": 6,
+  "scope": "team",
+  "group": "storage_and_travel",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

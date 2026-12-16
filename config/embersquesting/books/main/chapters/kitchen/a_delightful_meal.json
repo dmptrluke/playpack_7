@@ -1,0 +1,28 @@
+{
+  "title": "A Delightful Meal",
+  "description": [
+    "Welcome to Farmer's Delight and it's addons!",
+    "",
+    "Farmer's Delight overhauls vanilla cooking, without removing anything from the base game, by adding more fruits, vegetables, and sources of food to give you unique benefits. You might need to invest in some bowls and a pot for cooking, or maybe a skillet!"
+  ],
+  "icon": "farmersdelight:honey_glazed_ham_block",
+  "x": 3,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "A Delightful Meal"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:cutting_board",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:flint_knife",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

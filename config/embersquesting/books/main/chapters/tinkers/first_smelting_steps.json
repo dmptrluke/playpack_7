@@ -1,0 +1,19 @@
+{
+  "title": "First Smelting Steps",
+  "icon": "tconstruct:grout",
+  "y": 2,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "tconstruct:grout",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:puny_smelting",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

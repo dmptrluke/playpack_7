@@ -1,0 +1,23 @@
+{
+  "title": "Bronze",
+  "description": [
+    "The first alloy rung."
+  ],
+  "icon": "thermal:bronze_ingot",
+  "x": 4,
+  "tasks": [
+    {
+      "keep": true,
+      "item": "thermal:bronze_ingot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:bronze_gear",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

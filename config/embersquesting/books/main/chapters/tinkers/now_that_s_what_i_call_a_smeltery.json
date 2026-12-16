@@ -1,0 +1,27 @@
+{
+  "title": "Now That's What I Call A Smeltery",
+  "icon": "tconstruct:seared_bricks",
+  "x": 6,
+  "y": 2,
+  "deps": {
+    "all": [
+      "tinkers/the_casting_table"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "tconstruct:seared_bricks",
+      "count": 20,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "tconstruct:seared_bricks",
+      "count": 12,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

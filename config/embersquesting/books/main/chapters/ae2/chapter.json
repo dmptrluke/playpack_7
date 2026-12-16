@@ -1,0 +1,10 @@
+{
+  "title": "Applied Energistics 2",
+  "icon": "ae2:controller",
+  "order": 2,
+  "scope": "team",
+  "group": "machines",
+  "defaults": {
+    "progression": "flexible"
+  }
+}

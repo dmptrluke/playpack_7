@@ -1,0 +1,29 @@
+{
+  "title": "Harriet Porber Fan Fic (Not Endorsed By Chuck Tingle)",
+  "description": [
+    "Inscribe spells onto your book."
+  ],
+  "icon": "irons_spellbooks:inscription_table",
+  "x": 2.5,
+  "deps": {
+    "all": [
+      "spellbound/doom_scrolling",
+      "spellbound/trans_wizard_harriet_porber_and_the_bad_boy_parasaurolophus"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "item": "irons_spellbooks:inscription_table",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "irons_spellbooks:common_ink",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Welcome",
+  "icon": "minecraft:crafting_table",
+  "scope": "solo",
+  "defaults": {
+    "progression": "flexible"
+  }
+}
