@@ -1,6 +1,8 @@
 # PlayPack 7
 
-A Minecraft 1.20.1 Forge modpack, available on [Modrinth](https://modrinth.com/modpack/playpack-7).
+A kitchen sink modpack for Minecraft 1.20.1 Forge, available on [Modrinth](https://modrinth.com/modpack/playpack-7).
+
+PlayPack 7 features a broad selection of technology, automation, building and exploration mods, alongside farming, cooking, magic and an unreasonable amount of fishing.
 
 ## Development
 
