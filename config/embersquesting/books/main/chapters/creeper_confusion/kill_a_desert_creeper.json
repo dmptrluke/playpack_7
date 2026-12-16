@@ -1,0 +1,13 @@
+{
+  "title": "Kill A Desert Creeper",
+  "icon": "creeperoverhaul:desert_creeper_spawn_egg",
+  "x": 14,
+  "y": 11,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:desert_creeper",
+      "type": "kill"
+    }
+  ],
+  "lines_out": "never"
+}

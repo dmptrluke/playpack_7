@@ -1,6 +1,6 @@
 {
   "title": "Devilishly Hungry (For Eggs)",
-  "y": 4,
+  "y": 6,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"
@@ -11,7 +11,7 @@
       "keep": true,
       "tag": "playpack:foods/mynethersdelight",
       "type": "item",
-      "title": "Any #playpack:foods/mynethersdelight"
+      "title": "Submit Any Nether's Delights Food Item"
     }
   ],
   "shape": "circle"

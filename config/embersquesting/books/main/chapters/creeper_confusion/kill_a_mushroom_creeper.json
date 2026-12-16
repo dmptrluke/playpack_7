@@ -1,0 +1,12 @@
+{
+  "title": "Kill A Mushroom Creeper",
+  "icon": "creeperoverhaul:mushroom_creeper_spawn_egg",
+  "x": 21,
+  "y": 7,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:mushroom_creeper",
+      "type": "kill"
+    }
+  ]
+}

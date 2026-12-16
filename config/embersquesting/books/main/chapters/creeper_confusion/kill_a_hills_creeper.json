@@ -1,0 +1,13 @@
+{
+  "title": "Kill A Hills Creeper",
+  "icon": "creeperoverhaul:hills_creeper_spawn_egg",
+  "x": 10,
+  "y": 10,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:hills_creeper",
+      "type": "kill"
+    }
+  ],
+  "lines_out": "never"
+}

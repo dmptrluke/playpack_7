@@ -1,0 +1,13 @@
+{
+  "title": "Kill A Cave Creeper",
+  "icon": "creeperoverhaul:cave_creeper_spawn_egg",
+  "x": 19,
+  "y": 9,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:cave_creeper",
+      "type": "kill"
+    }
+  ],
+  "lines_out": "never"
+}

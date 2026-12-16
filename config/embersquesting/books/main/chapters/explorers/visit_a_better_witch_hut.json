@@ -3,8 +3,9 @@
   "description": [
     "Find and enter one."
   ],
+  "icon": "plushie_buddies:plushie_witch",
   "x": 2,
-  "y": 2,
+  "y": 5,
   "tasks": [
     {
       "structure": "betterwitchhuts:witch_hut",

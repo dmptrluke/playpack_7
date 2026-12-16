@@ -1,0 +1,8 @@
+{
+  "title": "Creeper Confusion",
+  "icon": "minecraft:creeper_head",
+  "order": 16,
+  "scope": "team",
+  "group": "adventure",
+  "world": "eqpack:creepers"
+}

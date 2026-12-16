@@ -1,0 +1,13 @@
+{
+  "title": "Kill A Dark Oak Creeper",
+  "icon": "creeperoverhaul:dark_oak_creeper_spawn_egg",
+  "x": 17,
+  "y": 11,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:dark_oak_creeper",
+      "type": "kill"
+    }
+  ],
+  "lines_out": "never"
+}

@@ -3,8 +3,9 @@
   "description": [
     "Find and enter one."
   ],
-  "x": 4,
-  "y": 2,
+  "icon": "plushie_buddies:plushie_blaze",
+  "x": 6,
+  "y": 4,
   "tasks": [
     {
       "structure": "betterfortresses:fortress",

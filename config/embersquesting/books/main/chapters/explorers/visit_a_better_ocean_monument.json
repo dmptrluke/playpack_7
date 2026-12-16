@@ -3,8 +3,9 @@
   "description": [
     "Find and enter one."
   ],
-  "x": 3,
-  "y": 2,
+  "icon": "plushie_buddies:plushie_guardian",
+  "x": 4,
+  "y": 5,
   "tasks": [
     {
       "structure": "betteroceanmonuments:ocean_monument",

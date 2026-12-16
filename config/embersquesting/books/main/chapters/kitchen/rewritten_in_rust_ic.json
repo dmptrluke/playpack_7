@@ -1,7 +1,7 @@
 {
   "title": "Rewritten in Rust-ic",
   "x": 7,
-  "y": 4,
+  "y": 3,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

@@ -1,6 +1,5 @@
 {
   "title": "Waterworld  (1995)",
-  "x": 2,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"
@@ -11,7 +10,7 @@
       "keep": true,
       "tag": "playpack:foods/oceansdelight",
       "type": "item",
-      "title": "Any #playpack:foods/oceansdelight"
+      "title": "Submit Any Ocean's Delight Food Item"
     }
   ],
   "shape": "circle"

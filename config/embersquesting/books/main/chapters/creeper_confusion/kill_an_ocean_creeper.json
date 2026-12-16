@@ -1,0 +1,12 @@
+{
+  "title": "Kill An Ocean Creeper",
+  "icon": "creeperoverhaul:ocean_creeper_spawn_egg",
+  "x": 20,
+  "y": 3,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:ocean_creeper",
+      "type": "kill"
+    }
+  ]
+}

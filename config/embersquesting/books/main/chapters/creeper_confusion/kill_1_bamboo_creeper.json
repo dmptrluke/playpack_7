@@ -1,0 +1,13 @@
+{
+  "title": "Kill A Bamboo Creeper",
+  "icon": "creeperoverhaul:bamboo_creeper_spawn_egg",
+  "x": 18,
+  "y": 4,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:bamboo_creeper",
+      "type": "kill"
+    }
+  ],
+  "lines_out": "never"
+}

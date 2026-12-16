@@ -3,8 +3,8 @@
   "description": [
     "Find and enter one."
   ],
-  "x": 1,
-  "y": 2,
+  "icon": "plushie_buddies:plushie_creeper",
+  "y": 4,
   "tasks": [
     {
       "structure": "betterjungletemples:jungle_temple",

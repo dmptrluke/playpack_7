@@ -1,0 +1,13 @@
+{
+  "title": "Kill A Badlands Creeper",
+  "icon": "creeperoverhaul:badlands_creeper_spawn_egg",
+  "x": 16,
+  "y": 1,
+  "tasks": [
+    {
+      "entity": "creeperoverhaul:badlands_creeper",
+      "type": "kill"
+    }
+  ],
+  "lines_out": "never"
+}
