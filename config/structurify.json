@@ -498,18 +498,6 @@
       "override_global_spacing_and_separation_modifier": true
     },
     {
-      "name": "incendium:greater_structures",
-      "spacing": 37,
-      "separation": 20,
-      "override_global_spacing_and_separation_modifier": true
-    },
-    {
-      "name": "incendium:lesser_structures",
-      "spacing": 22,
-      "separation": 13,
-      "override_global_spacing_and_separation_modifier": true
-    },
-    {
       "name": "irons_spellbooks:mangrove_hut",
       "spacing": 32,
       "separation": 23,

@@ -2,6 +2,9 @@
   "name": "PlayPack 7",
   "version": "0.60.0",
   "description": "More integration tweaks",
+  "paths": {
+    "data_packs": "config/paxi/datapacks"
+  },
   "projects": {
     "yeetus-experimentus": {
         "side": "CLIENT"

@@ -13,8 +13,6 @@ LAYERS = {
     "client-overrides": ("client",),
     "server-overrides": ("server",),
 }
-DIRECTORIES = {"MOD": "mods", "SHADER": "shaderpacks",
-               "RESOURCE_PACK": "resourcepacks", "DATAPACK": "datapacks"}
 
 
 def require(condition, message):
@@ -37,6 +35,12 @@ def add(files, sides, path, digests):
 
 def expected_contents(config, lock):
     files = {"client": {}, "server": {}}
+    directories = {
+        "MOD": "mods",
+        "SHADER": "shaderpacks",
+        "RESOURCE_PACK": "resourcepacks",
+        "DATA_PACK": config.get("paths", {}).get("data_packs", "datapacks"),
+    }
     for project in lock["projects"]:
         require(len(project["files"]) == 1, "Expected one locked file per project")
         file = project["files"][0]
@@ -54,7 +58,7 @@ def expected_contents(config, lock):
             if config.get("export_server_side_projects_to_client") else ("server",),
             "BOTH": ("client", "server"),
         }[side]
-        directory = DIRECTORIES[project["type"]]
+        directory = directories[project["type"]]
         add(files, sides, f"{directory}/{file['file_name']}", file["hashes"])
 
     for layer, sides in LAYERS.items():
