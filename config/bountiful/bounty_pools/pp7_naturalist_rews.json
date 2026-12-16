@@ -93,17 +93,6 @@
       "unitWorth": 120,
       "weightMult": 0.46602
     },
-    "item_atmospheric_snowy_bamboo_sapling": {
-      "type": "item",
-      "content": "atmospheric:snowy_bamboo_sapling",
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 120,
-      "rarity": "UNCOMMON",
-      "weightMult": 0.46602
-    },
     "item_environmental_willow_sapling": {
       "type": "item",
       "content": "environmental:willow_sapling",
@@ -352,9 +341,9 @@
       "rarity": "UNCOMMON",
       "weightMult": 0.45455
     },
-    "item_environmental_cattail_sprout": {
+    "item_environmental_cattail": {
       "type": "item",
-      "content": "environmental:cattail_sprout",
+      "content": "environmental:cattail",
       "amount": {
         "min": 3,
         "max": 10

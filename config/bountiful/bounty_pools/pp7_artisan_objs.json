@@ -139,18 +139,18 @@
       },
       "unitWorth": 8
     },
-    "item_quark_andesite_bricks": {
+    "item_create_cut_andesite_bricks": {
       "type": "item",
-      "content": "quark:andesite_bricks",
+      "content": "create:cut_andesite_bricks",
       "amount": {
         "min": 8,
         "max": 64
       },
       "unitWorth": 10
     },
-    "item_quark_calcite_bricks": {
+    "item_create_cut_calcite_bricks": {
       "type": "item",
-      "content": "quark:calcite_bricks",
+      "content": "create:cut_calcite_bricks",
       "amount": {
         "min": 8,
         "max": 64
@@ -296,16 +296,6 @@
         "max": 64
       },
       "unitWorth": 15,
-      "weightMult": 1.25
-    },
-    "item_quark_rope": {
-      "type": "item",
-      "content": "quark:rope",
-      "amount": {
-        "min": 4,
-        "max": 32
-      },
-      "unitWorth": 45,
       "weightMult": 1.25
     },
     "item_labels_label": {

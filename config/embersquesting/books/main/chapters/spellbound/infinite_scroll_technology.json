@@ -15,26 +15,12 @@
   "rewards": [
     {
       "item": "irons_spellbooks:common_ink",
-      "count": 16,
-      "type": "item"
-    },
-    {
-      "item": "irons_spellbooks:uncommon_ink",
-      "count": 10,
-      "type": "item"
-    },
-    {
-      "item": "irons_spellbooks:rare_ink",
       "count": 8,
       "type": "item"
     },
     {
-      "item": "irons_spellbooks:epic_ink",
+      "item": "irons_spellbooks:uncommon_ink",
       "count": 4,
-      "type": "item"
-    },
-    {
-      "item": "irons_spellbooks:legendary_ink",
       "type": "item"
     }
   ],

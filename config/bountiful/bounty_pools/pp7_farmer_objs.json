@@ -148,15 +148,6 @@
       },
       "unitWorth": 60
     },
-    "item_culturaldelights_ginger": {
-      "type": "item",
-      "content": "culturaldelights:ginger",
-      "amount": {
-        "min": 2,
-        "max": 32
-      },
-      "unitWorth": 35
-    },
     "item_rusticdelight_bell_pepper_green": {
       "type": "item",
       "content": "rusticdelight:bell_pepper_green",

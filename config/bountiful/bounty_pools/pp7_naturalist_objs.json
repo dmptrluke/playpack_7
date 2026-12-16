@@ -85,7 +85,7 @@
       "forbids": [
         {
           "type": "item",
-          "content": "environmental:cattail_sprout"
+          "content": "environmental:cattail"
         }
       ]
     },
