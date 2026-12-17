@@ -98,6 +98,9 @@
   "ignoredRecipeTypes": [
     "cucumber:shaped_tag"
   ],
-  "ignoredRecipes": [],
+  "ignoredRecipes": [
+    "create:crushing/(?:deepslate_|nether_)?(?:coal|copper|diamond|emerald|gold|iron|lapis|zinc)_ore",
+    "tconstruct:smeltery/melting/metal/gold/nether_gold_ore"
+  ],
   "itemsHidingJeiRei": true
 }

@@ -16,4 +16,7 @@ ServerEvents.recipes(event => {
 
     // Keep Central Kitchen's milk and chocolate recipe for hot cocoa.
     event.remove({ id: 'sliceanddice:filling/hot_cocoa_from_fluid' });
+
+    // Remove the competing recipe so cutting boards and placed pies both give Central Kitchen slices.
+    event.remove({ id: 'farmersdelight:cutting/pumpkin_pie' });
 });

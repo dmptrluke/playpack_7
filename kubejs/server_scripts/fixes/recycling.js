@@ -1,11 +1,8 @@
 ServerEvents.recipes(event => {
-    // Infinity Buttons and Woodworks make several buttons from one plank.
-    event.forEachRecipe({ id: /^farmersdelight:salvaging\/.+_furniture$/ }, recipe => {
-        const furniture = JsonIO.toObject(recipe.json).ingredients[0];
-        recipe.merge({ ingredients: [furniture.filter(entry => !entry.item.endsWith('_button'))] });
-    });
+    // Remove cutting board recycling recipes to fix multiple wood duplication issues.
+    event.remove({ type: 'farmersdelight:cutting', output: '#minecraft:planks' });
 
-    // Create's Mechanical Saw makes each of these from a single plank.
+    // Limit Mekanism recycling to the one plank Create spends on each door, trapdoor or fence gate.
     event.forEachRecipe({ id: /^mekanism:sawing\/(door|trapdoor|fence_gate)\// }, recipe => {
         recipe.json.getAsJsonObject('mainOutput').remove('count');
         recipe.json.remove('secondaryOutput');
@@ -13,11 +10,11 @@ ServerEvents.recipes(event => {
         recipe.save();
     });
 
-    // The gold bars in a Scorched Casting Table cost three nuggets.
+    // Cap gold recovery at the three nuggets used to make the Scorched Casting Table.
     event.forEachRecipe({ id: 'tconstruct:smeltery/melting/scorched/casting_table' }, recipe => {
         recipe.merge({ byproducts: [{ tag: 'forge:molten_gold', amount: 30 }] });
     });
 
-    // Thermal unpacks one packed ice into nine ice.
+    // Remove ice washing to stop Create and Thermal turning one ice block into nine.
     event.remove({ id: 'create:splashing/ice' });
 });
