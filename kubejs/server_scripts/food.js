@@ -13,4 +13,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'create:emptying/compat/neapolitan/milk_bottle' });
     event.remove({ id: 'brewinandchewin:filling/create/milk_bottle' });
     event.remove({ id: 'brewinandchewin:emptying/create/milk_bottle' });
+
+    // Keep Central Kitchen's milk and chocolate recipe for hot cocoa.
+    event.remove({ id: 'sliceanddice:filling/hot_cocoa_from_fluid' });
 });
