@@ -78,10 +78,15 @@ def read_sources(pack):
                     dimension = json.loads(raw)
 
                 match = SLICES.fullmatch(path)
-                if not match or match[1] == ORIGINALS:
+                if not match:
                     continue
                 key = match[1]
                 entry = json.loads(mod.read(path))
+                if key == ORIGINALS:
+                    if entry["provider"]["type"] != "blueprint:original":
+                        raise SystemExit(f"Review the Blueprint slice {path} in {name}")
+                    slices[key] = set()
+                    continue
                 if "minecraft:overworld" not in entry["levels"]:
                     continue
                 provider = entry["provider"]
