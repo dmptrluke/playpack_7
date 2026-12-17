@@ -1,0 +1,108 @@
+{
+  "form": "cavern",
+  "match": {
+    "priority": 15,
+    "icons": [
+      "deepslate",
+      "tuff",
+      "dripstone",
+      "_ore",
+      "cobbled"
+    ]
+  },
+  "sky": {
+    "colors": [
+      "#14161C",
+      "#2A2E38",
+      "#1E2129",
+      "#121419",
+      "#08090C"
+    ],
+    "daylit": false,
+    "fog": "#0B0C0F"
+  },
+  "terrain": {
+    "top": "minecraft:stone",
+    "under": "minecraft:stone",
+    "deep": "minecraft:stone",
+    "tip": "minecraft:deepslate",
+    "patches": [
+      "minecraft:andesite",
+      "minecraft:gravel",
+      "minecraft:tuff",
+      "minecraft:cobblestone"
+    ],
+    "ores": [
+      "minecraft:coal_ore",
+      "minecraft:iron_ore",
+      "minecraft:copper_ore",
+      "minecraft:gold_ore",
+      "minecraft:redstone_ore",
+      "minecraft:lapis_ore",
+      "minecraft:diamond_ore",
+      "minecraft:gravel",
+      "minecraft:andesite",
+      "minecraft:granite",
+      "minecraft:diorite"
+    ],
+    "seams": [
+      "minecraft:cobweb"
+    ],
+    "plinth": "minecraft:polished_andesite",
+    "fluid": "minecraft:water",
+    "bed": "minecraft:gravel"
+  },
+  "land": {
+    "relief": 0.8,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:polished_andesite",
+    "marker": "minecraft:cobblestone",
+    "loose": "minecraft:gravel"
+  },
+  "pedestal": {
+    "post": "minecraft:deepslate_tile_wall",
+    "cap": "minecraft:deepslate_tile_slab",
+    "goal": "minecraft:chiseled_stone_bricks",
+    "challenge": "minecraft:raw_iron_block",
+    "pad": "minecraft:lodestone",
+    "glow": "#000000"
+  },
+  "banner": "gray",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:cave"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:spider",
+      "move": "walk",
+      "per": 240,
+      "max": 4
+    },
+    {
+      "type": "minecraft:cave_spider",
+      "max": 5
+    },
+    {
+      "type": "irons_spellbooks:ice_spider"
+    }
+  ],
+  "particles": {
+    "style": "dust",
+    "count": 48,
+    "color": "#D9CFB8"
+  },
+  "sounds": {
+    "rare": "minecraft:ambient.cave",
+    "common": "minecraft:block.pointed_dripstone.drip_water",
+    "odds": 6
+  },
+  "name": "Spiders"
+}

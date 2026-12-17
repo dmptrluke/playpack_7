@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Chilled",
+  "icon": "windswept:chilled_spawn_egg",
+  "x": 21.5,
+  "y": 2.75,
+  "tasks": [
+    {
+      "entity": "windswept:chilled",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "zombies"
+  ]
+}

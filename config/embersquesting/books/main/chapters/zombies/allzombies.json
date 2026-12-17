@@ -1,0 +1,31 @@
+{
+  "title": "Killed All The Zombies",
+  "icon": "minecraft:zombie_head",
+  "x": 19.25,
+  "y": -7.5,
+  "tasks": [
+    {
+      "when": [
+        {
+          "tag": "zombies",
+          "count": 6,
+          "type": "quest_tag"
+        }
+      ],
+      "type": "condition",
+      "title": "Kill Every Zombie",
+      "icon": "minecraft:zombie_head"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:zombie_head",
+      "type": "item"
+    },
+    {
+      "item": "plushie_buddies:plushie_zombie",
+      "type": "item"
+    }
+  ],
+  "invisible_until_complete": true
+}

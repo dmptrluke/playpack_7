@@ -1,0 +1,7 @@
+{
+  "title": "Skeleton Smashing",
+  "icon": "minecraft:skeleton_skull",
+  "order": 2,
+  "group": "mob_murders",
+  "world": "eqpack:skeletons"
+}

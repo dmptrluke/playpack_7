@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Wither Skeletons",
+  "icon": "minecraft:wither_skeleton_spawn_egg",
+  "x": 21.5,
+  "y": 6.5,
+  "tasks": [
+    {
+      "entity": "minecraft:wither_skeleton",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "skeletons"
+  ]
+}

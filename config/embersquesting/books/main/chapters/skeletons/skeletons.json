@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Skeletons",
+  "icon": "minecraft:skeleton_spawn_egg",
+  "x": 17.5,
+  "y": 3,
+  "tasks": [
+    {
+      "entity": "irons_spellbooks:dead_king_corpse",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "skeletons"
+  ]
+}

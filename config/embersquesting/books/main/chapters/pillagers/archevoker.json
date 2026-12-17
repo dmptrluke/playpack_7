@@ -1,0 +1,15 @@
+{
+  "title": "Kill an Archevoker",
+  "icon": "irons_spellbooks:archevoker_spawn_egg",
+  "x": 12,
+  "y": 4.5,
+  "tasks": [
+    {
+      "entity": "irons_spellbooks:archevoker",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "pillagers"
+  ]
+}

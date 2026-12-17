@@ -4,8 +4,8 @@
     "Find and enter one."
   ],
   "icon": "plushie_buddies:plushie_enderdragon",
-  "x": 2,
-  "y": -1,
+  "x": 1,
+  "y": -2,
   "tasks": [
     {
       "structure": "betterstrongholds:stronghold",

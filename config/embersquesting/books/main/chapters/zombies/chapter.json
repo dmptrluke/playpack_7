@@ -1,0 +1,8 @@
+{
+  "title": "Zombie Zeroing",
+  "icon": "minecraft:zombie_head",
+  "order": 4,
+  "scope": "team",
+  "group": "mob_murders",
+  "world": "eqpack:zombies"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Killed Every Skeleton",
+  "icon": "minecraft:skeleton_skull",
+  "x": 18,
+  "y": -11.75,
+  "tasks": [
+    {
+      "when": [
+        {
+          "tag": "skeletons",
+          "count": 5,
+          "type": "quest_tag"
+        }
+      ],
+      "type": "condition",
+      "title": "Kill Every Skeleton"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:skeleton_skull",
+      "type": "item"
+    },
+    {
+      "item": "plushie_buddies:plushie_skeleton",
+      "type": "item"
+    }
+  ],
+  "invisible_until_complete": true
+}

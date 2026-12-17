@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Zombies",
+  "icon": "minecraft:zombie_spawn_egg",
+  "x": 18.5,
+  "y": 4.5,
+  "tasks": [
+    {
+      "entity": "minecraft:zombie",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "zombies"
+  ]
+}

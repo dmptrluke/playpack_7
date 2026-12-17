@@ -1,0 +1,16 @@
+{
+  "title": "Kill x10 Spiders",
+  "icon": "minecraft:spider_spawn_egg",
+  "x": 23.25,
+  "y": 2.25,
+  "tasks": [
+    {
+      "entity": "minecraft:spider",
+      "count": 10,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "spiders"
+  ]
+}

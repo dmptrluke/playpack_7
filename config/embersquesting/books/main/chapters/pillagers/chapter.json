@@ -1,0 +1,8 @@
+{
+  "title": "Pillager Plundering",
+  "icon": "plushie_buddies:plushie_ravanger",
+  "order": 1,
+  "scope": "team",
+  "group": "mob_murders",
+  "world": "eqpack:pillagers2"
+}

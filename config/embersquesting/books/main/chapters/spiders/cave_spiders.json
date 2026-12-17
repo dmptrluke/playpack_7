@@ -1,0 +1,16 @@
+{
+  "title": "Kill x10 Cave Spiders",
+  "icon": "minecraft:cave_spider_spawn_egg",
+  "x": 15,
+  "y": 2.75,
+  "tasks": [
+    {
+      "entity": "minecraft:cave_spider",
+      "count": 10,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "spiders"
+  ]
+}

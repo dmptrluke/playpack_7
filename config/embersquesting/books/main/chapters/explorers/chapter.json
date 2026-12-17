@@ -1,7 +1,7 @@
 {
   "title": "Explorer's Log",
   "icon": "minecraft:compass",
-  "order": 5,
+  "order": 11,
   "scope": "team",
   "group": "adventure",
   "defaults": {

@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Forgotten",
+  "icon": "quark:forgotten_spawn_egg",
+  "x": 14.25,
+  "y": 0.25,
+  "tasks": [
+    {
+      "entity": "quark:forgotten",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "skeletons"
+  ]
+}

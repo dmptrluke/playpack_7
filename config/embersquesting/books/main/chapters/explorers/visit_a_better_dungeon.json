@@ -4,7 +4,7 @@
     "Find and enter one."
   ],
   "icon": "plushie_buddies:plushie_skeleton",
-  "y": 1,
+  "x": -1,
   "tasks": [
     {
       "structure": "betterdungeons:small_dungeon",

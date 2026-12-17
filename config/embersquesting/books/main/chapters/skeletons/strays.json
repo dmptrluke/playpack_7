@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Strays",
+  "icon": "minecraft:stray_spawn_egg",
+  "x": 22.75,
+  "y": 0.25,
+  "tasks": [
+    {
+      "entity": "minecraft:stray",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "skeletons"
+  ]
+}

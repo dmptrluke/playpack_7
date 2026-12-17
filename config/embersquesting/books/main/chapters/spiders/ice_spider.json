@@ -1,0 +1,19 @@
+{
+  "title": "Kill an Ice Spider",
+  "description": [
+    "Ice Spiders are only available from an Iron's Spells Infested Ruin",
+    "You can get there by crafting a Furled Map!"
+  ],
+  "icon": "irons_spellbooks:ice_spider_spawn_egg",
+  "x": 19.25,
+  "y": 7.5,
+  "tasks": [
+    {
+      "entity": "irons_spellbooks:ice_spider",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "spiders"
+  ]
+}

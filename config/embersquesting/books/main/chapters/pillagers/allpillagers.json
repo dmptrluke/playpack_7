@@ -1,0 +1,20 @@
+{
+  "title": "Killed All Pillagers",
+  "icon": "minecraft:player_head",
+  "x": 16.25,
+  "y": -7.25,
+  "tasks": [
+    {
+      "when": [
+        {
+          "tag": "pillagers",
+          "count": 6,
+          "type": "quest_tag"
+        }
+      ],
+      "type": "condition",
+      "title": "Killed Every Pillager"
+    }
+  ],
+  "invisible_until_complete": true
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Kill x3 Vindicators",
+  "icon": "minecraft:vindicator_spawn_egg",
+  "x": 11.75,
+  "y": 11,
+  "tasks": [
+    {
+      "entity": "minecraft:vindicator",
+      "count": 3,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "pillagers"
+  ]
+}

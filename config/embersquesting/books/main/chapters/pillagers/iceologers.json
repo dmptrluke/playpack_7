@@ -1,0 +1,16 @@
+{
+  "title": "Kill x2 Iceologers",
+  "icon": "savage_and_ravage:iceologer_spawn_egg",
+  "x": 19.25,
+  "y": 6,
+  "tasks": [
+    {
+      "entity": "friendsandfoes:iceologer",
+      "count": 2,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "pillagers"
+  ]
+}

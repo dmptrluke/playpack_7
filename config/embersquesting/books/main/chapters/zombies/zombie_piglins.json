@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Zombie Piglins",
+  "icon": "minecraft:zombified_piglin_spawn_egg",
+  "x": 15.75,
+  "y": 7,
+  "tasks": [
+    {
+      "entity": "minecraft:zombified_piglin",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "zombies"
+  ]
+}

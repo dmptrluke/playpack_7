@@ -4,7 +4,8 @@
     "Find and enter one."
   ],
   "icon": "plushie_buddies:plushie_creeper",
-  "y": 4,
+  "x": -1,
+  "y": 3,
   "tasks": [
     {
       "structure": "betterjungletemples:jungle_temple",

@@ -1,0 +1,8 @@
+{
+  "title": "Spider Squishing",
+  "icon": "tconstruct:spider_head",
+  "order": 3,
+  "scope": "team",
+  "group": "mob_murders",
+  "world": "eqpack:spiders"
+}

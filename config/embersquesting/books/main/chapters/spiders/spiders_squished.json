@@ -1,0 +1,38 @@
+{
+  "title": "Killed Every Spider",
+  "icon": "tconstruct:spider_head",
+  "x": 19.25,
+  "y": -8.5,
+  "tasks": [
+    {
+      "when": [
+        {
+          "tag": "spiders",
+          "count": 3,
+          "type": "quest_tag"
+        }
+      ],
+      "type": "condition",
+      "title": "Kill Every Spider!"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_spider",
+      "type": "item"
+    },
+    {
+      "item": "plushie_buddies:plushie_cave_spider",
+      "type": "item"
+    },
+    {
+      "item": "tconstruct:cave_spider_head",
+      "type": "item"
+    },
+    {
+      "item": "tconstruct:spider_head",
+      "type": "item"
+    }
+  ],
+  "invisible_until_complete": true
+}

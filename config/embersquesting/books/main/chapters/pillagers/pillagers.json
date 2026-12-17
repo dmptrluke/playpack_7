@@ -1,0 +1,19 @@
+{
+  "title": "Kill x5 Pillagers",
+  "icon": "minecraft:pillager_spawn_egg",
+  "x": 15.25,
+  "y": 7.75,
+  "aliases": [
+    "pillagers/quest"
+  ],
+  "tasks": [
+    {
+      "entity": "minecraft:pillager",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "pillagers"
+  ]
+}

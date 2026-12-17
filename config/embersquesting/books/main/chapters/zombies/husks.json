@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Husks",
+  "icon": "minecraft:husk_spawn_egg",
+  "x": 16.5,
+  "y": 2.5,
+  "tasks": [
+    {
+      "entity": "minecraft:husk",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "zombies"
+  ]
+}

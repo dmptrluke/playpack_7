@@ -1,0 +1,16 @@
+{
+  "title": "Kill x5 Drowned",
+  "icon": "minecraft:drowned_spawn_egg",
+  "x": 18.25,
+  "y": 8.5,
+  "tasks": [
+    {
+      "entity": "minecraft:drowned",
+      "count": 5,
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "zombies"
+  ]
+}

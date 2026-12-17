@@ -1,7 +1,7 @@
 {
   "title": "Tinkers' Construct",
   "icon": "tconstruct:tinker_station",
-  "order": 7,
+  "order": 13,
   "scope": "team",
   "group": "adventure",
   "defaults": {

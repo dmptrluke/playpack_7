@@ -1,0 +1,15 @@
+{
+  "title": "Kill x5 Skeleton Villager",
+  "icon": "savage_and_ravage:skeleton_villager_spawn_egg",
+  "x": 15,
+  "y": 7.5,
+  "tasks": [
+    {
+      "entity": "savage_and_ravage:skeleton_villager",
+      "type": "kill"
+    }
+  ],
+  "tags": [
+    "skeletons"
+  ]
+}

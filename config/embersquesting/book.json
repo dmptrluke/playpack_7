@@ -4,13 +4,20 @@
     "mode": "icon"
   },
   "groups": {
+    "mob_murders": {
+      "title": "Mob Murders",
+      "icon": "minecraft:textures/item/netherite_sword.png",
+      "order": 3
+    },
     "everyday_life": {
       "title": "Everyday Life",
-      "icon": "farmersdelight:cooking_pot"
+      "icon": "farmersdelight:cooking_pot",
+      "order": 1
     },
     "adventure": {
       "title": "Adventure",
-      "icon": "minecraft:compass"
+      "icon": "minecraft:compass",
+      "order": 2
     }
   }
 }
