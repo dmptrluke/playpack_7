@@ -7,5 +7,5 @@
   "defaults": {
     "progression": "flexible"
   },
-  "world": "eqpack:exploration"
+  "world": "eqpack:explorers"
 }
