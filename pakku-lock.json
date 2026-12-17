@@ -5386,48 +5386,6 @@
             ]
         },
         {
-            "pakku_id": "xMMkDXqwkRIsZGxT",
-            "pakku_links": [
-                "CFJrO3glrz5vCNLh"
-            ],
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "industrial-foregoing"
-            },
-            "name": {
-                "modrinth": "Industrial Foregoing"
-            },
-            "id": {
-                "modrinth": "lWxpUd04"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "industrial-foregoing-1.20.1-3.5.28.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/lWxpUd04/versions/5AvbNHYU/industrial-foregoing-1.20.1-3.5.28.jar",
-                    "id": "5AvbNHYU",
-                    "parent_id": "lWxpUd04",
-                    "hashes": {
-                        "sha512": "68a976d736356cd07c6a6a9f413fff86cb6e4be6f12d9da552b5b7cd43929d94f86d371c526596196b1b134a9de97a4c2c6594f33052018695345e4f77d44769",
-                        "sha1": "8d52593b26fe960aa1e1cfeeeb996b7f6d362099"
-                    },
-                    "required_dependencies": [
-                        "1Ro7m06l"
-                    ],
-                    "size": 4625957,
-                    "date_published": "2026-11-17T11:32:08.761350Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "DmDYUBnlQnqcpx9B",
             "pakku_links": [
                 "EQxyecg4mEceQ35p"
@@ -9613,43 +9571,6 @@
                     ],
                     "size": 23870231,
                     "date_published": "2026-09-22T01:08:58.297772Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "CFJrO3glrz5vCNLh",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "titanium"
-            },
-            "name": {
-                "modrinth": "Titanium"
-            },
-            "id": {
-                "modrinth": "1Ro7m06l"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "titanium-1.20.1-3.8.37.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/1Ro7m06l/versions/Hiz07O4L/titanium-1.20.1-3.8.37.jar",
-                    "id": "Hiz07O4L",
-                    "parent_id": "1Ro7m06l",
-                    "hashes": {
-                        "sha512": "57e575c0ec506f3715bee91d134004813a3a18349b1628ff9644079d4917ff40d39a3f92e19ccf5e6ee1b1f92a6368536375ba773d86f0e562d409308c53401f",
-                        "sha1": "eaf9d82e05d42c507b60e68e6d4622b5afeef392"
-                    },
-                    "required_dependencies": [],
-                    "size": 622121,
-                    "date_published": "2026-11-04T21:49:06.181876Z"
                 }
             ]
         },

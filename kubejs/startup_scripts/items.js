@@ -16,3 +16,7 @@ ItemEvents.modification(event => {
         item.rarity = 'common';
     });
 });
+
+StartupEvents.modifyCreativeTab('minecraft:spawn_eggs', event => {
+    event.remove('guardvillagers:illusioner_spawn_egg');
+});
