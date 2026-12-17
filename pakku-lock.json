@@ -10461,6 +10461,43 @@
             ]
         },
         {
+            "pakku_id": "OesLfCp6Qq50pLNc",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "yungs-better-caves"
+            },
+            "name": {
+                "modrinth": "YUNG's Better Caves"
+            },
+            "id": {
+                "modrinth": "Dfu00ggU"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "YUNGs-Better-Caves-Forge-1.20.1-2.0.10.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Dfu00ggU/versions/mFvKFFao/YUNGs-Better-Caves-Forge-1.20.1-2.0.10.jar",
+                    "id": "mFvKFFao",
+                    "parent_id": "Dfu00ggU",
+                    "hashes": {
+                        "sha512": "858a109cadf6cd3e6099b484ac6ef3975cd4654752d51f679973a97ac9c4cd53c8110bc77a3e898392314f5b00339f23fc9fb2884510c483527f2b7a08441378",
+                        "sha1": "89fea1b0b6ecfb63ed74106136e54fc4c9914bbd"
+                    },
+                    "required_dependencies": [],
+                    "size": 1044492,
+                    "date_published": "2026-12-12T13:24:02.859941Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "iwo0U5fkTDCCXkaM",
             "type": "MOD",
             "side": "SERVER",

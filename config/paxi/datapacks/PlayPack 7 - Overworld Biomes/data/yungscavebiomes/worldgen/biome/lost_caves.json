@@ -125,7 +125,7 @@
         "maxCount": 4
       },
       {
-        "type": "minecraft:creeper",
+        "type": "creeperoverhaul:desert_creeper",
         "weight": 100,
         "minCount": 4,
         "maxCount": 4

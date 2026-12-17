@@ -18,7 +18,10 @@ from zipfile import ZipFile
 RULES = Path(__file__).with_suffix(".csv")
 CAVE_RULES = RULES.with_name("cave-biomes.csv")
 CAVE_SHA256 = "b799668cbbc0903e885f5b638119d0221186e5dbfe812eaf391f86ab8a97bd42"
-YUNG_CAVES = ("yungscavebiomes:lost_caves", "yungscavebiomes:frosted_caves")
+CAVE_CREEPERS = {
+    "yungscavebiomes:lost_caves": "creeperoverhaul:desert_creeper",
+    "yungscavebiomes:frosted_caves": "creeperoverhaul:snowy_creeper",
+}
 PACKS = RULES.resolve().parents[1] / "config/paxi/datapacks"
 DATA = PACKS / "PlayPack 7 - Overworld Biomes/data"
 DIMENSION = "minecraft/dimension/overworld.json"
@@ -31,7 +34,7 @@ ORIGINALS = "blueprint/blueprint/modded_biome_slices/originals.json"
 
 
 def cave_definitions(mod):
-    for biome in YUNG_CAVES:
+    for biome, creeper in CAVE_CREEPERS.items():
         namespace, name = biome.split(":")
         path = f"{namespace}/worldgen/biome/{name}.json"
         text = mod.read("data/" + path).decode("utf-8")
@@ -39,6 +42,9 @@ def cave_definitions(mod):
         # Match Terralith's feature order. Appending this ore at the end can create a cycle.
         ores = definition["features"][6]
         ores.insert(ores.index("minecraft:ore_diamond") + 1, "minecraft:ore_diamond_medium")
+        monsters = definition["spawners"]["monster"]
+        vanilla, = (spawn for spawn in monsters if spawn["type"] == "minecraft:creeper")
+        vanilla["type"] = creeper
         yield path, definition
 
 
@@ -47,8 +53,9 @@ def read_sources(pack):
     slices = {}
     caves = {}
     required = {
-        "com/dmptr/caveloader/CaveDependencyLocator.class",
+        "com/dmptr/earlyloader/CaveDependencyLocator.class",
         "com/dmptr/playpatches/mixin/CaveModulesMixin.class",
+        "com/dmptr/playpatches/mixin/CaveCreeperSpawnsMixin.class",
     }
     for name in pack.namelist():
         if not name.startswith("mods/") or not name.endswith(".jar"):
@@ -61,7 +68,7 @@ def read_sources(pack):
             required.difference_update(names)
             if "data/yungscavebiomes/worldgen/biome/lost_caves.json" in names:
                 if caves or hashlib.sha256(data).hexdigest() != CAVE_SHA256:
-                    raise SystemExit(f"Review the cave loader and biome definitions in {name}")
+                    raise SystemExit(f"Review the early loader and biome definitions in {name}")
                 caves.update(cave_definitions(mod))
             for path in names:
                 if path == "data/" + DIMENSION:
@@ -179,10 +186,10 @@ def generate(pack, output):
     regional = set().union(*slices.values())
     source = dimension["generator"]["biome_source"]
     surface = apply_rules(source["biomes"], regional, RULES)
-    source["biomes"] = apply_rules(surface, {"quark:glimmering_weald", *YUNG_CAVES}, CAVE_RULES)
+    source["biomes"] = apply_rules(surface, {"quark:glimmering_weald", *CAVE_CREEPERS}, CAVE_RULES)
 
     caves["terralith/tags/worldgen/biome/has_structure/mining_outpost.json"] = {
-        "replace": False, "values": YUNG_CAVES,
+        "replace": False, "values": list(CAVE_CREEPERS),
     }
     for path, definition in caves.items():
         target = output / path
