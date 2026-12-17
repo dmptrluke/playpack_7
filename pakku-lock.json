@@ -1492,6 +1492,49 @@
             ]
         },
         {
+            "pakku_id": "HmSlMf6Sy0BLWrCe",
+            "pakku_links": [
+                "BodziqRZSHp82dki"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "ct-overhaul-village"
+            },
+            "name": {
+                "modrinth": "ChoiceTheorem's Overhauled Village"
+            },
+            "id": {
+                "modrinth": "fgmhI8kH"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "[forge]ctov-3.4.14.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar",
+                    "id": "o7mg6MeV",
+                    "parent_id": "fgmhI8kH",
+                    "hashes": {
+                        "sha1": "8fa73fd4c5ae58636e159e54321651adf555ac44",
+                        "sha512": "66c5846c0065afb1bad3001bccaa32f58cb8e608c3914d6611a20e30fd145dd0487a6255ee410b72cfee6f28f06c19dda4216459b230ded693c2772b2576b28e"
+                    },
+                    "required_dependencies": [
+                        "XaDC71GB"
+                    ],
+                    "size": 6772753,
+                    "date_published": "2025-04-24T15:43:36.783039Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "aqUGhKiCppv81zXI",
             "type": "MOD",
             "side": "BOTH",
@@ -6127,6 +6170,44 @@
                     "required_dependencies": [],
                     "size": 48592,
                     "date_published": "2024-07-08T11:33:40.743731Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "BodziqRZSHp82dki",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "lithostitched"
+            },
+            "name": {
+                "modrinth": "Lithostitched"
+            },
+            "id": {
+                "modrinth": "XaDC71GB"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "lithostitched-forge-1.20.1-1.4.12.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar",
+                    "id": "Uqt1Zm1l",
+                    "parent_id": "XaDC71GB",
+                    "hashes": {
+                        "sha1": "c8a23f9c1975f11a8d10110aa862251a6043db78",
+                        "sha512": "bb96c8518cf0ccfa1210fee4f01ff38cbee09c3b7f82df330cef8fe4d2c8cfca19a1c7d36136fdd3f23804cb814317de99f907cd5880a8bf1229397e0b2ffc25"
+                    },
+                    "required_dependencies": [],
+                    "size": 480788,
+                    "date_published": "2026-11-07T04:25:06.965118Z"
                 }
             ]
         },
