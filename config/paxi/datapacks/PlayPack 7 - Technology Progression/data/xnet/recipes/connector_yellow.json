@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DCD",
+    " K ",
+    "DRD"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:dyes/yellow"
+    },
+    "C": {
+      "tag": "forge:chests"
+    },
+    "K": {
+      "item": "thermal:rf_coil"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "xnet:connector_yellow"
+  }
+}

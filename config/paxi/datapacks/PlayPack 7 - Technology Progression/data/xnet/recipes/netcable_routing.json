@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SDS",
+    "RNR",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "D": {
+      "tag": "forge:dyes/black"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "N": {
+      "tag": "forge:nuggets/signalum"
+    }
+  },
+  "result": {
+    "item": "xnet:netcable_routing",
+    "count": 32
+  }
+}

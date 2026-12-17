@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "NCN",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "N": {
+      "tag": "forge:nuggets/signalum"
+    },
+    "C": {
+      "tag": "xnet:connectors"
+    }
+  },
+  "result": {
+    "item": "xnet:connector_routing"
+  }
+}
