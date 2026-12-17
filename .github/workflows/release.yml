@@ -111,7 +111,13 @@ jobs:
           shopt -s nullglob
           packs=(build/modrinth/*.mrpack)
           [[ ${#packs[@]} -eq 1 ]] || { echo "Expected exactly one .mrpack"; exit 1; }
-          python3 scripts/validate-pack.py "${packs[0]}"
+          options=()
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            previous=$(git describe --abbrev=0 --match 'v*' HEAD^)
+            git show "$previous:pakku-lock.json" > "$RUNNER_TEMP/previous-lock.json"
+            options=(--previous-lock "$RUNNER_TEMP/previous-lock.json")
+          fi
+          python3 scripts/validate-pack.py "${packs[0]}" "${options[@]}"
 
       - uses: actions/upload-artifact@v6
         with:

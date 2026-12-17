@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Check the effective client and server contents of the Pakku Modrinth export."""
 
+import argparse
 import hashlib
 import json
-import sys
+import subprocess
 from pathlib import Path, PurePosixPath
+from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
 
@@ -79,7 +81,28 @@ def expected_contents(config, lock):
     return files
 
 
-def actual_contents(archive, config, lock):
+def check_downloads(files, previous):
+    known = {(file["url"], file["hashes"]["sha1"])
+             for project in previous["projects"] for file in project["files"]}
+    for file in files:
+        for url in file["downloads"]:
+            # Pakku URL-encodes the literal filenames in the lockfile.
+            if (unquote(url), file["hashes"]["sha1"]) in known:
+                continue
+            print(f"Checking download for {file['path']}", flush=True)
+            data = subprocess.check_output([
+                "curl", "--globoff", "--fail", "--silent", "--show-error", "--location",
+                "--proto", "=https", "--retry", "2", "--max-time", "90",
+                "--user-agent", "PlayPack7/release-check", "--", url,
+            ])
+            require(len(data) == file["fileSize"], f"Download size mismatch: {url}")
+            actual = hashes(data)
+            for algorithm in ("sha1", "sha512"):
+                require(actual[algorithm] == file["hashes"][algorithm],
+                        f"Download {algorithm} mismatch: {url}")
+
+
+def actual_contents(archive, config, lock, previous=None):
     files = {"client": {}, "server": {}}
     with ZipFile(archive) as pack:
         require(pack.testzip() is None, "Corrupt ZIP archive")
@@ -98,9 +121,15 @@ def actual_contents(archive, config, lock):
             require(all(env.get(side, "required") in {"required", "unsupported"}
                         for side in files), f"Unexpected optional file: {file['path']}")
             require(file["downloads"], f"No download URL: {file['path']}")
+            for url in file["downloads"]:
+                filename = urlsplit(url).path.rsplit("/", 1)[-1]
+                require(unquote(filename) == PurePosixPath(file["path"]).name,
+                        f"Download filename mismatch for {file['path']}: {url}")
             add(files, [side for side in files
                         if env.get(side, "required") == "required"],
                 file["path"], file["hashes"])
+        if previous is not None:
+            check_downloads(manifest["files"], previous)
         for name in names:
             if name == "modrinth.index.json":
                 continue
@@ -111,10 +140,16 @@ def actual_contents(archive, config, lock):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("archive", type=Path)
+    parser.add_argument("--previous-lock", type=Path,
+                        help="Fetch and verify new or changed downloads since this lockfile")
+    args = parser.parse_args()
+    previous = json.loads(args.previous_lock.read_text()) if args.previous_lock else None
     config = json.loads(Path("pakku.json").read_text())
     lock = json.loads(Path("pakku-lock.json").read_text())
     expected = expected_contents(config, lock)
-    actual = actual_contents(sys.argv[1], config, lock)
+    actual = actual_contents(args.archive, config, lock, previous)
     errors = []
     for side in expected:
         want, got = expected[side], actual[side]
