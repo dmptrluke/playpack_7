@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the pack's surface biome ranges to Terralith from a Pakku server ZIP."""
+"""Apply the pack's Overworld biome ranges to Terralith from a Pakku server ZIP."""
 
 import argparse
 import csv
@@ -16,24 +16,54 @@ from zipfile import ZipFile
 
 
 RULES = Path(__file__).with_suffix(".csv")
+CAVE_RULES = RULES.with_name("cave-biomes.csv")
+CAVE_SHA256 = "b799668cbbc0903e885f5b638119d0221186e5dbfe812eaf391f86ab8a97bd42"
+YUNG_CAVES = ("yungscavebiomes:lost_caves", "yungscavebiomes:frosted_caves")
 PACKS = RULES.resolve().parents[1] / "config/paxi/datapacks"
 DATA = PACKS / "PlayPack 7 - Overworld Biomes/data"
 DIMENSION = "minecraft/dimension/overworld.json"
 # The climate boundaries in the CSV were drawn against Terralith 2.5.4.
 TERRALITH_SHA256 = "fe3b1c69549857d2fb02f2c7fc722c620c0725340744d97fa9aae6b2bf707fb9"
 AXES = ("temperature", "humidity", "continentalness", "erosion", "weirdness")
+CAVE_AXES = ("depth", "temperature", "humidity", "erosion", "continentalness", "weirdness")
 SLICES = re.compile(r"data/([a-z0-9_.-]+/blueprint/modded_biome_slices/[a-z0-9_./-]+\.json)")
 ORIGINALS = "blueprint/blueprint/modded_biome_slices/originals.json"
+
+
+def cave_definitions(mod):
+    for biome in YUNG_CAVES:
+        namespace, name = biome.split(":")
+        path = f"{namespace}/worldgen/biome/{name}.json"
+        text = mod.read("data/" + path).decode("utf-8")
+        definition = json.loads(re.sub(r"(?m)^ *//.*$", "", text))
+        # Match Terralith's feature order. Appending this ore at the end can create a cycle.
+        ores = definition["features"][6]
+        ores.insert(ores.index("minecraft:ore_diamond") + 1, "minecraft:ore_diamond_medium")
+        yield path, definition
 
 
 def read_sources(pack):
     dimension = None
     slices = {}
+    caves = {}
+    required = {
+        "com/dmptr/caveloader/CaveDependencyLocator.class",
+        "com/dmptr/playpatches/mixin/CaveModulesMixin.class",
+    }
     for name in pack.namelist():
         if not name.startswith("mods/") or not name.endswith(".jar"):
             continue
-        with ZipFile(BytesIO(pack.read(name))) as mod:
-            for path in mod.namelist():
+        data = pack.read(name)
+        with ZipFile(BytesIO(data)) as mod:
+            names = mod.namelist()
+            if "terrablender/api/Regions.class" in names:
+                raise SystemExit(f"TerraBlender conflicts with direct Overworld placement in {name}")
+            required.difference_update(names)
+            if "data/yungscavebiomes/worldgen/biome/lost_caves.json" in names:
+                if caves or hashlib.sha256(data).hexdigest() != CAVE_SHA256:
+                    raise SystemExit(f"Review the cave loader and biome definitions in {name}")
+                caves.update(cave_definitions(mod))
+            for path in names:
                 if path == "data/" + DIMENSION:
                     raw = mod.read(path)
                     if dimension is not None or hashlib.sha256(raw).hexdigest() != TERRALITH_SHA256:
@@ -60,7 +90,11 @@ def read_sources(pack):
 
     if dimension is None:
         raise SystemExit("Missing Terralith Overworld dimension in the server ZIP")
-    return dimension, slices
+    if not caves:
+        raise SystemExit("Missing YUNG's Cave Biomes in the server ZIP")
+    if required:
+        raise SystemExit(f"Missing PlayPatches cave support in the server ZIP: {sorted(required)}")
+    return dimension, slices, caves
 
 
 def split(row, biome, ranges):
@@ -83,25 +117,29 @@ def split(row, biome, ranges):
 
 
 def volume(row):
-    return math.prod(row["parameters"][a][1] - row["parameters"][a][0] for a in AXES)
+    return math.prod(row["parameters"][a][1] - row["parameters"][a][0] for a in CAVE_AXES)
 
 
-def apply_rules(rows, regional):
+def apply_rules(rows, targets, rules_file):
+    surface = rules_file == RULES
+    axes = AXES if surface else CAVE_AXES
     original = {row["biome"] for row in rows}
-    with RULES.open(encoding="utf-8", newline="") as stream:
+    with rules_file.open(encoding="utf-8", newline="") as stream:
         rules = csv.DictReader(stream)
-        if rules.fieldnames != ["biome", "hosts", *AXES, "intent"]:
-            raise SystemExit(f"Unexpected columns in {RULES.name}")
+        if rules.fieldnames != ["biome", "hosts", *axes, "intent"]:
+            raise SystemExit(f"Unexpected columns in {rules_file.name}")
         for line, rule in enumerate(rules, 2):
-            where = f"{RULES.name}:{line}"
+            where = f"{rules_file.name}:{line}"
             if None in rule or None in rule.values():
                 raise SystemExit(f"{where} wrong number of columns")
             hosts = set(rule["hosts"].split())
             biome = rule["biome"]
-            if not hosts or not hosts <= original or biome not in regional or biome in original:
-                raise SystemExit(f"{where} invalid hosts or regional biome for {biome}")
+            if not hosts or not hosts <= original or biome not in targets or biome in original:
+                raise SystemExit(f"{where} invalid hosts or biome for {biome}")
+            if not surface and hosts != {"terralith:cave/deep_caves"}:
+                raise SystemExit(f"{where} expected Deep Caves as the only host")
             ranges = {}
-            for axis in AXES:
+            for axis in axes:
                 if rule[axis]:
                     try:
                         lo, hi = map(float, rule[axis].split(".."))
@@ -115,7 +153,7 @@ def apply_rules(rows, regional):
             unused = hosts.copy()
             updated = []
             for row in rows:
-                if row["biome"] not in hosts or row["parameters"]["depth"] != [-0.005, 0]:
+                if row["biome"] not in hosts or (surface and row["parameters"]["depth"] != [-0.005, 0]):
                     updated.append(row)
                     continue
                 pieces = split(row, biome, ranges)
@@ -130,23 +168,31 @@ def apply_rules(rows, regional):
                 raise SystemExit(f"{where} no matching range for {sorted(unused)}")
             rows = updated
 
-    missing = (original | regional) - {row["biome"] for row in rows}
+    missing = (original | targets) - {row["biome"] for row in rows}
     if missing:
         raise SystemExit(f"Missing Overworld biomes: {sorted(missing)}")
     return rows
 
 
 def generate(pack, output):
-    dimension, slices = read_sources(pack)
+    dimension, slices, caves = read_sources(pack)
     regional = set().union(*slices.values())
     source = dimension["generator"]["biome_source"]
-    source["biomes"] = apply_rules(source["biomes"], regional)
+    surface = apply_rules(source["biomes"], regional, RULES)
+    source["biomes"] = apply_rules(surface, {"quark:glimmering_weald", *YUNG_CAVES}, CAVE_RULES)
+
+    caves["terralith/tags/worldgen/biome/has_structure/mining_outpost.json"] = {
+        "replace": False, "values": YUNG_CAVES,
+    }
+    for path, definition in caves.items():
+        target = output / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(definition, indent=2) + "\n", encoding="utf-8")
 
     target = output / DIMENSION
     target.parent.mkdir(parents=True)
     target.write_text(json.dumps(dimension, separators=(",", ":")), encoding="utf-8")
 
-    # Keep blueprint:originals from Wildlife and Resource Integration for Glimmering Weald.
     disabled = {"levels": [], "weight": 1, "provider": {"type": "blueprint:original"}}
     for key in sorted(slices):
         target = output / key

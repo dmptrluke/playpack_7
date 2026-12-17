@@ -10722,6 +10722,51 @@
             ]
         },
         {
+            "pakku_id": "frqiXOcI31oAUp8h",
+            "pakku_links": [
+                "2RgLxZnKgc0QDRoU",
+                "erX4Q093yYee8PbP"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "yungs-cave-biomes"
+            },
+            "name": {
+                "modrinth": "YUNG's Cave Biomes"
+            },
+            "id": {
+                "modrinth": "cs7iGVq1"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/cs7iGVq1/versions/UzIwhtOp/YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+                    "id": "UzIwhtOp",
+                    "parent_id": "cs7iGVq1",
+                    "hashes": {
+                        "sha512": "c09d75eec4a9e4245e2f0a7cb0b64b6da70ccd46b3d351c2d6baded3deb2f15f6980229be40cc85557b2ccd468f5a4d6b74bb28190723647076aba49bebcaf36",
+                        "sha1": "c0a57a7d5a0cea0297f82a482490fc1e7933695f"
+                    },
+                    "required_dependencies": [
+                        "Ua7DFN59",
+                        "kkmrDlKT",
+                        "8BmcQJ2H"
+                    ],
+                    "size": 13014967,
+                    "date_published": "2025-06-02T03:26:22.580927Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "tKoH8kMSoAbfJLXo",
             "pakku_links": [
                 "2RgLxZnKgc0QDRoU"
