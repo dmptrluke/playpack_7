@@ -1,0 +1,73 @@
+biome,hosts,temperature,humidity,continentalness,erosion,weirdness,intent
+autumnity:maple_forest,minecraft:plains terralith:shield terralith:highlands,-0.32..-0.04,-0.14..-0.1,-0.11..0.62,-0.38..0.4,0.05..1,Close the strip of grass between pumpkins and maples.
+autumnity:maple_forest,minecraft:plains terralith:shield terralith:highlands,-0.32..-0.04,-0.35..-0.14,-0.11..0.62,-0.38..0.4,0.42..1,Put maples above the dry fields as the valley rises.
+autumnity:pumpkin_fields,terralith:highlands,-0.32..-0.04,-0.35..-0.14,0.03..0.36,0.05..0.26,0.05..0.42,Let a few pumpkin fields reach the first inland shelf.
+autumnity:maple_forest,minecraft:forest terralith:alpine_highlands,-0.32..-0.04,-0.14..0.1,,-0.38..0.4,0.05..1,Give the autumn woods a broad cool bank.
+autumnity:pumpkin_fields,minecraft:plains terralith:shield,-0.32..-0.04,-0.35..-0.14,-0.11..0.62,-0.38..0.4,0.05..1,Open the dry side of the maple woods into pumpkin fields.
+windswept:lavender_hills,terralith:highlands,-0.17..0.14,-0.35..-0.08,0.32..0.6,,-0.62..-0.18,Reserve the inland rise for birches and chestnuts among lavender.
+windswept:lavender_fields,minecraft:plains terralith:steppe terralith:highlands,-0.23..0.15,-0.45..-0.13,-0.11..0.62,-0.28..0.4,-0.52..-0.05,Spread lavender across the open bank facing the pumpkins.
+windswept:lavender_hills,minecraft:meadow terralith:alpine_highlands terralith:blooming_plateau terralith:blooming_valley,-0.165..0.13,-0.35..0.1,,,-0.565..-0.135,Let lavender climb onto the meadow slopes.
+windswept:lavender_hills,minecraft:forest,-0.04..0.155,-0.1..0.02,0.03..0.4,-0.33..0.26,-0.47..-0.13,Soften the edge between lavender hills and green forest.
+neapolitan:strawberry_fields,minecraft:plains terralith:highlands,-0.04..0.13,-0.35..-0.15,-0.11..0.62,-0.28..0.4,0.05..0.45,Replace pumpkins with strawberries as the valley warms.
+windswept:lavender_fields,terralith:steppe,-0.095..0.11,-0.53..-0.35,0.03..0.41,0.05..0.38,0.05..0.5,Let lavender reach the dry steppe behind the berry fields.
+environmental:blossom_valleys,minecraft:cherry_grove minecraft:old_growth_pine_taiga,-0.095..0.18,-0.22..0.28,0.22..0.62,-0.375..0.05,0.32..0.71,Leave plum clearings between the taller woods and the cherry slopes.
+environmental:blossom_woods,minecraft:old_growth_birch_forest minecraft:old_growth_pine_taiga terralith:temperate_highlands,-0.07..0.18,0.12..0.27,-0.07..0.55,-0.375..0.4,0.05..1,Grow the main plum woods on sheltered hills.
+environmental:blossom_woods,minecraft:forest terralith:temperate_highlands,-0.04..0.14,0.065..0.12,0.05..0.43,-0.375..0.28,0.05..0.9,Continue the plums into milder mixed forest.
+atmospheric:laurel_forest,minecraft:birch_forest terralith:forested_highlands minecraft:old_growth_spruce_taiga,0.065..0.2,0.155..0.3,-0.11..0.55,-0.375..0.4,-1..-0.05,Let low stands of laurel face the blossom woods across the valley.
+atmospheric:aspen_parkland,minecraft:dark_forest terralith:temperate_highlands,-0.155..0.035,0.37..0.56,-0.04..0.38,0..0.4,,Put tall golden aspens along the edge of dense dark forest.
+atmospheric:aspen_parkland,minecraft:taiga,-0.245..-0.155,0.27..0.43,0.03..0.55,-0.375..0.05,0.05..1,Carry a second stand of aspens into cooler taiga.
+atmospheric:aspen_parkland,minecraft:forest,-0.135..0.035,0.04..0.1,-0.11..0.35,-0.3..0.35,-0.42..-0.05,Show the gold across water from the maples.
+environmental:marsh,minecraft:swamp terralith:orchid_swamp,-0.19..0.12,-0.26..0.28,0.62..1,,-0.16..0.16,Bring reeds along streams entering the inland swamps.
+environmental:marsh,minecraft:swamp terralith:orchid_swamp,-0.22..0.2,-0.32..0.3,-0.2..0.03,,,Keep the lower marshes on the mild side of coastal swamps.
+atmospheric:kousa_jungle,minecraft:snowy_taiga terralith:wintry_forest terralith:glacial_chasm,-0.79..-0.59,0.1..0.26,0.03..0.39,-0.12..0.58,0.2..0.64,Keep a small snowy bamboo refuge along the glacial rim.
+atmospheric:kousa_jungle,minecraft:snowy_taiga terralith:ice_marsh,-0.62..-0.48,0.16..0.28,-0.11..0.62,-0.32..0.28,-0.63..-0.17,Give bamboo a second home on damp banks among the spruce.
+environmental:old_growth_pine_barrens,minecraft:taiga terralith:forested_highlands,-0.435..-0.265,0.34..0.52,0.03..0.62,-0.375..0.4,0.05..1,Grow old pines on humid hills beyond the rockier woods.
+windswept:pine_barrens,minecraft:taiga terralith:forested_highlands,-0.45..-0.185,0.33..0.565,0.03..0.62,-0.375..0.4,-1..-0.05,Face them with a greener pine forest rich in holly.
+environmental:pine_barrens,minecraft:taiga terralith:forested_highlands terralith:alpine_highlands,-0.45..-0.29,0.1..0.34,0.03..0.62,-0.375..0.4,,Use lighter pine woods between chestnuts and old growth.
+windswept:chestnut_forest,minecraft:taiga terralith:forested_highlands minecraft:old_growth_spruce_taiga terralith:alpine_highlands,-0.29..-0.155,0.12..0.32,-0.11..0.62,-0.3..0.4,,Let the pines give way to chestnut in the warmer foothills.
+environmental:pine_slopes,minecraft:grove terralith:rocky_mountains terralith:birch_taiga,-0.26..0.075,-0.19..0.24,0.03..0.55,-0.68..-0.5,,Space the pines out on steep stone shoulders.
+windswept:snowy_pine_barrens,minecraft:grove terralith:rocky_mountains minecraft:snowy_slopes,-0.71..-0.26,-0.28..0.34,0.03..0.62,-0.78..-0.42,,Take snowy pines over the colder mountain shoulders.
+environmental:old_growth_pine_barrens,minecraft:old_growth_pine_taiga,-0.435..-0.265,0.33..0.48,-0.11..0.03,-0.375..0.4,0.05..1,Shelter a second stand of old pines just inland from the sea.
+windswept:pine_barrens,minecraft:old_growth_spruce_taiga,-0.45..-0.205,0.3..0.48,-0.11..0.03,-0.375..0.4,-1..-0.05,Follow the spruce woods towards river mouths.
+environmental:pine_slopes,minecraft:taiga terralith:rocky_mountains,-0.435..-0.245,0.1..0.4,0.03..0.62,-0.66..-0.375,0.05..1,Continue pine woods up the rockier side of the ridge.
+environmental:pine_barrens,terralith:birch_taiga minecraft:old_growth_birch_forest,-0.155..0.04,-0.1..0.16,0.03..0.55,-0.5..-0.375,,Keep green woods just below the exposed stone.
+windswept:chestnut_forest,minecraft:forest,-0.38..-0.155,-0.055..0.1,-0.11..0.16,-0.38..0.28,-0.49..-0.05,Let chestnut trees face the maples across the cooler valleys.
+windswept:pine_barrens,terralith:forested_highlands,-0.425..-0.265,-0.49..-0.35,0.03..0.42,-0.38..0.05,-0.52..-0.12,Grow pines and holly on the high edge of the steppe.
+windswept:chestnut_forest,minecraft:old_growth_spruce_taiga minecraft:birch_forest,-0.155..-0.05,0.1..0.2,-0.11..0.15,-0.375..0.05,-0.62..-0.05,Mix chestnut with birch at the lower end of the valley.
+environmental:pine_barrens,terralith:forested_highlands,-0.425..-0.265,-0.49..-0.35,0.03..0.42,-0.38..0.05,0.12..0.52,Face the holly woods with rockier pines.
+environmental:pine_slopes,terralith:shield,-0.425..-0.28,-0.35..-0.16,0.03..0.52,-0.6..-0.375,-0.48..-0.12,Let pines cross the stone shelf above the dry woods.
+windswept:tundra,minecraft:snowy_plains terralith:cold_shrubland,-0.675..-0.51,-0.35..-0.15,,-0.22..0.33,,Open red tundra between the scrub and the forest.
+atmospheric:snowy_scrubland,terralith:gravel_desert minecraft:snowy_plains,-0.71..-0.5,-1..-0.35,-0.11..0.62,-0.475..0.4,,Put snowy cacti and low shrubs on the driest edge.
+windswept:snowy_chestnut_forest,minecraft:snowy_taiga minecraft:snowy_plains,-0.535..-0.45,0.01..0.2,-0.11..0.48,-0.375..0.4,,Keep chestnut crowns at the milder edge of the snow.
+environmental:snowy_pine_barrens,minecraft:snowy_taiga terralith:siberian_taiga,-0.71..-0.535,0.1..0.325,,-0.375..0.4,-1..-0.05,Carry snowy pines past the last birches and chestnuts.
+environmental:snowy_old_growth_pine_barrens,minecraft:snowy_taiga terralith:siberian_taiga,-0.69..-0.55,0.15..0.325,,-0.375..0.4,0.05..1,Keep the older trees across the water from the younger ones.
+windswept:snowy_pine_barrens,terralith:siberian_taiga,-0.7..-0.45,0.35..0.56,-0.11..0.62,-0.55..0.05,-1..-0.05,Bring spreading snowy boughs down into the cold spruce woods.
+environmental:snowy_pine_barrens,terralith:siberian_taiga,-0.66..-0.52,0.325..0.435,0.03..0.62,-0.375..0.4,0.05..1,Wrap a belt of younger pines around the snowy old growth.
+windswept:tundra,minecraft:snowy_plains,-0.935..-0.675,-0.315..-0.025,-0.11..0.62,-0.375..0.4,,Break up the coldest open plains with rust-coloured ground cover.
+environmental:snowy_old_growth_pine_barrens,terralith:wintry_forest,-0.915..-0.735,0.1..0.35,-0.11..0.55,-0.24..0.26,0.05..1,Leave a stand of old pines beyond the ice.
+environmental:snowy_pine_barrens,terralith:wintry_forest,-0.915..-0.735,0.065..0.35,-0.11..0.55,-0.24..0.26,-1..-0.05,Put younger trees on the facing bank in the far north.
+atmospheric:sparse_rainforest_basin,minecraft:beach terralith:gravel_beach terralith:tropical_jungle terralith:brushland,0.26..0.45,0.1..1,-0.195..-0.115,-0.3..0.565,-0.4..-0.095,Open the shore where the sparse forest can root in shallow water.
+atmospheric:sparse_rainforest_basin,minecraft:beach,0.26..0.45,0.1..1,-0.195..-0.11,-0.3..0.565,0.08..0.33,Leave a second opening on the opposite strand.
+atmospheric:rainforest_basin,minecraft:lukewarm_ocean,0.26..0.5,0.1..1,-0.285..-0.2,,,Grow rosewood in humid bays where the dense forest raises the bed.
+atmospheric:rainforest,minecraft:sparse_jungle minecraft:jungle,0.26..0.435,0.125..1,-0.2..0.45,-0.375..0.565,,Let the taller forest continue inland behind the basin.
+atmospheric:rainforest,terralith:tropical_jungle terralith:brushland,0.26..0.45,0.1..1,-0.2..0.03,-0.375..0.4,-0.4..-0.095,Bring the canopy down to the open strand.
+atmospheric:sparse_rainforest,terralith:rocky_jungle minecraft:bamboo_jungle,0.26..0.45,0.24..1,0.32..0.62,-0.61..0.25,0.19..0.66,Open the canopy on high inland ridges.
+atmospheric:rainforest,terralith:rocky_jungle,0.27..0.45,0.18..1,0.03..0.32,-0.375..0.4,,Give the dense forest room on the lower rocky slopes.
+atmospheric:sparse_rainforest,terralith:tropical_jungle minecraft:bamboo_jungle,0.26..0.45,0.3..0.445,-0.11..0.03,-0.375..0.4,0.095..0.38,Set a lighter stand just inland from the strand.
+atmospheric:petrified_dunes,minecraft:badlands minecraft:eroded_badlands,0.55..0.72,-0.55..-0.24,0.03..0.62,-0.22..0.05,-0.55..-0.1,Expose stone pillars between scrub and eroded badlands.
+atmospheric:petrified_dunes,minecraft:eroded_badlands minecraft:badlands,0.72..1,-1..-0.32,0.12..0.55,-0.6..-0.12,,Keep a second fossil bed in the hottest dry interior.
+atmospheric:rocky_dunes,terralith:brushland minecraft:savanna minecraft:savanna_plateau,0.485..0.55,-0.18..0.035,0.03..0.55,-0.56..-0.2225,-0.57..-0.12,Show broken sandstone at the foot of a warm plateau.
+atmospheric:dunes,minecraft:desert,0.595..0.75,-0.16..0.1,-0.11..0.62,-0.33..0.32,,Make a sea of windblown sand inside the warmer deserts.
+atmospheric:dunes,minecraft:badlands,0.585..0.755,-0.16..0.1,0.03..0.62,-0.2225..0.05,0.11..0.45,Run sand up the gentler banks below the rocky dunes.
+atmospheric:flourishing_dunes,minecraft:desert,0.585..0.755,0.1..0.28,-0.11..0.62,-0.2225..0.33,,Bring flowers and yucca to the moist rim of the dunes.
+atmospheric:scrubland,minecraft:desert minecraft:badlands,0.55..0.795,-1..-0.16,-0.11..0.62,-0.1..0.33,,Keep thorn scrub along the dry edge of the sand.
+atmospheric:rocky_dunes,minecraft:badlands,0.565..0.79,-0.16..0.1,0.03..0.62,-0.62..-0.2225,0.12..1,Expose rock on the steep red escarpment above the sand.
+atmospheric:rocky_dunes,minecraft:badlands,0.565..0.79,-0.16..0.1,0.03..0.62,-0.62..-0.2225,-1..-0.12,Repeat the outcrops across the valley and leave the watercourse clear.
+atmospheric:spiny_thicket,terralith:bryce_canyon minecraft:wooded_badlands,0.55..0.745,0.26..0.52,0.03..0.62,-0.375..0.05,0.13..0.4,Shelter rosewood and cacti on warm ledges along Bryce Canyon.
+atmospheric:spiny_thicket,terralith:bryce_canyon minecraft:wooded_badlands,0.55..0.745,0.26..0.52,0.03..0.62,-0.375..0.05,-0.4..-0.13,Give the thicket a second ledge beyond the river.
+windswept:flowering_savanna,minecraft:savanna minecraft:savanna_plateau terralith:hot_shrubland terralith:arid_highlands,0.265..0.43,-0.51..-0.36,-0.11..0.62,-0.3..0.4,,Spread yellow petals across grassland below dry plateaus.
+atmospheric:dunes,minecraft:badlands,0.585..0.755,-0.16..0.1,0.03..0.62,-0.2225..0.05,-0.45..-0.11,Curve a second shelf of sand around the base of the escarpment.
+atmospheric:scrubland,terralith:hot_shrubland terralith:arid_highlands,0.445..0.55,-0.58..-0.36,-0.11..0.62,-0.3..0.33,,Let the grassland turn to dry shrubs on the way to the desert.
+atmospheric:flourishing_dunes,minecraft:wooded_badlands,0.585..0.755,0.1..0.2,0.03..0.62,-0.2225..0.05,0.095..0.64,Stop the flowers low on the red slope and keep the wooded crest.
+atmospheric:dunes,terralith:arid_highlands minecraft:savanna,0.49..0.55,-0.255..-0.115,0.03..0.55,-0.2225..0.33,,Bring lower dunes into the hottest part of the open savanna.
+atmospheric:flourishing_dunes,terralith:brushland terralith:arid_highlands minecraft:savanna,0.49..0.55,-0.115..0.02,0.03..0.5,-0.22..0.17,0.12..0.55,Mix in yucca where the outer sands meet greener country.

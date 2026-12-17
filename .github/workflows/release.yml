@@ -103,6 +103,9 @@ jobs:
       - name: Validate fish habitats
         run: python3 scripts/fish-habitats.py --check build/serverpack/*.zip
 
+      - name: Validate Overworld biomes
+        run: python3 scripts/overworld-biomes.py --check build/serverpack/*.zip
+
       - name: Validate archive
         run: |
           shopt -s nullglob
