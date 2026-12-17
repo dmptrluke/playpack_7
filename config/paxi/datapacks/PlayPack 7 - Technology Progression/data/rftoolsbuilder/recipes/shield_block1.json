@@ -1,25 +1,28 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "PTP",
-    "RFR",
-    "OOO"
+    "APA",
+    "BFB",
+    "CUC"
   ],
   "key": {
-    "P": {
+    "A": {
       "tag": "forge:plates/invar"
     },
-    "T": {
-      "item": "minecraft:redstone_torch"
+    "P": {
+      "item": "rftoolsbase:infused_enderpearl"
     },
-    "R": {
+    "B": {
       "item": "thermal:rf_coil"
     },
     "F": {
       "item": "rftoolsbase:machine_frame"
     },
-    "O": {
+    "C": {
       "item": "minecraft:obsidian"
+    },
+    "U": {
+      "item": "thermal:upgrade_augment_2"
     }
   },
   "result": {

@@ -1,25 +1,28 @@
 {
   "type": "mcjtylib:copy_nbt",
   "pattern": [
-    "SPS",
+    "NPN",
     "RMR",
     "SDS"
   ],
   "key": {
-    "S": {
-      "tag": "forge:ingots/signalum"
+    "N": {
+      "item": "minecraft:netherite_scrap"
     },
     "P": {
       "item": "minecraft:diamond_pickaxe"
-    },
-    "D": {
-      "item": "minecraft:diamond_shovel"
     },
     "R": {
       "item": "thermal:rf_coil"
     },
     "M": {
       "item": "rftoolsbuilder:shape_card_def"
+    },
+    "S": {
+      "tag": "forge:plates/signalum"
+    },
+    "D": {
+      "item": "minecraft:diamond_shovel"
     }
   },
   "result": {

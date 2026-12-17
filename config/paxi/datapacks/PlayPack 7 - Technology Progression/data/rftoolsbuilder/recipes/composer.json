@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "APA",
+    "BFB",
+    "CUC"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:paper"
+    },
+    "P": {
+      "item": "rftoolsbase:infused_enderpearl"
+    },
+    "B": {
+      "item": "minecraft:comparator"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "C": {
+      "tag": "forge:plates/signalum"
+    },
+    "U": {
+      "item": "thermal:upgrade_augment_2"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:composer"
+  }
+}

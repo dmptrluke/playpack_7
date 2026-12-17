@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "APA",
+    "BFB",
+    "CUC"
+  ],
+  "key": {
+    "A": {
+      "item": "rftoolsbase:infused_diamond"
+    },
+    "P": {
+      "item": "rftoolsbase:infused_enderpearl"
+    },
+    "B": {
+      "item": "thermal:lumium_glass"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "C": {
+      "tag": "forge:plates/signalum"
+    },
+    "U": {
+      "item": "thermal:upgrade_augment_2"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:projector"
+  }
+}

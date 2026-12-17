@@ -1,13 +1,16 @@
 {
   "type": "mcjtylib:copy_nbt",
   "pattern": [
-    "GOG",
+    "GNG",
     "OMO",
-    "XOX"
+    "XNX"
   ],
   "key": {
     "G": {
       "tag": "forge:gears/signalum"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
     },
     "O": {
       "item": "minecraft:obsidian"

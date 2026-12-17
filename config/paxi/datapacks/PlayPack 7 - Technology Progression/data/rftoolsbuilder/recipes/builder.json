@@ -1,25 +1,28 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "IRI",
-    "SFE",
-    "IRI"
+    "APA",
+    "BFB",
+    "CUC"
   ],
   "key": {
-    "I": {
-      "tag": "forge:ingots/invar"
-    },
-    "R": {
-      "item": "thermal:rf_coil"
-    },
-    "S": {
+    "A": {
       "item": "thermal:redstone_servo"
+    },
+    "P": {
+      "item": "rftoolsbase:infused_enderpearl"
+    },
+    "B": {
+      "item": "thermal:rf_coil"
     },
     "F": {
       "item": "rftoolsbase:machine_frame"
     },
-    "E": {
-      "item": "minecraft:ender_pearl"
+    "C": {
+      "tag": "forge:plates/enderium"
+    },
+    "U": {
+      "item": "thermal:upgrade_augment_3"
     }
   },
   "result": {

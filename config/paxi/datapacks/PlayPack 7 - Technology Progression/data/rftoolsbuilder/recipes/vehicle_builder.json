@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "APA",
+    "BFB",
+    "CUC"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:minecart"
+    },
+    "P": {
+      "item": "rftoolsbase:infused_enderpearl"
+    },
+    "B": {
+      "item": "thermal:redstone_servo"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "C": {
+      "tag": "forge:plates/enderium"
+    },
+    "U": {
+      "item": "thermal:upgrade_augment_3"
+    }
+  },
+  "result": {
+    "item": "rftoolsbuilder:vehicle_builder"
+  }
+}

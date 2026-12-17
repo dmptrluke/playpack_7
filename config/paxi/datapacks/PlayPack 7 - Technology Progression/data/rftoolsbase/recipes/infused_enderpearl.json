@@ -1,0 +1,19 @@
+{
+  "type": "thermal:crystallizer",
+  "ingredients": [
+    {
+      "fluid": "thermal:ender",
+      "amount": 250
+    },
+    {
+      "item": "rftoolsbase:dimensionalshard",
+      "count": 8
+    }
+  ],
+  "result": [
+    {
+      "item": "rftoolsbase:infused_enderpearl"
+    }
+  ],
+  "energy": 5000
+}

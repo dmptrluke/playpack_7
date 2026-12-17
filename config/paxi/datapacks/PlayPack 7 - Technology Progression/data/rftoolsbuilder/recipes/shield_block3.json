@@ -1,13 +1,16 @@
 {
   "type": "mcjtylib:copy_nbt",
   "pattern": [
-    "PSP",
+    "PUP",
     "SMS",
     "PSP"
   ],
   "key": {
     "P": {
-      "tag": "forge:plates/signalum"
+      "tag": "forge:plates/lumium"
+    },
+    "U": {
+      "item": "thermal:upgrade_augment_3"
     },
     "S": {
       "item": "rftoolsbase:dimensionalshard"
