@@ -70,7 +70,9 @@
         "#playpack:habitat/badlands",
         "#playpack:fishing/geothermal"
       ],
-      "blacklist": []
+      "blacklist": [
+        "atmospheric:snowy_scrubland"
+      ]
     },
     {
       "type": "starcatcher:elevation_restriction",

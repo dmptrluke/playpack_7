@@ -51,6 +51,7 @@
       "biomes": [
         "#starcatcher:is_swamp",
         "#starcatcher:is_dark_forest",
+        "terralith:warm_river",
         "#playpack:fishing/fungal",
         "#playpack:habitat/tropical",
         "#playpack:fishing/oases"

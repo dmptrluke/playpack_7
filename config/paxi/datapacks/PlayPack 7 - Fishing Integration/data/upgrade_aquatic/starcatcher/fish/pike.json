@@ -49,7 +49,7 @@
     {
       "type": "starcatcher:biome",
       "biomes": [
-        "#playpack:wildlife/critters/koi_fish_0",
+        "minecraft:river",
         "#playpack:habitat/swamp"
       ],
       "blacklist": []

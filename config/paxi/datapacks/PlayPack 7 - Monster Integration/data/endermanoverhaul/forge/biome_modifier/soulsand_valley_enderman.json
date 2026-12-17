@@ -1,0 +1,12 @@
+{
+  "type": "valhelsia_core:add_nether_spawns",
+  "biomes": "#endermanoverhaul:soulsand_valley_spawns",
+  "spawners": {
+    "type": "endermanoverhaul:soulsand_valley_enderman",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 2
+  },
+  "charge": 0.7,
+  "energyBudget": 0.15
+}

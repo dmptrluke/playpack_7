@@ -1,0 +1,7 @@
+{
+  "levels": ["minecraft:overworld"],
+  "provider": {
+    "type": "playpatches:original_with_weald"
+  },
+  "weight": 100
+}

@@ -77,7 +77,9 @@
         "terralith:ancient_sands",
         "terralith:red_oasis"
       ],
-      "blacklist": []
+      "blacklist": [
+        "atmospheric:snowy_scrubland"
+      ]
     },
     {
       "type": "starcatcher:elevation_restriction",

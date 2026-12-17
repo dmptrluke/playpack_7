@@ -1,0 +1,6 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "quark:glimmering_weald",
+  "features": "minecraft:trees_birch_and_oak",
+  "steps": "vegetal_decoration"
+}

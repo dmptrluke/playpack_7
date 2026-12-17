@@ -1,0 +1,12 @@
+{
+  "type": "valhelsia_core:add_nether_spawns",
+  "biomes": "#endermanoverhaul:warped_forest_spawns",
+  "spawners": {
+    "type": "endermanoverhaul:warped_forest_enderman",
+    "weight": 1,
+    "minCount": 4,
+    "maxCount": 4
+  },
+  "charge": 1.0,
+  "energyBudget": 0.12
+}

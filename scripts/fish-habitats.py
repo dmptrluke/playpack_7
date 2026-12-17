@@ -15,7 +15,7 @@ from zipfile import ZipFile
 DATA = (Path(__file__).resolve().parents[1] / "config/paxi/datapacks"
         / "PlayPack 7 - Fish Habitats/data")
 
-# Each row extends the fish's existing biome whitelist. Keep the lake and cherry
+# Extend each fish's biome whitelist. Keep the lake and cherry
 # tags themselves narrow because other species use them as exclusions.
 HABITATS = {
     "#playpack:fishing/deciduous": ["mistback_chub", "silverfin_pike"],
@@ -26,15 +26,19 @@ HABITATS = {
     "#playpack:habitat/coniferous": ["crystalback_trout", "silverfin_pike"],
     "#playpack:habitat/rocky_highlands": ["crystalback_sturgeon", "frostjaw_trout", "frostgill_chub"],
     "#playpack:fishing/highlands": ["icetooth_sturgeon", "crystalback_trout", "frostjaw_trout"],
+    "terralith:highlands": ["boreal"],
+    "terralith:alpine_highlands": ["boreal"],
     "#playpack:fishing/cliffs": ["dripfin", "silverfin_pike"],
 
     "#playpack:habitat/snowy": ["frostjaw_trout"],
     "#playpack:habitat/snowy_open": ["frostgill_chub", "wintery_pike"],
     "#playpack:fishing/glacial": ["crystalback_trout", "blue_ice_pike"],
+    "minecraft:river": ["minecraft:salmon"],
     "minecraft:frozen_river": [
-        "frostjaw_trout", "crystalback_trout", "wintery_pike",
+        "minecraft:salmon", "frostjaw_trout", "crystalback_trout", "wintery_pike",
         "crystalback_sturgeon", "icetooth_sturgeon", "blue_ice_pike",
     ],
+    "terralith:warm_river": ["minecraft:tropical_fish", "sludge_catfish"],
 
     "#playpack:fishing/blossom": ["petaldrift_carp"],
     "terralith:snowy_cherry_grove": ["blossomfish"],
@@ -55,7 +59,9 @@ HABITATS = {
     "#playpack:fishing/oases": ["sludge_catfish", "lily_snapper"],
     "atmospheric:snowy_scrubland": ["crystalback_trout"],
 
-    "#starcatcher:is_frozen_ocean": ["ironjaw_herring"],
+    "minecraft:cold_ocean": ["minecraft:salmon"],
+    "minecraft:deep_cold_ocean": ["minecraft:salmon"],
+    "#starcatcher:is_frozen_ocean": ["minecraft:salmon", "ironjaw_herring"],
     "minecraft:warm_ocean": [
         "dusktail_snapper", "ironjaw_herring", "blue_herring", "redscaled_tuna", "minecraft:pufferfish",
     ],
@@ -94,6 +100,13 @@ def generate(source, output):
         biome, = (r for r in fish["restrictions"] if r["type"] == "starcatcher:biome")
         if not biome["biomes"]:
             raise ValueError(f"{name} has no biome whitelist to extend")
+        if name == "minecraft:salmon":
+            # Starcatcher's river rule includes Warm River and excludes Frozen River.
+            biome["biomes"].remove("#starcatcher:is_river")
+            biome["blacklist"].remove("#starcatcher:is_cold_river")
+        elif name in ("sandtail", "scorchfish", "mirage_carp"):
+            # Snowy Scrubland inherits the warm lake tag through Forge's desert tag.
+            biome["blacklist"].append("atmospheric:snowy_scrubland")
         biome["biomes"].extend(habitats)
 
         target = output / resource

@@ -1436,7 +1436,7 @@
 
 		[mobs.shiba.spawn_config]
 			#Allowed values: (0,)
-			"Spawn Weight" = 40
+			"Spawn Weight" = 8
 			#Allowed values: [1,)
 			"Min Group Size" = 1
 			#Allowed values: [1,)
@@ -1451,7 +1451,7 @@
 
 				#Biome names this should spawn in. Must match both this and 'types' to spawn.
 				[mobs.shiba.spawn_config.biomes.biomes]
-					Biomes = []
+					Biomes = ["terralith:volcanic_peaks", "terralith:scarlet_mountains"]
 					"Is Blacklist" = true
 
 	[mobs.stonelings]
