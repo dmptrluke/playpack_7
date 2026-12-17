@@ -12,6 +12,10 @@ StartupEvents.registry('item', event => {
 });
 
 ItemEvents.modification(event => {
+    event.modify(/^windswept(_delights)?:(.*_)?snow_cone$/, item => {
+        item.setFoodProperties(food => food.hunger(3).saturation(0.3));
+    });
+
     event.modify(/^starcatcher:.*_rod$/, item => {
         item.rarity = 'common';
     });
