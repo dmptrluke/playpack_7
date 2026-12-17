@@ -5247,44 +5247,6 @@
             ]
         },
         {
-            "pakku_id": "88qGUCimWEpfxZw7",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "iceberg"
-            },
-            "name": {
-                "modrinth": "Iceberg"
-            },
-            "id": {
-                "modrinth": "5faXoLqX"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Iceberg-1.20.1-forge-1.1.25.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/BQ8rJPXV/Iceberg-1.20.1-forge-1.1.25.jar",
-                    "id": "BQ8rJPXV",
-                    "parent_id": "5faXoLqX",
-                    "hashes": {
-                        "sha512": "8612097a014fcd6343a092cfeddb0e9d57c5a665b9ac61603a7760d156abd048ac548db55e750b369700b0475661e554f4b92b44677edf07574d4f9ffa42558c",
-                        "sha1": "d551ff55814cfb01403b812459ee5a02b020d87b"
-                    },
-                    "required_dependencies": [],
-                    "size": 134551,
-                    "date_published": "2024-10-23T17:33:04.264521Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "dGZOeMmtZMkGXpaZ",
             "type": "MOD",
             "side": "CLIENT",
@@ -6410,43 +6372,6 @@
                     ],
                     "size": 2326634,
                     "date_published": "2026-12-05T16:41:28.531514Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "CYjAb2K13cbYJWjB",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "mru"
-            },
-            "name": {
-                "modrinth": "MRU"
-            },
-            "id": {
-                "modrinth": "SNVQ2c0g"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "mru-1.0.41+1.20.1-forge.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/2W9ZMbHH/mru-1.0.41+1.20.1-forge.jar",
-                    "id": "2W9ZMbHH",
-                    "parent_id": "SNVQ2c0g",
-                    "hashes": {
-                        "sha512": "584bec817d1f9397c542e93e532927f2b2374d7da6a019c34589b036c2f39f0f014f7c26271ff42da543fe51ca3941468f5456cbde00ea55dcf151367291a941",
-                        "sha1": "69f80292a91f8c35bf65899d6a53d7796f05a4c4"
-                    },
-                    "required_dependencies": [],
-                    "size": 780918,
-                    "date_published": "2026-09-28T22:13:17.198922Z"
                 }
             ]
         },
@@ -7986,43 +7911,6 @@
             ]
         },
         {
-            "pakku_id": "DugUq8YWPPqV81Dl",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "platform"
-            },
-            "name": {
-                "modrinth": "Platform"
-            },
-            "id": {
-                "modrinth": "i6fiqm5y"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Platform-forge-1.20.1-1.4.2.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/i6fiqm5y/versions/28ghzOb2/Platform-forge-1.20.1-1.4.2.jar",
-                    "id": "28ghzOb2",
-                    "parent_id": "i6fiqm5y",
-                    "hashes": {
-                        "sha512": "b099c176b277d85ef2fd991ca3a741b7fe95482b579857c252e6995ce984055fca1608943c8f588aa3c82833e21eb49754cc1d52d0e35ef8c2e6cfd09a1cc7d8",
-                        "sha1": "877808377db94106517625b7831f537f07e53b5d"
-                    },
-                    "required_dependencies": [],
-                    "size": 1197800,
-                    "date_published": "2026-10-25T07:29:04.746025Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "kBQksrPsX6aelbej",
             "type": "MOD",
             "side": "BOTH",
@@ -8649,44 +8537,6 @@
                     "required_dependencies": [],
                     "size": 1798244,
                     "date_published": "2025-02-12T21:26:49.669723Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "tZFEn8ZR6qTt1NpV",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "rpl"
-            },
-            "name": {
-                "modrinth": "Ritchie's Projectile Library"
-            },
-            "id": {
-                "modrinth": "B3pb093D"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/B3pb093D/versions/PdGBsNte/ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar",
-                    "id": "PdGBsNte",
-                    "parent_id": "B3pb093D",
-                    "hashes": {
-                        "sha512": "454e1808261940dc135ed8af4f0fa44296ec502b985104e42178146adc539a29cd7c56369c075f78d60da4f9465229aceaafa8f5724a008205aa65b5a81e4419",
-                        "sha1": "3e13ad86b2cc4107b8a18eec1d980ed19cdc37aa"
-                    },
-                    "required_dependencies": [],
-                    "size": 78625,
-                    "date_published": "2025-12-08T23:04:30.478652Z"
                 }
             ]
         },
