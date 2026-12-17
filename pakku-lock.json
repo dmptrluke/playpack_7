@@ -3434,6 +3434,48 @@
             ]
         },
         {
+            "pakku_id": "wTDFLTtcuuC0Ep3F",
+            "pakku_links": [
+                "XBGgzlvdtFMKnfvs"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "echo-chest"
+            },
+            "name": {
+                "modrinth": "Echo Chest"
+            },
+            "id": {
+                "modrinth": "m3pkVbY8"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "EchoChest-v8.0.0-1.20.1-Forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/m3pkVbY8/versions/aQcerSRS/EchoChest-v8.0.0-1.20.1-Forge.jar",
+                    "id": "aQcerSRS",
+                    "parent_id": "m3pkVbY8",
+                    "hashes": {
+                        "sha512": "7d630386a5f14ee061f3b019b49723564637ae0128d7bee647e145e831fb6132dd0ae70bd79244a817c94b0862ab4c723c55a8b9bfb42f571b9fed139c28f509",
+                        "sha1": "0644ed14ee92c6976cdf16ef797eab676dffee19"
+                    },
+                    "required_dependencies": [
+                        "QAGBst4M"
+                    ],
+                    "size": 92355,
+                    "date_published": "2023-06-28T07:49:40.227102Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "cghFCRRAZVQ3zip3",
             "pakku_links": [
                 "irK1TZnRIANCaUfN"
