@@ -64,6 +64,16 @@
     {
       "type": "feature",
       "id": "embersquesting:meadow"
+    },
+    {
+      "type": "structure",
+      "id": "eqpack:structures/kitchen.nbt",
+      "count": 1,
+      "rotation": 90,
+      "at": [
+        6,
+        -1
+      ]
     }
   ],
   "mobs": [

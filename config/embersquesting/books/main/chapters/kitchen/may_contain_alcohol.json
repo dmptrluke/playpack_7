@@ -3,11 +3,11 @@
   "description": [
     "Brew a drink at the keg."
   ],
-  "x": 6,
-  "y": 6,
+  "x": 9,
+  "y": 8,
   "deps": {
     "all": [
-      "kitchen/a_delightful_meal"
+      "kitchen/beginning_to_brew"
     ]
   },
   "tasks": [

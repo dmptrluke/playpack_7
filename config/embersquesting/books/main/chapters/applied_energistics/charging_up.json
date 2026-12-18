@@ -1,0 +1,18 @@
+{
+  "title": "Charging Up!",
+  "icon": "ae2:charger",
+  "x": -7,
+  "y": 2,
+  "tasks": [
+    {
+      "item": "ae2:charger",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "supplementaries:crank",
+      "type": "item"
+    }
+  ]
+}

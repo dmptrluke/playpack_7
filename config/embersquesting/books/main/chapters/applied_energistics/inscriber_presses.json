@@ -1,0 +1,52 @@
+{
+  "title": "Get The Inscriber Presses",
+  "description": [
+    "Once you get a Meteorite, you'll find a \"Mysterious Cube\" which you can break to get the ever important Inscriber Presses.",
+    "",
+    "One small problem. Inscribers don't exist here.",
+    "",
+    "The recipes for duplicating Inscriber Presses, Silicon, and AE2 Circuits has been replaced by custom Create recipes."
+  ],
+  "icon": "ae2:mysterious_cube",
+  "x": -3,
+  "y": 2,
+  "aliases": [
+    "applied_energistics/quest"
+  ],
+  "tasks": [
+    {
+      "item": "ae2:calculation_processor_press",
+      "type": "item"
+    },
+    {
+      "item": "ae2:engineering_processor_press",
+      "type": "item"
+    },
+    {
+      "item": "ae2:logic_processor_press",
+      "type": "item"
+    },
+    {
+      "item": "ae2:silicon_press",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:calculation_processor_press",
+      "type": "item"
+    },
+    {
+      "item": "ae2:engineering_processor_press",
+      "type": "item"
+    },
+    {
+      "item": "ae2:logic_processor_press",
+      "type": "item"
+    },
+    {
+      "item": "ae2:silicon_press",
+      "type": "item"
+    }
+  ]
+}

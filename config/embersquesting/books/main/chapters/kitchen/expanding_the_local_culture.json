@@ -1,6 +1,7 @@
 {
   "title": "Expanding The Local Culture",
-  "x": 6,
+  "x": 4,
+  "y": 8,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

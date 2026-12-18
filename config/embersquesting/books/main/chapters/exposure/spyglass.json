@@ -1,0 +1,20 @@
+{
+  "title": "Scan The Planet",
+  "description": [
+    "The second way to add an item is by using a spyglass on it!",
+    "",
+    "We have Spyglass modifications to let you adjust the zoom on your spyglass as well, so it's less difficult to scan stuff nearby."
+  ],
+  "icon": "minecraft:spyglass",
+  "x": 6,
+  "y": 1,
+  "aliases": [
+    "exposure/picture_day"
+  ],
+  "tasks": [
+    {
+      "item": "minecraft:spyglass",
+      "type": "item"
+    }
+  ]
+}

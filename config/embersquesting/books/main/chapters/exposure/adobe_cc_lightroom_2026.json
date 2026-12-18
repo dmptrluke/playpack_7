@@ -1,0 +1,53 @@
+{
+  "title": "Adobe CC Lightroom 2026",
+  "description": [
+    "While you can scan items using the Exposure camera, those photos can't be used or seen without developing them!",
+    "",
+    "To develop Black & White photos, just mix your reel of film with water in a crafting table.",
+    "",
+    "To develop colour photos, mix your reel with an Awkward, Mundane and Thick potion.",
+    "",
+    "Then, put them in a Lightroom with the right coloured dye and paper to extract the photos!"
+  ],
+  "icon": "exposure:lightroom",
+  "x": 10,
+  "deps": {
+    "all": [
+      "exposure/camera"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "exposure:lightroom",
+      "type": "item"
+    },
+    {
+      "filter": "or(item(exposure:developed_black_and_white_film) item(exposure:developed_color_film))",
+      "item": "exposure:developed_black_and_white_film",
+      "type": "item",
+      "title": "Gather 1x Developed Film"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:yellow_dye",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:cyan_dye",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:magenta_dye",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:black_dye",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

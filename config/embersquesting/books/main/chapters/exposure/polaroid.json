@@ -1,0 +1,34 @@
+{
+  "title": "Polaroids",
+  "description": [
+    "If you don't want to spend your time developing your photos, you can get a polaroid instead!",
+    "",
+    "Polaroids use slides instead of film reel, spend no time developing, and automatically get put into your inventory when you use them."
+  ],
+  "icon": "exposure_polaroid:instant_camera",
+  "x": 10,
+  "y": 2,
+  "deps": {
+    "all": [
+      "exposure/camera"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "exposure_polaroid:instant_camera",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "exposure_polaroid:instant_color_slide",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "exposure_polaroid:instant_black_and_white_slide",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

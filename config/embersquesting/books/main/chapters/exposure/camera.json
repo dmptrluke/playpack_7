@@ -1,0 +1,38 @@
+{
+  "title": "Picture Day!",
+  "description": [
+    "The third way to get items into your Field Guide is by using the Exposure Camera",
+    {
+      "items": [
+        "exposure:camera"
+      ],
+      "size": 64,
+      "type": "item"
+    },
+    "The Exposure Camera needs rolls of film, either black and white or colour film will do."
+  ],
+  "icon": "exposure:camera",
+  "x": 8,
+  "y": 1,
+  "aliases": [
+    "exposure/polaroids"
+  ],
+  "tasks": [
+    {
+      "item": "exposure:camera",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "exposure:black_and_white_film",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "exposure:color_film",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

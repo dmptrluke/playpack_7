@@ -1,0 +1,27 @@
+{
+  "title": "Applied Beginnings",
+  "description": [
+    "Applied Energistics starts with a meteor!",
+    "",
+    "In older versions, you'd just go find one, but now you'll need a Meteorite Compass"
+  ],
+  "icon": "ae2:meteorite_compass",
+  "x": -5,
+  "y": 2,
+  "aliases": [
+    "applied_energistics/applied_beginnings"
+  ],
+  "tasks": [
+    {
+      "item": "ae2:meteorite_compass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:certus_quartz_crystal",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Driving the system",
+  "icon": "ae2:drive",
+  "x": 3,
+  "y": 2,
+  "tasks": [
+    {
+      "item": "ae2:drive",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:fluix_crystal",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

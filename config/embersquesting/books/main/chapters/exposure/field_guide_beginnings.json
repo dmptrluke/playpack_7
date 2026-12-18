@@ -1,0 +1,21 @@
+{
+  "title": "Field Guide Beginnings",
+  "description": [
+    "The Field Guide is a log of every living thing you can encounter on your journey here in Play Pack 7!",
+    "You can access your Field Guide at any time with F6.",
+    "",
+    "You can add items to your field guide in 3 ways.",
+    "",
+    "The first is by having an item in your inventory."
+  ],
+  "icon": "fieldguide:textures/item/field_guide.png",
+  "x": 4,
+  "y": 1,
+  "tasks": [
+    {
+      "advancement": "fieldguide:first_discovery",
+      "type": "advancement",
+      "title": "Make Your First Discovery"
+    }
+  ]
+}

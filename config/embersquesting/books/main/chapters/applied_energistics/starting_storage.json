@@ -1,0 +1,23 @@
+{
+  "title": "Starting Storage",
+  "icon": "ae2:item_storage_cell_1k",
+  "x": 3,
+  "y": 4,
+  "deps": {
+    "all": [
+      "applied_energistics/driving_the_system"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ae2:item_storage_cell_1k",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:cell_component_1k",
+      "type": "item"
+    }
+  ]
+}

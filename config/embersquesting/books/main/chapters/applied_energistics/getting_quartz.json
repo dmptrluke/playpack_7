@@ -1,0 +1,32 @@
+{
+  "title": "Getting Quartz",
+  "description": [
+    "In 1.19, AE2 changed how you get Certus Quartz. (No more Ore!)",
+    "Now, at each Meteorite will be 8 blocks of Budding Certus Quartz, these grow Certus Quartz Crystal Clusters which can be broken to gain a different amount of Certus Quartz Crystals.",
+    "",
+    "There are 4 tiers of Budding Certus Quartz:",
+    "Flawless, Flawed, Chipped & Damaged",
+    "",
+    "Breaking one without silk touch will make it lose a tier, except Flawless which will be lost regardless.",
+    "",
+    "Budding Certus Quartz slowly generates new clusters of Certus Quartz to be broken and used."
+  ],
+  "icon": "ae2:certus_quartz_crystal",
+  "x": -1,
+  "y": 2,
+  "tasks": [
+    {
+      "keep": true,
+      "filter": "and(or(item_tag(forge:budding)) mod(ae2))",
+      "item": "ae2:flawless_budding_quartz",
+      "type": "item",
+      "title": "Gather Budding Certus Quartz"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:quartz_block",
+      "type": "item"
+    }
+  ]
+}

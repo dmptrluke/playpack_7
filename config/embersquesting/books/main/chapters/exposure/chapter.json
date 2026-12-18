@@ -1,0 +1,7 @@
+{
+  "title": "The Field Guide",
+  "icon": "fieldguide:textures/item/field_guide.png",
+  "scope": "team",
+  "group": "adventure",
+  "world": "eqpack:exposure"
+}

@@ -1,0 +1,103 @@
+{
+  "form": "island",
+  "match": {
+    "priority": 10,
+    "icons": [
+      "planks",
+      "_log",
+      "_wood",
+      "bookshelf",
+      "barrel"
+    ],
+    "grounds": [
+      "planks",
+      "_log",
+      "_wood",
+      "bookshelf",
+      "barrel"
+    ]
+  },
+  "sky": {
+    "colors": [
+      "#1A2230",
+      "#3A4458",
+      "#2A3244",
+      "#1A2030",
+      "#0E121C"
+    ],
+    "daylit": false,
+    "clouds": {
+      "color": "#2C3548",
+      "opacity": 0.6
+    }
+  },
+  "terrain": {
+    "top": "minecraft:spruce_planks",
+    "under": "minecraft:stone_bricks",
+    "deep": "minecraft:stone_bricks",
+    "tip": "minecraft:cobblestone",
+    "ores": [
+      "minecraft:cracked_stone_bricks",
+      "minecraft:mossy_stone_bricks",
+      "minecraft:cobblestone"
+    ],
+    "plinth": "minecraft:smooth_stone",
+    "bed": "minecraft:gravel"
+  },
+  "land": {
+    "relief": 0.0,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:polished_andesite",
+    "marker": "minecraft:cobblestone",
+    "loose": "minecraft:gravel"
+  },
+  "pedestal": {
+    "post": "minecraft:stone_brick_wall",
+    "cap": "minecraft:spruce_slab",
+    "goal": "minecraft:chiseled_stone_bricks",
+    "challenge": "minecraft:copper_block",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "white",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:workshop"
+    },
+    {
+      "type": "structure",
+      "id": "eqpack:structures/ae2.nbt",
+      "count": 1,
+      "at": [
+        -1,
+        -4
+      ]
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:villager",
+      "move": "walk",
+      "per": 120,
+      "max": 3,
+      "variant": "smiths"
+    },
+    {
+      "type": "minecraft:iron_golem",
+      "move": "walk",
+      "per": 300,
+      "max": 1
+    }
+  ],
+  "particles": {
+    "style": "motes",
+    "count": 16,
+    "color": "#FFFFFF"
+  },
+  "name": "AE2"
+}

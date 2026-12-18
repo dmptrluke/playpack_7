@@ -6,5 +6,6 @@
   "group": "everyday_life",
   "defaults": {
     "progression": "flexible"
-  }
+  },
+  "world": "eqpack:builders"
 }

@@ -1,0 +1,30 @@
+{
+  "title": "Beginning to Brew",
+  "description": [
+    "<center>To get started brewing, you'll need a Keg!",
+    "It's the base of all liquid recipes for Brewing & Chewing!</center>"
+  ],
+  "icon": "brewinandchewin:keg",
+  "x": 6,
+  "y": 6,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "brewinandchewin:keg",
+      "type": "item",
+      "title": "Beginning to Brew"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "brewinandchewin:coaster",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}
