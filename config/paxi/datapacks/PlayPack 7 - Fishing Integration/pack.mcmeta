@@ -14,10 +14,6 @@
         "path": "starcatcher/fish/message/wither\\.json"
       },
       {
-        "namespace": "selling_bin",
-        "path": "recipes/selling_bin\\.json"
-      },
-      {
         "namespace": "tconstruct",
         "path": "recipes/tools/building/fishing_rod\\.json"
       },

@@ -2,7 +2,6 @@
 
 JEIEvents.hideItems(event => {
 
-    event.hide('selling_bin:selling_bin');
     event.hide('tconstruct:fishing_rod');
 
     // weird rotating wood
