@@ -2,5 +2,11 @@
   "pack": {
     "pack_format": 15,
     "description": "PlayPack 7 - Technology Progression"
+  },
+  "filter": {
+    "block": [
+      { "namespace": "mekanism", "path": "^recipes/upgrade/anchor\\.json$" },
+      { "namespace": "mekanism", "path": "^advancements/stabilizing_chunks\\.json$" }
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "WCL",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass/silica"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    }
+  },
+  "result": {
+    "item": "mekanism:upgrade_stone_generator",
+    "count": 2
+  }
+}

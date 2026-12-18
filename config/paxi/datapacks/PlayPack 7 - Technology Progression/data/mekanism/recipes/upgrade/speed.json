@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GDG",
+    "ACA",
+    "GDG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass/silica"
+    },
+    "C": {
+      "tag": "forge:circuits/elite"
+    },
+    "D": {
+      "tag": "forge:dusts/osmium"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    }
+  },
+  "result": {
+    "item": "mekanism:upgrade_speed",
+    "count": 2
+  }
+}

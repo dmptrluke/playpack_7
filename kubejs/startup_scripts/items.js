@@ -24,3 +24,8 @@ ItemEvents.modification(event => {
 StartupEvents.modifyCreativeTab('minecraft:spawn_eggs', event => {
     event.remove('guardvillagers:illusioner_spawn_egg');
 });
+
+// Anchor Upgrades have no effect with Mekanism chunk loading disabled.
+StartupEvents.modifyCreativeTab('mekanism:mekanism', event => {
+    event.remove('mekanism:upgrade_anchor');
+});

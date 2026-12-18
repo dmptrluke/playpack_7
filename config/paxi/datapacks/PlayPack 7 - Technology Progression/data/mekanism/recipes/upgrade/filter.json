@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GDG",
+    "ACA",
+    "GDG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass/silica"
+    },
+    "C": {
+      "tag": "forge:circuits/advanced"
+    },
+    "D": {
+      "tag": "forge:dusts/tin"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    }
+  },
+  "result": {
+    "item": "mekanism:upgrade_filter",
+    "count": 2
+  }
+}

@@ -3,6 +3,7 @@
 JEIEvents.hideItems(event => {
 
     event.hide('tconstruct:fishing_rod');
+    event.hide('mekanism:upgrade_anchor');
 
     // weird rotating wood
     event.hide('everycomp:all_woods');
