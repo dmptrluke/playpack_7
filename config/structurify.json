@@ -508,7 +508,7 @@
     },
     {
       "name": "minecraft:villages",
-      "spacing": 38,
+      "spacing": 46,
       "separation": 9,
       "override_global_spacing_and_separation_modifier": true
     },
