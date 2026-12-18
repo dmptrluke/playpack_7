@@ -1,0 +1,19 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    {
+      "item": "minecraft:calcite"
+    },
+    {
+      "item": "minecraft:basalt"
+    },
+    {
+      "tag": "forge:nuggets/iron"
+    }
+  ],
+  "energy": 5000000,
+  "result": {
+    "item": "create:crimsite",
+    "count": 2
+  }
+}

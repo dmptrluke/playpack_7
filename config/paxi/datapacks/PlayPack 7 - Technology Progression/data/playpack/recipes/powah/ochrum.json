@@ -1,0 +1,19 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    {
+      "item": "minecraft:calcite"
+    },
+    {
+      "item": "minecraft:basalt"
+    },
+    {
+      "tag": "forge:nuggets/gold"
+    }
+  ],
+  "energy": 5000000,
+  "result": {
+    "item": "create:ochrum",
+    "count": 2
+  }
+}

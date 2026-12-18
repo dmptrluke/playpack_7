@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RPR",
+    "CXC",
+    "RIR"
+  ],
+  "key": {
+    "R": {
+      "item": "powah:reactor_blazing"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "powah:capacitor_niotic"
+    },
+    "X": {
+      "item": "powah:uraninite"
+    },
+    "I": {
+      "item": "thermal:upgrade_augment_2"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_niotic",
+    "count": 4
+  }
+}

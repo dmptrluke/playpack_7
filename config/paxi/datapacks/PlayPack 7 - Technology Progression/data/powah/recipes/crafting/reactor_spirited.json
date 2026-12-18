@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RER",
+    "CXC",
+    "RPR"
+  ],
+  "key": {
+    "R": {
+      "item": "powah:reactor_niotic"
+    },
+    "E": {
+      "item": "ae2:engineering_processor"
+    },
+    "C": {
+      "item": "powah:capacitor_spirited"
+    },
+    "X": {
+      "item": "powah:uraninite"
+    },
+    "P": {
+      "item": "ae2:calculation_processor"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_spirited",
+    "count": 4
+  }
+}

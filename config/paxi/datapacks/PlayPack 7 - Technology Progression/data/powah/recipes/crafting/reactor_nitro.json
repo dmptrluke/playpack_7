@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RUR",
+    "CXC",
+    "RHR"
+  ],
+  "key": {
+    "R": {
+      "item": "powah:reactor_spirited"
+    },
+    "U": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "C": {
+      "item": "powah:capacitor_nitro"
+    },
+    "X": {
+      "item": "powah:uraninite"
+    },
+    "H": {
+      "item": "mekanism:hdpe_sheet"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_nitro",
+    "count": 4
+  }
+}
