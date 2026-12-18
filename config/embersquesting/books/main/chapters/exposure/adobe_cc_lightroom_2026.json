@@ -23,7 +23,6 @@
     },
     {
       "filter": "or(item(exposure:developed_black_and_white_film) item(exposure:developed_color_film))",
-      "item": "exposure:developed_black_and_white_film",
       "type": "item",
       "title": "Gather 1x Developed Film"
     }

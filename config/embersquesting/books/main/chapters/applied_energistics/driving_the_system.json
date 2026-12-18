@@ -1,8 +1,18 @@
 {
-  "title": "Driving the system",
+  "title": "Driving the System",
+  "description": [
+    "An ME Drive holds up to ten storage cells. A drive alone doesn't store items: you'll need cells, power and a terminal to use it.",
+    "",
+    "Connect the drive and a terminal with ME cable, and supply power through an Energy Acceptor or ME Controller. A small network can work without a controller."
+  ],
   "icon": "ae2:drive",
   "x": 3,
   "y": 2,
+  "deps": {
+    "all": [
+      "applied_energistics/inscriber"
+    ]
+  },
   "tasks": [
     {
       "item": "ae2:drive",

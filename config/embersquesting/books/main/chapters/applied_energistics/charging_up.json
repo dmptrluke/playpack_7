@@ -1,5 +1,10 @@
 {
   "title": "Charging Up!",
+  "description": [
+    "Build a Charger to prepare the tools and materials you'll need for Applied Energistics.",
+    "",
+    "Place an AE2 crank on its top or bottom and turn it by hand, or supply it with AE or Forge Energy. Put a regular compass inside to make a Meteorite Compass."
+  ],
   "icon": "ae2:charger",
   "x": -7,
   "y": 2,
@@ -11,7 +16,7 @@
   ],
   "rewards": [
     {
-      "item": "supplementaries:crank",
+      "item": "ae2:crank",
       "type": "item"
     }
   ]

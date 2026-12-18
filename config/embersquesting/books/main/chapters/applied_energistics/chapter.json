@@ -3,5 +3,6 @@
   "icon": "ae2:controller",
   "scope": "team",
   "group": "everyday_life",
-  "world": "eqpack:ae2"
+  "world": "eqpack:ae2",
+  "world_reveal": false
 }

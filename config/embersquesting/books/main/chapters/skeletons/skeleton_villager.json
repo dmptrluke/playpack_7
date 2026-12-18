@@ -6,6 +6,7 @@
   "tasks": [
     {
       "entity": "savage_and_ravage:skeleton_villager",
+      "count": 5,
       "type": "kill"
     }
   ],

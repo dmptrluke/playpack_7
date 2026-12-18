@@ -1,9 +1,9 @@
 {
   "title": "Applied Beginnings",
   "description": [
-    "Applied Energistics starts with a meteor!",
+    "The journey into Applied Energistics begins with a meteorite.",
     "",
-    "In older versions, you'd just go find one, but now you'll need a Meteorite Compass"
+    "Charge a regular compass in your Charger to make a Meteorite Compass. Follow it to a meteorite, then mine toward its centre to find Certus Quartz and a Mysterious Cube."
   ],
   "icon": "ae2:meteorite_compass",
   "x": -5,
@@ -11,6 +11,11 @@
   "aliases": [
     "applied_energistics/applied_beginnings"
   ],
+  "deps": {
+    "all": [
+      "applied_energistics/charging_up"
+    ]
+  },
   "tasks": [
     {
       "item": "ae2:meteorite_compass",

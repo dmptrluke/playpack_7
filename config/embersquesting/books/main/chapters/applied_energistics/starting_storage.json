@@ -1,5 +1,10 @@
 {
   "title": "Starting Storage",
+  "description": [
+    "Place a 1k item storage cell in your ME Drive, then access it through a powered network's terminal.",
+    "",
+    "Cells are limited by both capacity and item types: even a larger item cell holds at most 63 different types. Add more cells as your collection grows."
+  ],
   "icon": "ae2:item_storage_cell_1k",
   "x": 3,
   "y": 4,

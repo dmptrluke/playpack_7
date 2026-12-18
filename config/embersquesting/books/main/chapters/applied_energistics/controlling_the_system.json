@@ -1,8 +1,18 @@
 {
-  "title": "Controlling The System",
+  "title": "Controlling the System",
+  "description": [
+    "An ME Controller lets your network grow beyond the eight channels available to a controllerless network. It can also accept power for the network.",
+    "",
+    "Connect devices and cables to the controller, then use smart cables to help see how channels are being used. A controller is helpful for expansion, but isn't required for a small starter network."
+  ],
   "icon": "ae2:controller",
   "x": 1,
   "y": 2,
+  "deps": {
+    "all": [
+      "applied_energistics/inscriber"
+    ]
+  },
   "tasks": [
     {
       "item": "ae2:controller",
