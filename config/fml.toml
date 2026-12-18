@@ -11,7 +11,7 @@ earlyWindowProvider = "fmlearlywindow"
 #Early window width
 earlyWindowWidth = 1280
 #Early window starts maximized
-earlyWindowMaximized = false
+earlyWindowMaximized = true
 #Default config path for servers
 defaultConfigPath = "defaultconfigs"
 #Disables Optimized DFU client-side - already disabled on servers
