@@ -113,6 +113,8 @@ key_key.immersive_aircraft.fallback_control_push:key.keyboard.unknown:NONE
 key_key.immersive_aircraft.fallback_use:key.keyboard.unknown:NONE
 key_key.immersive_aircraft.dismount:key.keyboard.end:NONE
 key_key.immersive_aircraft.boost:key.keyboard.j:NONE
+key_key.immersive_aircraft.mouse_control:key.keyboard.enter:NONE
+key_key.immersive_aircraft.free_look:key.keyboard.left.alt:NONE
 key_gui.xaero_open_map:key.keyboard.m:NONE
 key_gui.xaero_open_settings:key.keyboard.unknown:NONE
 key_gui.xaero_map_zoom_in:key.keyboard.unknown:NONE
