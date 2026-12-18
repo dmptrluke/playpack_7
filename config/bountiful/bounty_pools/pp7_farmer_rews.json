@@ -106,6 +106,33 @@
       "unitWorth": 100,
       "rarity": "UNCOMMON"
     },
+    "item_farmersdelight_onion": {
+      "type": "item",
+      "content": "farmersdelight:onion",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30
+    },
+    "item_farmersdelight_wooden_basket": {
+      "type": "item",
+      "content": "farmersdelight:wooden_basket",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 150
+    },
+    "item_farmersdelight_horse_feed": {
+      "type": "item",
+      "content": "farmersdelight:horse_feed",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 140
+    },
     "item_culturaldelights_cucumber_seeds": {
       "type": "item",
       "content": "culturaldelights:cucumber_seeds",
@@ -162,6 +189,22 @@
       },
       "unitWorth": 60,
       "rarity": "UNCOMMON"
+    },
+    "item_culturaldelights_avocado_pit": {
+      "type": "item",
+      "content": "culturaldelights:avocado_pit",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 65,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "culturaldelights:avocado"
+        }
+      ]
     },
     "item_rusticdelight_bell_pepper_seeds": {
       "type": "item",
@@ -321,6 +364,22 @@
       "unitWorth": 65,
       "rarity": "UNCOMMON"
     },
+    "item_neapolitan_banana_frond": {
+      "type": "item",
+      "content": "neapolitan:banana_frond",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 75,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "neapolitan:banana"
+        }
+      ]
+    },
     "item_environmental_plum_sapling": {
       "type": "item",
       "content": "environmental:plum_sapling",
@@ -388,6 +447,15 @@
       "unitWorth": 250,
       "rarity": "UNCOMMON"
     },
+    "item_supplementaries_flower_box": {
+      "type": "item",
+      "content": "supplementaries:flower_box",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 20
+    },
     "item_mynethersdelight_letios_compost": {
       "type": "item",
       "content": "mynethersdelight:letios_compost",
@@ -427,6 +495,99 @@
       "unitWorth": 170,
       "rarity": "RARE"
     },
+    "item_atmospheric_currant_seedling": {
+      "type": "item",
+      "content": "atmospheric:currant_seedling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 100
+    },
+    "item_atmospheric_passion_vine": {
+      "type": "item",
+      "content": "atmospheric:passion_vine",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60,
+      "rarity": "UNCOMMON"
+    },
+    "item_berry_good_sweet_berry_pips": {
+      "type": "item",
+      "content": "berry_good:sweet_berry_pips",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 30
+    },
+    "item_berry_good_glow_berry_pips": {
+      "type": "item",
+      "content": "berry_good:glow_berry_pips",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 45,
+      "rarity": "UNCOMMON"
+    },
+    "item_windswept_wild_berry_pips": {
+      "type": "item",
+      "content": "windswept:wild_berry_pips",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 35
+    },
+    "item_windswept_ginger_root": {
+      "type": "item",
+      "content": "windswept:ginger_root",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 40,
+      "rarity": "UNCOMMON"
+    },
+    "item_windswept_chestnut_sapling": {
+      "type": "item",
+      "content": "windswept:chestnut_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "forbids": [
+        {
+          "type": "item",
+          "content": "windswept:chestnuts"
+        }
+      ]
+    },
+    "item_quark_seed_pouch": {
+      "type": "item",
+      "content": "quark:seed_pouch",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON"
+    },
+    "item_thermal_phytogro": {
+      "type": "item",
+      "content": "thermal:phytogro",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 40,
+      "rarity": "UNCOMMON"
+    },
     "item_minecraft_bone_meal": {
       "type": "item",
       "content": "minecraft:bone_meal",
@@ -435,6 +596,67 @@
         "max": 24
       },
       "unitWorth": 15
+    },
+    "item_minecraft_cherry_sapling": {
+      "type": "item",
+      "content": "minecraft:cherry_sapling",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 100,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "environmental:cherries"
+        }
+      ]
+    },
+    "item_minecraft_cocoa_beans": {
+      "type": "item",
+      "content": "minecraft:cocoa_beans",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25
+    },
+    "item_minecraft_bamboo": {
+      "type": "item",
+      "content": "minecraft:bamboo",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 12
+    },
+    "item_minecraft_honeycomb": {
+      "type": "item",
+      "content": "minecraft:honeycomb",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 35
+    },
+    "item_minecraft_beehive": {
+      "type": "item",
+      "content": "minecraft:beehive",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 180,
+      "rarity": "UNCOMMON"
+    },
+    "item_minecraft_lead": {
+      "type": "item",
+      "content": "minecraft:lead",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60
     }
   }
 }
