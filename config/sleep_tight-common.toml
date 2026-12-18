@@ -35,7 +35,7 @@
 [bedbugs]
 	#Base spawn chance every time you wake up, increases with difficulty
 	#Range: 0.0 ~ 1.0
-	spawn_chance = 0.11
+	spawn_chance = 0.02
 	#max radius at which they can spawn
 	#Range: 1 ~ 64
 	max_spawn_radius = 24
@@ -44,12 +44,12 @@
 	min_spawn_radius = 12
 	#Max light level that a bedbug can spawn at
 	#Range: 0 ~ 15
-	max_allowed_light_level = 15
+	max_allowed_light_level = 0
 	#The game will perform x attempts to spawn a bedbug around each player when they wake up. This already takes into account the chance config.High values will decrease failed attempts
 	#Range: 0 ~ 1000
 	tries = 20
 	#Prevents bedbugs when using dream essence
-	prevented_by_dream_essence = false
+	prevented_by_dream_essence = true
 	#Only spawns bedbugs when sleeping in your home bed
 	only_when_in_home_bed = false
 	#Turns off bedbug spawning entirely. Bedbugs will still exist as a mob and can be spawned with eggs
@@ -58,7 +58,7 @@
 	#Range: 0.0 ~ 1.0
 	mansion_infestation_chance = 0.5
 	#Enables phantom-style ambient bedbug spawning while awake (requires consistent recent sleep, opposite of phantoms)
-	ambient_spawner = true
+	ambient_spawner = false
 	#Consecutive nights slept before ambient bedbugs can appear (phantoms use ~3 nights without sleep)
 	#Range: 1 ~ 50
 	ambient_min_consecutive_nights = 3
@@ -92,7 +92,7 @@
 	effect_clearing = "MAX"
 	#
 	#Allowed Values: ALL, BENEFICIAL, HARMFUL, NEUTRAL
-	effect_clearing_types = "ALL"
+	effect_clearing_types = "HARMFUL"
 
 	#Effects to apply when player wakes up. You can add more entries, this is a list
 	[[sleep_benefits.effects_on_wake_up]]
@@ -104,13 +104,13 @@
 [sleep_penalties]
 	apply_to_beds = true
 	apply_to_hammock = true
-	apply_to_night_bags = true
+	apply_to_night_bags = false
 	#Method to calculate hunger loss. Can be based off time slept, difficulty or constant
 	#Allowed Values: CONSTANT, TIME_BASED, DIFFICULTY_BASED, TIME_DIFFICULTY_BASED
 	consumed_hunger_mode = "TIME_DIFFICULTY_BASED"
 	#Base hunger decrement value. Depends on other config. Set to 0 to disable
 	#Range: 0.0 ~ 20.0
-	base_value = 5.0
+	base_value = 2.0
 	#Applies a cost, like hunger loss, every time you sleep
 	enabled = true
 
@@ -132,7 +132,7 @@
 	invigorated_effect_xp = 0.1
 	#Home bed level cap. Each night slept increases this number
 	#Range: 0 ~ 1000
-	max_level_cap = 100
+	max_level_cap = 17
 	#Makes respawning only possible when using your own Home Bed. Fight back the night!
 	only_respawn_in_home_bed = false
 	#Amount of nights needed to make a home bed start increasing levels. Set to -1 to effectively disable home bed leveling
@@ -158,7 +158,7 @@
 	#Range: 1.0 ~ 5.0
 	special_bed_nightmare_chance_mult = 1.2
 	#Sleeping too many nights in a row can end in a nightmare, waking you up early
-	enabled = true
+	enabled = false
 
 [wake_up_encounters]
 	#The game will perform x attempts to spawn a mod around each player every time they sleep.Increases likelihood of finding one. Note that actual value will also depend on local difficulty
