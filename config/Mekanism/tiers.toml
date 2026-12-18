@@ -112,21 +112,21 @@
 	#Induction
 	[tier.induction]
 		#Maximum number of Joules Basic induction cells can store.
-		basicStorage = "8000000000"
+		basicStorage = "800000000"
 		#Maximum number of Joules Advanced induction cells can store.
-		advancedStorage = "64000000000"
+		advancedStorage = "6400000000"
 		#Maximum number of Joules Elite induction cells can store.
-		eliteStorage = "512000000000"
+		eliteStorage = "51200000000"
 		#Maximum number of Joules Ultimate induction cells can store.
-		ultimateStorage = "4000000000000"
+		ultimateStorage = "400000000000"
 		#Maximum number of Joules Basic induction providers can output or accept.
-		basicOutput = "256000"
+		basicOutput = "25600"
 		#Maximum number of Joules Advanced induction providers can output or accept.
-		advancedOutput = "2048000"
+		advancedOutput = "204800"
 		#Maximum number of Joules Elite induction providers can output or accept.
-		eliteOutput = "16384000"
+		eliteOutput = "1638400"
 		#Maximum number of Joules Ultimate induction providers can output or accept.
-		ultimateOutput = "131072000"
+		ultimateOutput = "13107200"
 
 	#Transmitters
 	[tier.transmitters]
@@ -134,13 +134,13 @@
 		#Universal Cables
 		[tier.transmitters.energy]
 			#Internal buffer in Joules of each Basic universal cable.
-			basicCapacity = "8000"
+			basicCapacity = "4000"
 			#Internal buffer in Joules of each Advanced universal cable.
-			advancedCapacity = "128000"
+			advancedCapacity = "16000"
 			#Internal buffer in Joules of each Elite universal cable.
-			eliteCapacity = "1024000"
+			eliteCapacity = "128000"
 			#Internal buffer in Joules of each Ultimate universal cable.
-			ultimateCapacity = "8192000"
+			ultimateCapacity = "1280000"
 
 		#Mechanical Pipes
 		[tier.transmitters.fluid]

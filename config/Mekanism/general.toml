@@ -159,7 +159,7 @@
 	#Quantum Entangloporter Settings
 	[general.quantum_entangloporter]
 		#Maximum energy buffer (Mekanism Joules) of an Entangoloporter frequency - i.e. the maximum transfer per tick per frequency. Default is ultimate tier energy cube capacity.
-		energyBuffer = "256000000"
+		energyBuffer = "5120000"
 		#Maximum fluid buffer (mb) of an Entangoloporter frequency - i.e. the maximum transfer per tick per frequency. Default is ultimate tier tank capacity.
 		#Range: > 1
 		fluidBuffer = 256000
@@ -228,5 +228,5 @@
 		#Range: 1 ~ 9223372036854775807
 		outputTankCapacity = 1000
 		#Energy needed to process 1 mB of input (inputPerAntimatter * energyPerInput = energy to produce 1 mB of antimatter).
-		energyPerInput = "1000000"
+		energyPerInput = "100000"
 
