@@ -3306,6 +3306,43 @@
             ]
         },
         {
+            "pakku_id": "URgQrZG7kPG8BW0z",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "emi"
+            },
+            "name": {
+                "modrinth": "EMI"
+            },
+            "id": {
+                "modrinth": "fRiHVvU7"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "emi-1.1.24+1.20.1+forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/Axuu9I9R/emi-1.1.24+1.20.1+forge.jar",
+                    "id": "Axuu9I9R",
+                    "parent_id": "fRiHVvU7",
+                    "hashes": {
+                        "sha512": "02743be3476b7dc5668cedbcc5a6d384e9806981833926a83fed76a2800c44da33576e86308c058250718c128d58076f1b62bc53d200464326ace70a43229c8b",
+                        "sha1": "ea320200878e4a49196760234a22da763671520a"
+                    },
+                    "required_dependencies": [],
+                    "size": 1121750,
+                    "date_published": "2026-05-13T06:18:13.985192Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "AEYfxvvEHhbHhv2f",
             "type": "MOD",
             "side": "CLIENT",
