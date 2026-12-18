@@ -1,5 +1,5 @@
 biome,hosts,depth,temperature,humidity,erosion,continentalness,weirdness,intent
-quark:glimmering_weald,terralith:cave/deep_caves,,,,-0.16..-0.04,-1.2..0.75,,Keep a narrow Weald band at the shallow edge of Deep Caves.
-quark:glimmering_weald,terralith:cave/deep_caves,1.0001..1.2,,,-0.28..0.08,-1.2..0.75,,Widen the band one climate step below the edge.
-yungscavebiomes:lost_caves,terralith:cave/deep_caves,,0.15..1,-1..-0.07,,-0.19..1,,Spread sandstone caves through warm dry regions.
-yungscavebiomes:frosted_caves,terralith:cave/deep_caves,,-2..-0.44,,,-0.19..1,,Keep ice in the colder regions.
+quark:glimmering_weald,terralith:cave/deep_caves,,,,-0.16..-0.04,-1.2..0.75,,Keep the shallow range narrow to limit surface exposure. Weald takes priority over both other caves.
+quark:glimmering_weald,terralith:cave/deep_caves,1.0001..1.2,,,-0.28..0.08,-1.2..0.75,,Widen the erosion range only at greater depths so more Weald generates underground.
+yungscavebiomes:lost_caves,terralith:cave/deep_caves,,0.15..1,-1..-0.07,,-0.19..1,,Match Lost Caves to warm dry surface climates.
+yungscavebiomes:frosted_caves,terralith:cave/deep_caves,,-2..-0.44,,,-0.19..1,,Match Frosted Caves to cold surface climates regardless of humidity.

@@ -27,6 +27,11 @@ DATA = PACKS / "PlayPack 7 - Overworld Biomes/data"
 DIMENSION = "minecraft/dimension/overworld.json"
 # The climate boundaries in the CSV were drawn against Terralith 2.5.4.
 TERRALITH_SHA256 = "fe3b1c69549857d2fb02f2c7fc722c620c0725340744d97fa9aae6b2bf707fb9"
+MOONLIGHT_VALLEY = "terralith:moonlight_valley"
+VALLEY_REPLACEMENTS = {
+    "minecraft:plains", "terralith:steppe", "terralith:cold_shrubland",
+    "terralith:blooming_valley", "terralith:blooming_plateau",
+}
 AXES = ("temperature", "humidity", "continentalness", "erosion", "weirdness")
 CAVE_AXES = ("depth", "temperature", "humidity", "erosion", "continentalness", "weirdness")
 SLICES = re.compile(r"data/([a-z0-9_.-]+/blueprint/modded_biome_slices/[a-z0-9_./-]+\.json)")
@@ -146,7 +151,11 @@ def apply_rules(rows, targets, rules_file):
                 raise SystemExit(f"{where} wrong number of columns")
             hosts = set(rule["hosts"].split())
             biome = rule["biome"]
-            if not hosts or not hosts <= original or biome not in targets or biome in original:
+            # Redistribute Moonlight Valley last so earlier rules cannot claim its replacements.
+            if surface and biome in VALLEY_REPLACEMENTS:
+                if hosts != {MOONLIGHT_VALLEY} or biome not in original:
+                    raise SystemExit(f"{where} invalid Moonlight Valley replacement")
+            elif not hosts or not hosts <= original or biome not in targets or biome in original:
                 raise SystemExit(f"{where} invalid hosts or biome for {biome}")
             if not surface and hosts != {"terralith:cave/deep_caves"}:
                 raise SystemExit(f"{where} expected Deep Caves as the only host")
@@ -180,7 +189,12 @@ def apply_rules(rows, targets, rules_file):
                 raise SystemExit(f"{where} no matching range for {sorted(unused)}")
             rows = updated
 
-    missing = (original | targets) - {row["biome"] for row in rows}
+    present = {row["biome"] for row in rows}
+    if surface:
+        if MOONLIGHT_VALLEY in present:
+            raise SystemExit("Unassigned Moonlight Valley ranges")
+        original.remove(MOONLIGHT_VALLEY)
+    missing = (original | targets) - present
     if missing:
         raise SystemExit(f"Missing Overworld biomes: {sorted(missing)}")
     return rows
@@ -193,10 +207,15 @@ def generate(pack, output):
     surface = apply_rules(source["biomes"], regional, RULES)
     source["biomes"] = apply_rules(surface, {"quark:glimmering_weald", *CAVE_CREEPERS}, CAVE_RULES)
 
-    caves["terralith/tags/worldgen/biome/has_structure/mining_outpost.json"] = {
-        "replace": False, "values": list(CAVE_CREEPERS),
+    tags = {
+        "terralith/tags/worldgen/biome/has_structure/mining_outpost.json": {
+            "replace": False, "values": list(CAVE_CREEPERS),
+        },
+        "terralith/tags/worldgen/biome/has_structure/mage_tower.json": {
+            "replace": False, "values": ["terralith:moonlight_grove"],
+        },
     }
-    for path, definition in caves.items():
+    for path, definition in (caves | tags).items():
         target = output / path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(json.dumps(definition, indent=2) + "\n", encoding="utf-8")
