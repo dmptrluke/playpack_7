@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#idas:common",
+    "#idas:rare",
+    "#idas:small",
+    "#idas:underground",
+    "#idas:ocean",
+    "idas:abandoned_lighthouse",
+    "idas:ancient_portal/nether_ancient_portal",
+    "idas:necromancers_spire",
+    "idas:sunken_ship/sunken_ship_coral",
+    "idas:tudor_pub",
+    "idas:wacky_wares"
+  ]
+}

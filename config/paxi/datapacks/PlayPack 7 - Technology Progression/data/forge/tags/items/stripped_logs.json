@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "autumnity:stripped_maple_log",
+    "environmental:stripped_pine_log",
+    "environmental:stripped_plum_log",
+    "tconstruct:stripped_enderbark_log",
+    "thermal:stripped_rubberwood_log",
+    "upgrade_aquatic:stripped_driftwood_log",
+    "upgrade_aquatic:stripped_river_log"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Mechanical Press",
+  "description": [
+    "Place a Depot beneath a Mechanical Press, leaving one block of air between them.",
+    "",
+    "Power the Press and right-click the Depot with an Iron Ingot to make an Iron Sheet.",
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/mechanical_press",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/depot",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:mechanical_press",
+  "x": 0,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/changing_gears"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_press",
+      "type": "item"
+    },
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "item": "create:iron_sheet",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

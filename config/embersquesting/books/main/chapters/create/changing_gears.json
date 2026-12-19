@@ -1,0 +1,67 @@
+{
+  "title": "Changing Gears",
+  "description": [
+    "Two small Cogwheels placed next to each other spin in opposite directions.",
+    "",
+    "Place a small Cogwheel diagonally next to a powered Large Cogwheel to double the speed. Power the small one instead to halve it.",
+    {
+      "type": "scene",
+      "layers": [
+        ["L "],
+        [" C"]
+      ],
+      "key": {
+        "L": "create:large_cogwheel[axis=z]",
+        "C": "create:cogwheel[axis=z]"
+      },
+      "yaw": 76,
+      "pitch": 14,
+      "height": 122,
+      "materials": false
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/cogwheel",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/large_cogwheel",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:large_cogwheel",
+  "x": -2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/get_things_turning"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:cogwheel",
+      "type": "item"
+    },
+    {
+      "item": "create:large_cogwheel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:cogwheel",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "create:large_cogwheel",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

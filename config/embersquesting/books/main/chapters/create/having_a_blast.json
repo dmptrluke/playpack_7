@@ -1,0 +1,36 @@
+{
+  "title": "Having a Blast",
+  "description": [
+    "Bulk Blasting works much like Bulk Washing. Just swap the water for lava.",
+    "",
+    "Try putting a stack of Sand on the Depot to turn it into Glass without using any fuel.",
+    "",
+    "Be careful what you put in front of the Fan. Items that can't be smelted may be destroyed!"
+  ],
+  "icon": "minecraft:lava_bucket",
+  "x": 1,
+  "y": 4,
+  "deps": {
+    "all": [
+      "create/five_second_rule"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:glass",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "type": "checkmark",
+      "title": "No furnaces were involved in the making of this Glass"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:large_water_wheel",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

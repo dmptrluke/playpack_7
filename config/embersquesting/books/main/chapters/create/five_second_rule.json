@@ -1,0 +1,59 @@
+{
+  "title": "Five-Second Rule",
+  "description": [
+    "Blow air through water to wash items. Iron Bars keep the water in and let the air through.",
+    {
+      "type": "scene",
+      "layers": [
+        ["  BB ", " BBBD", "  BB "],
+        ["  GG ", "SFWI ", "  GG "]
+      ],
+      "key": {
+        "B": "minecraft:stone_bricks",
+        "D": "create:depot",
+        "G": "minecraft:glass",
+        "S": "create:shaft[axis=x]",
+        "F": "create:encased_fan[facing=east]",
+        "W": "minecraft:water",
+        "I": "minecraft:iron_bars[north=true,south=true]"
+      },
+      "yaw": 60,
+      "pitch": 25,
+      "height": 136,
+      "materials": false
+    },
+    "Put a stack of Gravel on the Depot. Each piece has a 25% chance of giving you Flint and a 12.5% chance of giving you an Iron Nugget.",
+    {
+      "recipe": {
+        "id": "create:splashing/gravel",
+        "category": "create:fan_washing"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "minecraft:flint",
+  "x": -1,
+  "y": 4,
+  "deps": {
+    "all": [
+      "create/encased_fan"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:flint",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "type": "checkmark",
+      "title": "I pinky promise I washed the Gravel"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:encased_fan",
+      "type": "item"
+    }
+  ]
+}

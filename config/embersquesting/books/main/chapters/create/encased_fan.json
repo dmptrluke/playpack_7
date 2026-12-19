@@ -1,0 +1,43 @@
+{
+  "title": "Encased Fan",
+  "description": [
+    "Connect a Shaft to the back of an Encased Fan to get it spinning.",
+    "",
+    "Depending on which way it's rotating, the Fan will either push or pull air. If it's blowing the wrong way, replace a section of Shaft with a Gearbox to reverse it.",
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/propeller",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/encased_fan",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:encased_fan",
+  "x": 0,
+  "y": 2,
+  "deps": {
+    "all": [
+      "create/mechanical_press"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:encased_fan",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:gearbox",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

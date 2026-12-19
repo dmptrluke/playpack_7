@@ -1,0 +1,43 @@
+{
+  "title": "Millstone",
+  "description": [
+    "Power a Millstone with a Cogwheel on its side or a Shaft underneath.",
+    "",
+    "Drop some Cobblestone into the top and right-click the Millstone to collect the Gravel once it's finished grinding.",
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/millstone",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:milling/cobblestone",
+        "category": "create:milling"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:millstone",
+  "x": -2,
+  "y": 2,
+  "deps": {
+    "all": [
+      "create/changing_gears"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:millstone",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:hopper",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

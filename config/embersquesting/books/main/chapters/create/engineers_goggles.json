@@ -1,0 +1,46 @@
+{
+  "title": "Engineer's Goggles",
+  "description": [
+    "Put on your Engineer's Goggles and look at your Water Wheel to see how much stress capacity it provides.",
+    "",
+    "Machines use some of that capacity, and running them faster uses more. If everything stops spinning, you might need another Water Wheel.",
+    {
+      "recipe": {
+        "id": "create:pressing/gold_ingot",
+        "category": "create:pressing"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/goggles",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:goggles",
+  "x": 0,
+  "y": -2,
+  "deps": {
+    "all": [
+      "create/mechanical_press"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:goggles",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:stressometer",
+      "type": "item"
+    },
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    }
+  ]
+}

@@ -1,14 +1,55 @@
 {
   "title": "Get Things Turning",
   "description": [
-    "A water wheel is an approachable source of rotational power. Shafts carry that power to your machines."
+    "Let water flow under a Water Wheel to get it spinning.",
+    {
+      "type": "scene",
+      "layers": [
+        ["BBBBBBB", "BBBBBBB", "BBBBBBB", "       "],
+        ["HPPPPPH", "B012345", "HLLPLLH", "       "],
+        ["       ", "   W   ", "   S   ", "   S   "]
+      ],
+      "key": {
+        "B": "minecraft:stone_bricks",
+        "P": "minecraft:spruce_planks",
+        "W": "create:water_wheel[facing=south]",
+        "S": "create:shaft[axis=z]",
+        "0": "minecraft:water[level=0]",
+        "1": "minecraft:water[level=1]",
+        "2": "minecraft:water[level=2]",
+        "3": "minecraft:water[level=3]",
+        "4": "minecraft:water[level=4]",
+        "5": "minecraft:water[level=5]",
+        "L": "minecraft:spruce_slab[type=bottom]",
+        "H": "minecraft:stripped_spruce_log[axis=y]"
+      },
+      "yaw": 56,
+      "pitch": 24,
+      "height": 170,
+      "materials": false
+    },
+    "Connect Shafts to the centre of the wheel to carry that rotation to your machines.",
+    {
+      "type": "recipe",
+      "recipe": {
+        "id": "create:crafting/kinetics/shaft",
+        "category": "minecraft:crafting"
+      }
+    },
+    {
+      "type": "recipe",
+      "recipe": {
+        "id": "create:crafting/kinetics/water_wheel",
+        "category": "minecraft:crafting"
+      }
+    }
   ],
   "icon": "create:water_wheel",
-  "x": 2,
+  "x": -4,
   "y": 0,
   "deps": {
     "all": [
-      "create/andesite_age"
+      "create/andesite_alloy"
     ]
   },
   "tasks": [
@@ -23,8 +64,7 @@
   ],
   "rewards": [
     {
-      "item": "create:shaft",
-      "count": 4,
+      "item": "create:wrench",
       "type": "item"
     }
   ]

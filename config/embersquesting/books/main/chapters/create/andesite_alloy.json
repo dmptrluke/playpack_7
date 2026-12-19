@@ -1,0 +1,48 @@
+{
+  "title": "Andesite Alloy",
+  "description": [
+    "You'll go through quite a bit of Andesite Alloy building your first few machines. You can use either iron or zinc nuggets.",
+    {
+      "recipe": {
+        "id": "create:crafting/materials/andesite_alloy",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/materials/andesite_alloy_from_zinc",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    "Right-click a stripped log with Andesite Alloy to make an Andesite Casing.",
+    {
+      "recipe": {
+        "id": "create:item_application/andesite_casing_from_log",
+        "category": "create:item_application"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:andesite_alloy",
+  "x": -6,
+  "y": 0,
+  "tasks": [
+    {
+      "item": "create:andesite_alloy",
+      "type": "item"
+    },
+    {
+      "item": "create:andesite_casing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_alloy",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

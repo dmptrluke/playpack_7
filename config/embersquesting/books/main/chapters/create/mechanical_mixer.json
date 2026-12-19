@@ -1,0 +1,61 @@
+{
+  "title": "Mechanical Mixer",
+  "description": [
+    "Place a Basin beneath a Mechanical Mixer, leaving one block of air between them.",
+    "",
+    "The Mixer needs at least 30 RPM to run. Use a Large Cogwheel to drive a small one, then repeat on the next shaft. That'll turn a Water Wheel's 8 RPM into 32 RPM.",
+    "",
+    "Try mixing Andesite with Iron or Zinc Nuggets. You'll get twice as much Andesite Alloy as you would by hand.",
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/mechanical_mixer",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:crafting/kinetics/basin",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "create:mixing/andesite_alloy_from_zinc",
+        "category": "create:mixing"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "create:mechanical_mixer",
+  "x": 2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/mechanical_press"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_mixer",
+      "type": "item"
+    },
+    {
+      "item": "create:basin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:andesite",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "create:zinc_nugget",
+      "count": 16,
+      "type": "item"
+    }
+  ]
+}
