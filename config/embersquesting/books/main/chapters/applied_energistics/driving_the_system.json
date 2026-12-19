@@ -1,16 +1,23 @@
 {
   "title": "Driving the System",
   "description": [
-    "An ME Drive holds up to ten storage cells. A drive alone doesn't store items: you'll need cells, power and a terminal to use it.",
+    "Connect your ME Drive to the Controller using some of your Fluix Cables.",
     "",
-    "Connect the drive and a terminal with ME cable, and supply power through an Energy Acceptor or ME Controller. A small network can work without a controller."
+    "Each Drive holds up to ten storage cells. You'll need at least one before you can start storing items.",
+    {
+      "recipe": {
+        "id": "ae2:network/blocks/storage_drive",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "ae2:drive",
   "x": 3,
   "y": 4,
   "deps": {
     "all": [
-      "applied_energistics/inscriber"
+      "applied_energistics/controlling_the_system"
     ]
   },
   "tasks": [
@@ -21,8 +28,7 @@
   ],
   "rewards": [
     {
-      "item": "ae2:fluix_crystal",
-      "count": 4,
+      "item": "ae2:network_tool",
       "type": "item"
     }
   ]

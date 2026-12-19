@@ -1,11 +1,19 @@
 {
   "title": "Putting the Presses to Work",
   "description": [
-    "Build an Inscriber using Create iron sheets, andesite casing, and some sticky pistons.",
+    "Make yourself an Inscriber and hook it up to power.",
     {
       "recipe": {
         "id": "ae2:network/blocks/inscribers",
         "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    "Put a press in the top slot and the material in the middle. Gold makes Logic Circuits, diamonds make Engineering Circuits and Certus Quartz makes Calculation Circuits.",
+    {
+      "recipe": {
+        "id": "ae2:inscriber/logic_processor_print",
+        "category": "ae2:inscriber"
       },
       "type": "recipe"
     }
@@ -21,6 +29,13 @@
   "tasks": [
     {
       "item": "ae2:inscriber",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 4,
       "type": "item"
     }
   ]

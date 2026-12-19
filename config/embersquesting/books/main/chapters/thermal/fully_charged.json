@@ -1,0 +1,35 @@
+{
+  "title": "Fully Charged",
+  "description": [
+    "Stick an Energy Cell between your Dynamo and your machines to store excess power for later.",
+    "",
+    "Configure the side facing your Dynamo as an input and the side facing your machines as an output.",
+    {
+      "recipe": {
+        "id": "thermal:energy_cell",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:energy_cell",
+  "x": 4,
+  "y": 0,
+  "deps": {
+    "all": [
+      "thermal/side_by_side"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "thermal:energy_cell",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:dynamo_stirling",
+      "type": "item"
+    }
+  ]
+}

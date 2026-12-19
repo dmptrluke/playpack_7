@@ -1,0 +1,29 @@
+{
+  "title": "Tapping In",
+  "description": [
+    "Grow the Rubberwood Sapling from your reward, then place an Arboreal Extractor against the base of the trunk.",
+    {
+      "recipe": {
+        "id": "thermal:device_tree_extractor",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    "It'll slowly collect Latex without any power. A bucket of Latex crafts into three Rubber."
+  ],
+  "icon": "thermal:device_tree_extractor",
+  "x": -4,
+  "y": 6,
+  "tasks": [
+    {
+      "item": "thermal:device_tree_extractor",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:rubberwood_sapling",
+      "type": "item"
+    }
+  ]
+}

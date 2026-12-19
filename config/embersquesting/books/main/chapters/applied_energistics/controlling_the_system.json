@@ -1,16 +1,29 @@
 {
   "title": "Controlling the System",
   "description": [
-    "An ME Controller lets your network grow beyond the eight channels available to a controllerless network. It can also accept power for the network.",
-    "",
-    "Connect devices and cables to the controller, then use smart cables to help see how channels are being used. A controller is helpful for expansion, but isn't required for a small starter network."
+    "Smelt the four blocks of Sky Stone you brought back. For Fluix, toss Charged Certus Quartz, Redstone Dust and Nether Quartz into water. You can charge more Certus Quartz in your Charger.",
+    {
+      "recipe": {
+        "id": "ae2:transform/fluix_crystals",
+        "category": "ae2:item_transformation"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "ae2:network/blocks/controller",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    "Power your ME Controller and leave room for cables. Each side provides 32 channels."
   ],
   "icon": "ae2:controller",
   "x": 1,
-  "y": 2,
+  "y": 4,
   "deps": {
     "all": [
-      "applied_energistics/inscriber"
+      "applied_energistics/some_assembly_required"
     ]
   },
   "tasks": [
@@ -21,8 +34,8 @@
   ],
   "rewards": [
     {
-      "item": "ae2:certus_quartz_crystal",
-      "count": 3,
+      "item": "ae2:fluix_glass_cable",
+      "count": 8,
       "type": "item"
     }
   ]

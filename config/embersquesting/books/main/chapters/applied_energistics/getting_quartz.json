@@ -1,11 +1,22 @@
 {
   "title": "Getting Quartz",
   "description": [
-    "Budding Certus Quartz inside meteorites grows crystal clusters. Harvest fully grown clusters for Certus Quartz crystals."
+    "Break the fully grown quartz clusters inside the meteorite to get Certus Quartz.",
+    "",
+    "Leave any Flawless Budding Certus Quartz where you found it. It'll grow crystals forever, and even Silk Touch will damage it.",
+    "",
+    "Got dust instead? Toss it into water with a Charged Certus Quartz Crystal.",
+    {
+      "recipe": {
+        "id": "ae2:transform/certus_quartz_crystals",
+        "category": "ae2:item_transformation"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "ae2:certus_quartz_crystal",
-  "x": -1,
-  "y": 2,
+  "x": -3,
+  "y": 0,
   "deps": {
     "all": [
       "applied_energistics/meteorite_compass"
@@ -21,7 +32,7 @@
   ],
   "rewards": [
     {
-      "item": "ae2:quartz_block",
+      "item": "ae2:flawed_budding_quartz",
       "type": "item"
     }
   ]

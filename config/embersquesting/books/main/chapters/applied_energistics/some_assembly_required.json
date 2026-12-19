@@ -1,0 +1,41 @@
+{
+  "title": "Some Assembly Required",
+  "description": [
+    "Set up two Deployers and a Mechanical Press over a moving belt, in that order.",
+    "",
+    "Start with Printed Silicon. Have the first Deployer add a printed circuit and the second add Redstone Dust. Any circuit works, but you'll need Engineering Processors for the Controller and Drive.",
+    {
+      "recipe": {
+        "id": "ae2:inscriber/engineering_processor",
+        "category": "create:sequenced_assembly"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "ae2:engineering_processor",
+  "x": 1,
+  "y": 6,
+  "deps": {
+    "all": [
+      "applied_energistics/silicon_valley"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "ae2:logic_processor",
+        "ae2:calculation_processor",
+        "ae2:engineering_processor"
+      ],
+      "type": "item",
+      "title": "Obtain any AE2 processor"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:silicon",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

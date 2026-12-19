@@ -1,0 +1,60 @@
+{
+  "title": "Timber!",
+  "description": [
+    "Run an Oak Log through the Sawmill to get six planks instead of the usual four, along with some Sawdust.",
+    {
+      "recipe": {
+        "id": "thermal:machine_sawmill",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:machine_sawmill",
+  "x": 2,
+  "y": 6,
+  "tasks": [
+    {
+      "item": "thermal:machine_sawmill",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "random",
+      "options": [
+        { "type": "item", "item": "autumnity:maple_sapling" },
+        { "type": "item", "item": "autumnity:red_maple_sapling" },
+        { "type": "item", "item": "autumnity:orange_maple_sapling" },
+        { "type": "item", "item": "autumnity:yellow_maple_sapling" }
+      ]
+    },
+    {
+      "type": "random",
+      "options": [
+        { "type": "item", "item": "quark:blue_blossom_sapling" },
+        { "type": "item", "item": "quark:lavender_blossom_sapling" },
+        { "type": "item", "item": "quark:red_blossom_sapling" },
+        { "type": "item", "item": "quark:yellow_blossom_sapling" }
+      ]
+    },
+    {
+      "type": "random",
+      "options": [
+        { "type": "item", "item": "atmospheric:rosewood_sapling" },
+        { "type": "item", "item": "atmospheric:morado_sapling" },
+        { "type": "item", "item": "atmospheric:yucca_sapling" },
+        { "type": "item", "item": "atmospheric:kousa_sapling" }
+      ]
+    },
+    {
+      "type": "random",
+      "options": [
+        { "type": "item", "item": "windswept:chestnut_sapling" },
+        { "type": "item", "item": "windswept:holly_sapling" },
+        { "type": "item", "item": "environmental:willow_sapling" },
+        { "type": "item", "item": "windswept:pine_sapling" }
+      ]
+    }
+  ]
+}

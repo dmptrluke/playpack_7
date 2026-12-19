@@ -1,0 +1,42 @@
+{
+  "title": "Under Pressure",
+  "description": [
+    "The Multiservo Press can flatten ingots into plates and make gears and coins using specialised dies.",
+    "",
+    "Combine equal parts Copper and Nickel in your Induction Smelter to make the Constantan you'll need to build one.",
+    {
+      "recipe": {
+        "id": "thermal:machines/smelter/smelter_alloy_constantan",
+        "category": "thermal:smelter"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "thermal:machine_press",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:machine_press",
+  "x": 0,
+  "y": 6,
+  "deps": {
+    "all": [
+      "thermal/heavy_metal"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "thermal:machine_press",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:press_gear_die",
+      "type": "item"
+    }
+  ]
+}

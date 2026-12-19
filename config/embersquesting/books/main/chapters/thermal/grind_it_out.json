@@ -1,26 +1,34 @@
 {
-  "title": "Ore to Dust",
+  "title": "Grind It Out",
   "description": [
-    "Process lead ore in a Pulverizer to get Thermal lead dust. Check JEI for the recipe's by-products and yield."
+    "Run your ores through a Pulverizer before smelting them to squeeze a little more out of each mining trip.",
+    "",
+    "You'll occasionally get useful by-products too, like Nickel Dust from Iron Ore.",
+    {
+      "recipe": {
+        "id": "thermal:machine_pulverizer",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
   ],
-  "icon": "thermal:lead_dust",
-  "x": 2,
-  "y": 0,
+  "icon": "thermal:machine_pulverizer",
+  "x": -2,
+  "y": 2,
   "deps": {
     "all": [
-      "thermal/thermal_foundations"
+      "thermal/live_wires"
     ]
   },
   "tasks": [
     {
-      "item": "thermal:lead_dust",
-      "count": 2,
+      "item": "thermal:machine_pulverizer",
       "type": "item"
     }
   ],
   "rewards": [
     {
-      "item": "minecraft:redstone",
+      "item": "minecraft:iron_ore",
       "count": 4,
       "type": "item"
     }

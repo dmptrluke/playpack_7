@@ -1,9 +1,15 @@
 {
-  "title": "Applied Beginnings",
+  "title": "Meteor Hunting",
   "description": [
-    "The journey into Applied Energistics begins with a meteorite.",
-    "",
-    "Charge a regular compass in your Charger to make a Meteorite Compass. Follow it to a meteorite, then mine toward its centre to find Certus Quartz and a Mysterious Cube."
+    "Pop a regular compass into your Charger to make a Meteorite Compass.",
+    {
+      "recipe": {
+        "id": "ae2:charger/meteorite_compass",
+        "category": "ae2:charger"
+      },
+      "type": "recipe"
+    },
+    "Follow the needle to the meteorite and dig towards the Mysterious Cube in the centre. Bring back four blocks of Sky Stone, too."
   ],
   "icon": "ae2:meteorite_compass",
   "x": -5,
@@ -24,8 +30,12 @@
   ],
   "rewards": [
     {
-      "item": "ae2:certus_quartz_crystal",
-      "count": 2,
+      "item": "ae2:charged_certus_quartz_crystal",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:cooked_beef",
+      "count": 4,
       "type": "item"
     }
   ]

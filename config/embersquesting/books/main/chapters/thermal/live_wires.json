@@ -1,0 +1,37 @@
+{
+  "title": "Live Wires",
+  "description": [
+    "Connect Fluxducts to the red coil on your Dynamo to carry power to your machines.",
+    "",
+    "They'll happily transfer power between machines from other mods too.",
+    {
+      "recipe": {
+        "id": "thermal:energy_duct_4",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:energy_duct",
+  "x": -4,
+  "y": 0,
+  "deps": {
+    "all": [
+      "thermal/getting_fired_up"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "thermal:energy_duct",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:energy_duct",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

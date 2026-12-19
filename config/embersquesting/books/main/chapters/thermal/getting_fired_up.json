@@ -1,0 +1,30 @@
+{
+  "title": "Getting Fired Up",
+  "description": [
+    "Chuck some coal or charcoal into a Stirling Dynamo to get things going.",
+    "",
+    "Power comes out of the red coil. You can rotate the Dynamo with a Crescent Hammer.",
+    {
+      "recipe": {
+        "id": "thermal:dynamo_stirling",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:dynamo_stirling",
+  "x": -6,
+  "y": 0,
+  "tasks": [
+    {
+      "item": "thermal:dynamo_stirling",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:wrench",
+      "type": "item"
+    }
+  ]
+}

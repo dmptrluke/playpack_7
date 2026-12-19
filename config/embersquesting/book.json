@@ -1,7 +1,10 @@
 {
   "style": "world",
   "inventory": {
-    "mode": "icon"
+    "mode": "ribbon",
+    "anchor": "top_left",
+    "color": "#E32B32",
+    "ribbon": "banner"
   },
   "groups": {
     "mob_murders": {

@@ -1,0 +1,35 @@
+{
+  "title": "Room for Improvement",
+  "description": [
+    "Slot a Hardened Integral Component into a machine to double its processing speed.",
+    "",
+    "You can also double the output of a Dynamo or the capacity and transfer rate of an Energy Cell.",
+    {
+      "recipe": {
+        "id": "thermal:augments/upgrade_augment_1",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:upgrade_augment_1",
+  "x": 6,
+  "y": 0,
+  "deps": {
+    "all": [
+      "thermal/fully_charged"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "thermal:upgrade_augment_1",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:upgrade_augment_1",
+      "type": "item"
+    }
+  ]
+}

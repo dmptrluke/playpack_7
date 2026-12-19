@@ -1,0 +1,42 @@
+{
+  "title": "Silicon Valley",
+  "description": [
+    "Run some Certus Quartz through a Millstone or a Mekanism Crusher, then smelt the dust.",
+    {
+      "recipe": {
+        "id": "ae2:smelting/silicon_from_certus_quartz_dust",
+        "category": "minecraft:smelting"
+      },
+      "type": "recipe"
+    },
+    "Use the Silicon Press in your Inscriber to make Printed Silicon. You'll need one for every processor.",
+    {
+      "recipe": {
+        "id": "ae2:inscriber/silicon_print",
+        "category": "ae2:inscriber"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "ae2:printed_silicon",
+  "x": -1,
+  "y": 6,
+  "deps": {
+    "all": [
+      "applied_energistics/inscriber"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ae2:printed_silicon",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

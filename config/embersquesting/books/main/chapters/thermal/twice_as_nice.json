@@ -1,0 +1,57 @@
+{
+  "title": "Twice as Nice",
+  "description": [
+    "Put one of your Iron Ore blocks through the Pulverizer. You'll get two Iron Dust to smelt into two ingots.",
+    {
+      "recipe": {
+        "id": "thermal:machines/pulverizer/pulverizer_iron_ore",
+        "category": "thermal:pulverizer"
+      },
+      "type": "recipe"
+    },
+    "Raw Iron gives you one dust with a 25% chance of a second."
+  ],
+  "icon": "thermal:iron_dust",
+  "x": 0,
+  "y": 0,
+  "deps": {
+    "all": [
+      "thermal/hot_stuff",
+      "thermal/grind_it_out"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "forge:dusts/iron",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ore",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ore",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "thermal:silver_ore",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "thermal:nickel_ore",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "thermal:lead_ore",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

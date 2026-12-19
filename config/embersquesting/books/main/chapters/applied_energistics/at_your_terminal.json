@@ -1,14 +1,21 @@
 {
   "title": "At Your Terminal",
   "description": [
-    "A crafting terminal combines an ME terminal with a crafting grid. It still needs to be connected to a powered ME network."
+    "Combine your ME Terminal with a Crafting Table and a Calculation Processor.",
+    {
+      "recipe": {
+        "id": "ae2:network/parts/terminals_crafting",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "ae2:crafting_terminal",
   "x": 5,
   "y": 6,
   "deps": {
     "all": [
-      "applied_energistics/starting_storage"
+      "applied_energistics/easy_access"
     ]
   },
   "tasks": [
@@ -19,8 +26,7 @@
   ],
   "rewards": [
     {
-      "item": "ae2:certus_quartz_crystal",
-      "count": 4,
+      "item": "ae2:item_storage_cell_1k",
       "type": "item"
     }
   ]

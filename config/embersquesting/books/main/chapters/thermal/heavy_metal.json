@@ -1,0 +1,43 @@
+{
+  "title": "Heavy Metal",
+  "description": [
+    "The Induction Smelter lets you make alloys directly from ingots, saving you the trouble of pulverising everything first.",
+    "",
+    "You'll need Invar to build one. Mix two Iron Dust with one Nickel Dust and smelt the resulting blend.",
+    {
+      "recipe": {
+        "id": "thermal:invar_dust_3",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    {
+      "recipe": {
+        "id": "thermal:machine_smelter",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:machine_smelter",
+  "x": -2,
+  "y": 6,
+  "tasks": [
+    {
+      "item": "thermal:machine_smelter",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "thermal:nickel_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

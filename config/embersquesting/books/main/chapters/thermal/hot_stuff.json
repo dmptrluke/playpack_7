@@ -1,0 +1,34 @@
+{
+  "title": "Hot Stuff",
+  "description": [
+    "Hook a Redstone Furnace up to your Fluxducts and it'll smelt anything a regular furnace can using power instead of fuel.",
+    {
+      "recipe": {
+        "id": "thermal:machine_furnace",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "thermal:machine_furnace",
+  "x": -2,
+  "y": -2,
+  "deps": {
+    "all": [
+      "thermal/live_wires"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "thermal:machine_furnace",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:raw_iron",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

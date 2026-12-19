@@ -1,9 +1,16 @@
 {
   "title": "Starting Storage",
   "description": [
-    "Place a 1k item storage cell in your ME Drive, then access it through a powered network's terminal.",
+    "Make a 1k Item Storage Cell and pop it into your ME Drive.",
     "",
-    "Cells are limited by both capacity and item types: even a larger item cell holds at most 63 different types. Add more cells as your collection grows."
+    "Each cell can hold up to 63 different item types, regardless of its size. A handful of smaller cells is often more useful than one big one.",
+    {
+      "recipe": {
+        "id": "ae2:network/cells/item_storage_cell_1k",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "ae2:item_storage_cell_1k",
   "x": 3,
@@ -21,7 +28,7 @@
   ],
   "rewards": [
     {
-      "item": "ae2:cell_component_1k",
+      "item": "ae2:item_storage_cell_1k",
       "type": "item"
     }
   ]

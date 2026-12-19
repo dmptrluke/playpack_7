@@ -1,0 +1,35 @@
+{
+  "title": "Easy Access",
+  "description": [
+    "Stick an ME Terminal on the side of a Fluix Cable connected to your network.",
+    "",
+    "Right-click the terminal to open it. You can shift-click items in and out of storage.",
+    {
+      "recipe": {
+        "id": "ae2:network/parts/terminals",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "ae2:terminal",
+  "x": 3,
+  "y": 8,
+  "deps": {
+    "all": [
+      "applied_energistics/starting_storage"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ae2:terminal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:calculation_processor",
+      "type": "item"
+    }
+  ]
+}

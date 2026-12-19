@@ -1,9 +1,16 @@
 {
   "title": "The Inscriber Presses",
   "description": [
-    "Break the Mysterious Cube at the centre of a meteorite to collect the four Inscriber Presses.",
+    "Break the Mysterious Cube without Silk Touch to get all four presses.",
     "",
-    "Each press makes a different printed component in a powered Inscriber. The presses are reusable, so keep them safe!"
+    "Need spares? Use a Deployer holding the original press on an Iron Sheet, then run it under a Mechanical Press.",
+    {
+      "recipe": {
+        "id": "ae2:inscriber/silicon_press",
+        "category": "create:sequenced_assembly"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "ae2:mysterious_cube",
   "x": -3,
@@ -36,19 +43,8 @@
   ],
   "rewards": [
     {
-      "item": "ae2:calculation_processor_press",
-      "type": "item"
-    },
-    {
-      "item": "ae2:engineering_processor_press",
-      "type": "item"
-    },
-    {
-      "item": "ae2:logic_processor_press",
-      "type": "item"
-    },
-    {
-      "item": "ae2:silicon_press",
+      "item": "minecraft:sticky_piston",
+      "count": 2,
       "type": "item"
     }
   ]

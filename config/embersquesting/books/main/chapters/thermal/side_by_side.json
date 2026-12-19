@@ -1,0 +1,47 @@
+{
+  "title": "Side by Side",
+  "description": [
+    "You can set Thermal machines to automatically pull items from a chest and push the results straight into the next machine.",
+    "",
+    "Put the Pulverizer to the left of the Redstone Furnace with a chest at each end.",
+    {
+      "type": "scene",
+      "layers": [
+        ["CPFC"]
+      ],
+      "key": {
+        "C": "minecraft:chest[facing=south]",
+        "P": "thermal:machine_pulverizer[facing=south]",
+        "F": "thermal:machine_furnace[facing=south]"
+      },
+      "yaw": 72,
+      "pitch": 22,
+      "height": 130,
+      "materials": false
+    },
+    "Open the Configuration tab on each machine. Set the left side to input and the right side to output, then turn on Auto-Input and Auto-Output.",
+    "",
+    "Drop some Iron Ore into the left chest. You should find ingots in the right one."
+  ],
+  "icon": "minecraft:chest",
+  "x": 2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "thermal/twice_as_nice"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Get ingots in the output chest"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "thermal:rubber",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}
