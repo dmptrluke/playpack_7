@@ -1,0 +1,26 @@
+{
+  "title": "In Control",
+  "description": [
+    "A Drawer Controller accesses nearby connected drawers from one point."
+  ],
+  "icon": "storagedrawers:controller",
+  "x": 6,
+  "deps": {
+    "all": [
+      "storage/compacting_drawer"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "storagedrawers:controller",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Pack It In",
+  "description": [
+    "A Traveler's Backpack gives you portable storage and tanks for liquid."
+  ],
+  "icon": "travelersbackpack:standard",
+  "y": 8,
+  "tasks": [
+    {
+      "item": "travelersbackpack:standard",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:leather",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

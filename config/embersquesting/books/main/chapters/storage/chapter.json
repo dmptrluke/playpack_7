@@ -1,0 +1,11 @@
+{
+  "title": "Storage Wars",
+  "icon": "ironchests:iron_chest",
+  "order": 14,
+  "scope": "team",
+  "group": "everyday_life",
+  "defaults": {
+    "progression": "flexible"
+  },
+  "world": "eqpack:storage"
+}

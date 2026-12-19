@@ -1,0 +1,31 @@
+{
+  "title": "Wireless Freedom",
+  "description": [
+    "Wireless terminals let you access your network on the move. They need a Wireless Access Point connected to your powered ME network."
+  ],
+  "icon": "ae2:wireless_terminal",
+  "x": 7,
+  "y": 8,
+  "deps": {
+    "all": [
+      "applied_energistics/at_your_terminal"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "ae2:wireless_terminal",
+        "ae2:wireless_crafting_terminal"
+      ],
+      "type": "item",
+      "title": "Get Any Wireless Terminal"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:fluix_crystal",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

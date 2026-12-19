@@ -1,0 +1,25 @@
+{
+  "title": "First Spark",
+  "description": [
+    "Choose a starter generator from Powah, Mekanism or Thermal. Each produces FE and can be used interchangeably."
+  ],
+  "icon": "powah:furnator_starter",
+  "tasks": [
+    {
+      "items": [
+        "powah:furnator_starter",
+        "mekanismgenerators:heat_generator",
+        "thermal:dynamo_stirling"
+      ],
+      "type": "item",
+      "title": "Make Any Starter Generator"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:coal",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Low Tide Landing",
+  "form": "island",
+  "match": {"priority": 0},
+  "sky": {"colors": ["#59A6CA", "#D8F2EB", "#9BD6D8", "#6DBCC9", "#327D9E"], "daylit": true, "clouds": {"color": "#F4FBF4", "opacity": 0.55}},
+  "terrain": {"top": "minecraft:sandstone", "under": "minecraft:clay", "deep": "minecraft:prismarine", "tip": "minecraft:stone", "ores": ["minecraft:gravel", "minecraft:clay", "minecraft:sandstone"], "plinth": "minecraft:sandstone", "fluid": "minecraft:water", "bed": "minecraft:sand"},
+  "land": {"relief": 0.05, "spread": 0.47, "ponds": 0.5, "river": 0.14, "pond_clear": 2.9},
+  "paths": {"laid": "minecraft:oak_planks", "marker": "minecraft:spruce_log", "loose": "minecraft:gravel"},
+  "pedestal": {"post": "minecraft:cobblestone_wall", "cap": "minecraft:oak_slab", "goal": "minecraft:chiseled_sandstone", "challenge": "minecraft:prismarine", "pad": "minecraft:lodestone"},
+  "banner": "light_blue",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_fishing.nbt", "at": [8, -7]}
+  ],
+  "particles": {"style": "motes", "count": 10, "color": "#C5F5FF"}
+}

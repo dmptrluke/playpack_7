@@ -1,0 +1,31 @@
+{
+  "title": "Enrich the Ore",
+  "description": [
+    "Connect the Enrichment Chamber to power. Its iron-ore recipe produces two Mekanism iron dust per ore."
+  ],
+  "icon": "mekanism:enrichment_chamber",
+  "x": 2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "mekanism/infused_with_possibility"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "mekanism:enrichment_chamber",
+      "type": "item"
+    },
+    {
+      "item": "mekanism:basic_universal_cable",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "mekanism:ingot_osmium",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

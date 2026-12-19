@@ -1,0 +1,33 @@
+{
+  "title": "Assembly Required",
+  "description": [
+    "Molecular Assemblers perform pattern crafts. A Crafting Unit is one of the parts used to build an ME Crafting CPU.",
+    "",
+    "For a full autocrafting setup, connect these to a powered ME network, configure patterns and attach a Pattern Provider to the machine or assembler."
+  ],
+  "icon": "ae2:molecular_assembler",
+  "x": 9,
+  "y": 6,
+  "deps": {
+    "all": [
+      "applied_energistics/pattern_recognition"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ae2:molecular_assembler",
+      "type": "item"
+    },
+    {
+      "item": "ae2:crafting_unit",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:fluix_crystal",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

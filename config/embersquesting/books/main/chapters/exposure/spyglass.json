@@ -16,5 +16,17 @@
       "item": "minecraft:spyglass",
       "type": "item"
     }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:paper",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:black_dye",
+      "count": 2,
+      "type": "item"
+    }
   ]
 }

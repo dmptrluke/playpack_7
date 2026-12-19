@@ -1,0 +1,22 @@
+{
+  "title": "Nature Calls",
+  "description": [
+    "A Nature's Compass can locate biomes you have not explored yet."
+  ],
+  "icon": "naturescompass:naturescompass",
+  "x": 2,
+  "y": 0,
+  "tasks": [
+    {
+      "item": "naturescompass:naturescompass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:map",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

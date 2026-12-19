@@ -1,0 +1,36 @@
+{
+  "title": "Chest Improvement",
+  "description": [
+    "Use an Iron Chests upgrade to convert a chest to a larger tier."
+  ],
+  "icon": "ironchests:iron_chest_upgrade",
+  "x": 2,
+  "y": 4,
+  "deps": {
+    "all": [
+      "storage/iron_chest_basics"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "ironchests:copper_chest_upgrade",
+        "ironchests:iron_chest_upgrade",
+        "ironchests:gold_chest_upgrade",
+        "ironchests:diamond_chest_upgrade",
+        "ironchests:obsidian_chest_upgrade",
+        "ironchests:netherite_chest_upgrade",
+        "ironchests:crystal_chest_upgrade"
+      ],
+      "type": "item",
+      "title": "Get Any Chest Upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

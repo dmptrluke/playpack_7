@@ -1,0 +1,40 @@
+{
+  "title": "Podium Polling!",
+  "description": [
+    "Finish a Starcatcher fishing tournament in first, second or third place."
+  ],
+  "icon": "starcatcher:trophy_iron",
+  "x": 2,
+  "y": 2,
+  "deps": {
+    "all": [
+      "fishing/reel_ambitious"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "starcatcher:tournament_top_3",
+      "type": "advancement",
+      "title": "Place Second or Third in a Tournament"
+    },
+    {
+      "advancement": "starcatcher:tournament_win",
+      "type": "advancement",
+      "title": "Win a Tournament"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:emerald",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "optional": true,
+  "complete": "any"
+}

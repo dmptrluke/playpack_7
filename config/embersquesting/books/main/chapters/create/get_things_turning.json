@@ -1,0 +1,31 @@
+{
+  "title": "Get Things Turning",
+  "description": [
+    "A water wheel is an approachable source of rotational power. Shafts carry that power to your machines."
+  ],
+  "icon": "create:water_wheel",
+  "x": 2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/andesite_age"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:water_wheel",
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

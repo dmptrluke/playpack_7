@@ -1,0 +1,23 @@
+{
+  "title": "Dungeon Tourism",
+  "description": [
+    "Explore any structure added by Integrated Dungeons and Structures."
+  ],
+  "icon": "minecraft:compass",
+  "x": 4,
+  "y": 0,
+  "tasks": [
+    {
+      "structure": "#playpack:idas_structures",
+      "type": "location",
+      "title": "Visit Any IDAS Structure"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:torch",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

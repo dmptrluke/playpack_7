@@ -1,0 +1,39 @@
+{
+  "title": "Handy Luggage",
+  "description": [
+    "Functional upgrades add useful features such as crafting, feeding, item pickup, smelting."
+  ],
+  "icon": "travelersbackpack:pickup_upgrade",
+  "x": 4,
+  "y": 8,
+  "deps": {
+    "all": [
+      "storage/backpack_tier_upgrade"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "travelersbackpack:crafting_upgrade",
+        "travelersbackpack:feeding_upgrade",
+        "travelersbackpack:pickup_upgrade",
+        "travelersbackpack:furnace_upgrade",
+        "travelersbackpack:blast_furnace_upgrade",
+        "travelersbackpack:smoker_upgrade",
+        "travelersbackpack:stonecutter_upgrade",
+        "travelersbackpack:anvil_upgrade",
+        "travelersbackpack:magnet_upgrade",
+        "travelersbackpack:tanks_upgrade"
+      ],
+      "type": "item",
+      "title": "Get Any Functional Backpack Upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

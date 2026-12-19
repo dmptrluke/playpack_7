@@ -1,0 +1,25 @@
+{
+  "title": "Bigger on the Inside",
+  "description": [
+    "Iron Chests offer larger storage than ordinary chests. Don't know why making it out of metal makes it bigger, but hey, it's a video game."
+  ],
+  "icon": "ironchests:iron_chest",
+  "y": 4,
+  "tasks": [
+    {
+      "items": [
+        "ironchests:copper_chest",
+        "ironchests:iron_chest"
+      ],
+      "type": "item",
+      "title": "Get a Copper or Iron Chest"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

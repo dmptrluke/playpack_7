@@ -1,0 +1,14 @@
+{
+  "name": "Skystone Test Range",
+  "form": "island",
+  "sky": {"colors": ["#17152E", "#47426E", "#34375E", "#222746", "#101427"], "daylit": false, "clouds": {"color": "#8D87AA", "opacity": 0.22}},
+  "terrain": {"top": "minecraft:polished_deepslate", "under": "ae2:smooth_sky_stone_block", "deep": "ae2:sky_stone_block", "tip": "minecraft:deepslate", "ores": ["ae2:fluix_block", "minecraft:amethyst_block"], "plinth": "ae2:quartz_block", "bed": "minecraft:tuff"},
+  "land": {"relief": 0.0, "spread": 0.46, "ponds": -0.5},
+  "paths": {"laid": "minecraft:polished_deepslate", "marker": "ae2:quartz_block", "loose": "minecraft:deepslate_tiles"},
+  "pedestal": {"post": "minecraft:polished_deepslate_wall", "cap": "minecraft:smooth_quartz_slab", "goal": "ae2:fluix_block", "challenge": "minecraft:amethyst_block", "pad": "minecraft:lodestone", "glow": "#B5ABFF"},
+  "banner": "purple",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_ae2.nbt", "at": [2, -6]}
+  ],
+  "particles": {"style": "motes", "count": 16, "color": "#B5ABFF"}
+}

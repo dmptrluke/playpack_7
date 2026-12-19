@@ -1,0 +1,15 @@
+{
+  "name": "Enrichment Bench",
+  "form": "island",
+  "match": {"priority": 0},
+  "sky": {"colors": ["#314854", "#B5D7D6", "#82B3BA", "#568996", "#2C4E5F"], "daylit": true, "clouds": {"color": "#D2E9E6", "opacity": 0.42}},
+  "terrain": {"top": "minecraft:smooth_stone", "under": "minecraft:polished_andesite", "deep": "minecraft:tuff", "tip": "minecraft:deepslate", "ores": ["mekanism:osmium_ore", "minecraft:iron_ore", "minecraft:redstone_ore"], "plinth": "minecraft:polished_andesite", "bed": "minecraft:gravel"},
+  "land": {"relief": 0.0, "spread": 0.34, "ponds": -0.5},
+  "paths": {"laid": "minecraft:polished_andesite", "marker": "minecraft:cyan_terracotta", "loose": "minecraft:gravel"},
+  "pedestal": {"post": "minecraft:stone_brick_wall", "cap": "minecraft:smooth_stone_slab", "goal": "minecraft:iron_block", "challenge": "minecraft:cyan_concrete", "pad": "minecraft:lodestone"},
+  "banner": "cyan",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_mekanism.nbt", "at": [5, -7]}
+  ],
+  "particles": {"style": "motes", "count": 12, "color": "#86EBE6"}
+}

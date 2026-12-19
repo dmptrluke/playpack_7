@@ -1,0 +1,26 @@
+{
+  "title": "Infused with Possibility",
+  "description": [
+    "Mekanism machines use Forge Energy. The Metallurgic Infuser combines materials with an infusion material; basic control circuits are an early use for it."
+  ],
+  "icon": "mekanism:metallurgic_infuser",
+  "x": 0,
+  "y": 0,
+  "tasks": [
+    {
+      "item": "mekanism:metallurgic_infuser",
+      "type": "item"
+    },
+    {
+      "item": "mekanism:basic_control_circuit",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

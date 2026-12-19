@@ -1,0 +1,27 @@
+{
+  "title": "Souvenir Shopping",
+  "description": [
+    "Relics equipment can be found in the world. Bring back any one of the relics."
+  ],
+  "icon": "relics:magic_mirror",
+  "x": 6,
+  "deps": {
+    "all": [
+      "travel/dungeon_tourism"
+    ]
+  },
+  "tasks": [
+    {
+      "filter": "and(mod(relics) not(item(relics:solid_snowball)) not(item(relics:relic_experience_bottle)) not(item(relics:researching_table)))",
+      "type": "item",
+      "title": "Find Any Relic"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:experience_bottle",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

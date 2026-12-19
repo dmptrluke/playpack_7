@@ -1,0 +1,11 @@
+{
+  "title": "Assembly Required",
+  "icon": "create:deployer",
+  "order": 11,
+  "scope": "team",
+  "group": "technology",
+  "defaults": {
+    "progression": "flexible"
+  },
+  "world": "eqpack:create"
+}

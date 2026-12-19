@@ -1,0 +1,30 @@
+{
+  "title": "Save It for Later",
+  "description": [
+    "Energy cells and energy cubes store FE for later use."
+  ],
+  "icon": "powah:energy_cell_starter",
+  "x": 4,
+  "deps": {
+    "all": [
+      "power/power_lines"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "powah:energy_cell_starter",
+        "mekanism:basic_energy_cube"
+      ],
+      "type": "item",
+      "title": "Get Any Starter Energy Storage"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

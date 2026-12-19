@@ -1,0 +1,23 @@
+{
+  "title": "There and Back Again",
+  "description": [
+    "Use a waystone to discover a fast-travel point."
+  ],
+  "icon": "waystones:waystone",
+  "x": 0,
+  "y": 0,
+  "tasks": [
+    {
+      "block": "waystones:waystone",
+      "type": "use_on_block",
+      "title": "Use a Waystone"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:bread",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Pattern Recognition",
+  "description": [
+    "Pattern Providers connect an ME network to machines and crafting blocks."
+  ],
+  "icon": "ae2:pattern_provider",
+  "x": 7,
+  "y": 6,
+  "deps": {
+    "all": [
+      "applied_energistics/at_your_terminal"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ae2:pattern_provider",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "ae2:fluix_crystal",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

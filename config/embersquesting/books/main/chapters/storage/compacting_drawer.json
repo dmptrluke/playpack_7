@@ -1,0 +1,33 @@
+{
+  "title": "Compact and Convenient",
+  "description": [
+    "Compacting Drawers convert between related materials, such as nuggets, ingots and blocks."
+  ],
+  "icon": "storagedrawers:compacting_drawers_3",
+  "x": 4,
+  "y": 0,
+  "deps": {
+    "all": [
+      "storage/drawer_upgrade"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "storagedrawers:compacting_drawers_2",
+        "storagedrawers:compacting_drawers_3",
+        "storagedrawers:compacting_half_drawers_2",
+        "storagedrawers:compacting_half_drawers_3"
+      ],
+      "type": "item",
+      "title": "Get Any Compacting Drawer"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

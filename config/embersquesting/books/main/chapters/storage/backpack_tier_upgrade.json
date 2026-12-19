@@ -1,0 +1,40 @@
+{
+  "title": "More Baggage",
+  "description": [
+    "Tier upgrades improve a Traveler's Backpack. The upgrade is applied to a backpack at a smithing table.",
+    {
+      "recipe": {
+        "id": "travelersbackpack:standard_smithing",
+        "category": "minecraft:smithing"
+      },
+      "type": "recipe"
+    }
+  ],
+  "icon": "travelersbackpack:iron_tier_upgrade",
+  "x": 2,
+  "y": 8,
+  "deps": {
+    "all": [
+      "storage/backpack_basics"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "travelersbackpack:iron_tier_upgrade",
+        "travelersbackpack:gold_tier_upgrade",
+        "travelersbackpack:diamond_tier_upgrade",
+        "travelersbackpack:netherite_tier_upgrade"
+      ],
+      "type": "item",
+      "title": "Get Any Backpack Tier Upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

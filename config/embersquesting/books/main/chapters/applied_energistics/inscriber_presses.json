@@ -3,21 +3,19 @@
   "description": [
     "Break the Mysterious Cube at the centre of a meteorite to collect the four Inscriber Presses.",
     "",
-    "Each press makes a different printed component in a powered Inscriber. The presses are reusable, so keep them safe!",
-    "",
-    "Need extra presses for a larger factory? Duplicate them using Create Sequenced Assembly. Check JEI for the recipes."
+    "Each press makes a different printed component in a powered Inscriber. The presses are reusable, so keep them safe!"
   ],
   "icon": "ae2:mysterious_cube",
   "x": -3,
   "y": 2,
-  "aliases": [
-    "applied_energistics/quest"
-  ],
   "deps": {
     "all": [
       "applied_energistics/meteorite_compass"
     ]
   },
+  "aliases": [
+    "applied_energistics/quest"
+  ],
   "tasks": [
     {
       "item": "ae2:calculation_processor_press",

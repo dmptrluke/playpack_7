@@ -1,0 +1,103 @@
+{
+  "title": "Local Special",
+  "description": [
+    "Some fish are only found in particular habitats. Catch any region-specific fish and bring it back."
+  ],
+  "icon": "starcatcher:frostjaw_trout",
+  "x": 4,
+  "deps": {
+    "all": [
+      "fishing/first_catch"
+    ]
+  },
+  "tasks": [
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:frostjaw_trout"
+      },
+      "type": "criterion",
+      "title": "Catch a Frostjaw Trout"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:frostgill_chub"
+      },
+      "type": "criterion",
+      "title": "Catch a Frostgill Chub"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:wintery_pike"
+      },
+      "type": "criterion",
+      "title": "Catch a Wintery Pike"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:petal_bass"
+      },
+      "type": "criterion",
+      "title": "Catch a Petal Bass"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:blossomfish"
+      },
+      "type": "criterion",
+      "title": "Catch a Blossomfish"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:sandtail"
+      },
+      "type": "criterion",
+      "title": "Catch a Sandtail"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:agave_bream"
+      },
+      "type": "criterion",
+      "title": "Catch an Agave Bream"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:lily_snapper"
+      },
+      "type": "criterion",
+      "title": "Catch a Lily Snapper"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:yellowstone_fish"
+      },
+      "type": "criterion",
+      "title": "Catch a Yellowstone Fish"
+    },
+    {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "fish": "starcatcher:dripfin"
+      },
+      "type": "criterion",
+      "title": "Catch a Dripfin"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:worm",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "complete": "any"
+}

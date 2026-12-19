@@ -1,0 +1,11 @@
+{
+  "title": "Mekanism",
+  "icon": "mekanism:enrichment_chamber",
+  "order": 13,
+  "scope": "team",
+  "group": "technology",
+  "defaults": {
+    "progression": "flexible"
+  },
+  "world": "eqpack:mekanism"
+}

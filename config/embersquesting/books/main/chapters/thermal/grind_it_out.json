@@ -1,0 +1,28 @@
+{
+  "title": "Ore to Dust",
+  "description": [
+    "Process lead ore in a Pulverizer to get Thermal lead dust. Check JEI for the recipe's by-products and yield."
+  ],
+  "icon": "thermal:lead_dust",
+  "x": 2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "thermal/thermal_foundations"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "thermal:lead_dust",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

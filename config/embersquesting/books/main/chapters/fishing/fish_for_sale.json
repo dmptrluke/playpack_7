@@ -1,0 +1,32 @@
+{
+  "title": "Fish for Sale",
+  "description": [
+    "Sell any Starcatcher fish in a Selling Bin. Toss a fish in the bin and get some Emeralds back!"
+  ],
+  "icon": "selling_bin:selling_bin",
+  "x": 8,
+  "deps": {
+    "all": [
+      "fishing/first_catch"
+    ]
+  },
+  "tasks": [
+    {
+      "trigger": "selling_bin:item_sold",
+      "conditions": {
+        "item": {
+          "tag": "starcatcher:starcaught_fishable_fish"
+        }
+      },
+      "type": "criterion",
+      "title": "Sell Any Starcatcher Fish"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:emerald",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

@@ -1,8 +1,9 @@
 {
   "title": "Applied Energistics",
   "icon": "ae2:controller",
+  "order": 10,
   "scope": "team",
-  "group": "everyday_life",
-  "world": "eqpack:ae2",
+  "group": "technology",
+  "world": "eqpack:ae2_workspace",
   "world_reveal": false
 }

@@ -1,11 +1,14 @@
 {
   "title": "Putting the Presses to Work",
   "description": [
-    "Build an Inscriber using Create iron sheets and an andesite casing. A Mechanical Press and a source of rotational power will help you get started.",
-    "",
-    "Supply the Inscriber with AE or Forge Energy. Use the matching press to make printed silicon and printed circuits; the press is not consumed.",
-    "",
-    "Finish each processor with Create Sequenced Assembly: deploy the printed circuit and redstone onto printed silicon, then press it. Check JEI for the exact recipes."
+    "Build an Inscriber using Create iron sheets, andesite casing, and some sticky pistons.",
+    {
+      "recipe": {
+        "id": "ae2:network/blocks/inscribers",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "ae2:inscriber",
   "x": -1,

@@ -1,0 +1,28 @@
+{
+  "title": "First Catch",
+  "description": [
+    "Catch any fish with Starcatcher and bring it back."
+  ],
+  "icon": "starcatcher:rainfin",
+  "x": 2,
+  "y": 0,
+  "deps": {
+    "all": [
+      "fishing/reel_ambitious"
+    ]
+  },
+  "tasks": [
+    {
+      "trigger": "starcatcher:fish_caught",
+      "type": "criterion",
+      "title": "Catch Any Starcatcher Fish"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:cooked_cod",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

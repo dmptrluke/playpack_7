@@ -1,0 +1,19 @@
+{
+  "title": "Visit an overhauled Village",
+  "icon": "plushie_buddies:plushie_villager",
+  "x": 7,
+  "tasks": [
+    {
+      "structure": "#ctov:village",
+      "type": "location",
+      "icon": "darkpaintings:textures/item/painting/village.png"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_villager",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

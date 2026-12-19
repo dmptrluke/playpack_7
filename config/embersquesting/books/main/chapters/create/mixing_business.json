@@ -1,0 +1,31 @@
+{
+  "title": "Mixing Business",
+  "description": [
+    "A basin and mechanical mixer combine ingredients using rotational power."
+  ],
+  "icon": "create:mechanical_mixer",
+  "x": 6,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/under_pressure"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_mixer",
+      "type": "item"
+    },
+    {
+      "item": "create:basin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

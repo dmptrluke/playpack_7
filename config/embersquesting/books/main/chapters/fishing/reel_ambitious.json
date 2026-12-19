@@ -1,0 +1,20 @@
+{
+  "title": "Reel Ambitious",
+  "description": [
+    "Starcatcher's rods use hooks, bobbers and bait to find different fish. Check the guide for what lives in each habitat."
+  ],
+  "icon": "starcatcher:starcatcher_rod",
+  "tasks": [
+    {
+      "tag": "starcatcher:rods",
+      "type": "item",
+      "title": "Get a Starcatcher Rod"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:starcatcher_guide",
+      "type": "item"
+    }
+  ]
+}

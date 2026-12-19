@@ -14,6 +14,11 @@
       "icon": "farmersdelight:cooking_pot",
       "order": 1
     },
+    "technology": {
+      "title": "Technology",
+      "icon": "mekanism:enrichment_chamber",
+      "order": 4
+    },
     "adventure": {
       "title": "Adventure",
       "icon": "minecraft:compass",

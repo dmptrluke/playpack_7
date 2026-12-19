@@ -1,0 +1,32 @@
+{
+  "title": "Something's Fishy",
+  "description": [
+    "Use a knife on a cutting board to fillet a Starcatcher fish."
+  ],
+  "icon": "farmersdelight:cod_slice",
+  "x": 6,
+  "deps": {
+    "all": [
+      "fishing/first_catch"
+    ]
+  },
+  "tasks": [
+    {
+      "items": [
+        "farmersdelight:cod_slice",
+        "farmersdelight:salmon_slice",
+        "abnormals_delight:perch_slice",
+        "abnormals_delight:pike_slice"
+      ],
+      "type": "item",
+      "title": "Get a Fish Slice"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:wheat",
+      "count": 8,
+      "type": "item"
+    }
+  ]
+}

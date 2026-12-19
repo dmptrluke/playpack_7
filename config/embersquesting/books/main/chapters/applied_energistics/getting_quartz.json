@@ -1,13 +1,7 @@
 {
   "title": "Getting Quartz",
   "description": [
-    "Budding Certus Quartz inside meteorites grows crystal clusters. Harvest fully grown clusters for Certus Quartz crystals; Fortune can increase the yield.",
-    "",
-    "Flawless budding blocks never wear out, but mining one degrades it even with Silk Touch. Leave them in place for a permanent source of crystals.",
-    "",
-    "The other tiers can degrade as crystals grow. They can be restored by combining them with charged Certus in water. Later, powered Crystal Growth Accelerators can speed up production; check JEI for recipes.",
-    "",
-    "To make Fluix, throw charged Certus, Nether Quartz and redstone into water together."
+    "Budding Certus Quartz inside meteorites grows crystal clusters. Harvest fully grown clusters for Certus Quartz crystals."
   ],
   "icon": "ae2:certus_quartz_crystal",
   "x": -1,

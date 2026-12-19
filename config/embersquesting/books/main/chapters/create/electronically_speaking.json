@@ -1,0 +1,31 @@
+{
+  "title": "Electronically Speaking",
+  "description": [
+    "Electron tubes and brass hands are the key components for a deployer."
+  ],
+  "icon": "create:electron_tube",
+  "x": 10,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/hot_brass"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:electron_tube",
+      "type": "item"
+    },
+    {
+      "item": "create:brass_hand",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

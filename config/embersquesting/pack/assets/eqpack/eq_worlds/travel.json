@@ -1,0 +1,15 @@
+{
+  "name": "Waystone Field Camp",
+  "form": "island",
+  "match": {"priority": 0},
+  "sky": {"colors": ["#7599A0", "#EEE2B7", "#C4D5B7", "#8CB39E", "#588481"], "daylit": true, "clouds": {"color": "#FFF4D5", "opacity": 0.65}},
+  "terrain": {"top": "minecraft:grass_block", "under": "minecraft:rooted_dirt", "deep": "minecraft:stone", "tip": "minecraft:tuff", "ores": ["minecraft:mossy_cobblestone", "minecraft:granite", "minecraft:gravel"], "plinth": "minecraft:mossy_stone_bricks", "fluid": "minecraft:water", "bed": "minecraft:gravel"},
+  "land": {"relief": 0.32, "spread": 0.49, "ponds": -0.2, "pond_clear": 3.0},
+  "paths": {"laid": "minecraft:dirt_path", "marker": "minecraft:mossy_cobblestone", "loose": "minecraft:coarse_dirt"},
+  "pedestal": {"post": "minecraft:mossy_cobblestone_wall", "cap": "minecraft:spruce_slab", "goal": "minecraft:chiseled_stone_bricks", "challenge": "minecraft:gold_block", "pad": "minecraft:lodestone"},
+  "banner": "green",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_travel.nbt", "at": [6, -8]}
+  ],
+  "particles": {"style": "fireflies", "count": 18, "color": "#D8F56A"}
+}

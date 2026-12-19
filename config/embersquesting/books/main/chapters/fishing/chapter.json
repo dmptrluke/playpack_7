@@ -1,0 +1,11 @@
+{
+  "title": "Gone Fishin'",
+  "icon": "starcatcher:starcatcher_rod",
+  "order": 10,
+  "scope": "team",
+  "group": "everyday_life",
+  "defaults": {
+    "progression": "flexible"
+  },
+  "world": "eqpack:fishing"
+}

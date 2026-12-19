@@ -1,0 +1,31 @@
+{
+  "title": "Under Pressure",
+  "description": [
+    "A mechanical press makes iron sheets, one of the parts needed for more advanced Create machines."
+  ],
+  "icon": "create:mechanical_press",
+  "x": 4,
+  "y": 0,
+  "deps": {
+    "all": [
+      "create/get_things_turning"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_press",
+      "type": "item"
+    },
+    {
+      "item": "create:iron_sheet",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

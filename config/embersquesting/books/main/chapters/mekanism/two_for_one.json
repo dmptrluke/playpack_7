@@ -1,0 +1,30 @@
+{
+  "title": "Two for One",
+  "description": [
+    "Run iron ore through the Enrichment Chamber to get two iron dust. Smelt the dust in a furnace to turn it into ingots.",
+    "",
+    "This quest checks for the dust, not that it was processed by a particular machine."
+  ],
+  "icon": "mekanism:dust_iron",
+  "x": 4,
+  "y": 0,
+  "deps": {
+    "all": [
+      "mekanism/enrich_the_ore"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "mekanism:dust_iron",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 2,
+      "type": "item"
+    }
+  ]
+}

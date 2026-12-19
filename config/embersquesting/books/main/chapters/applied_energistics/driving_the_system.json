@@ -7,7 +7,7 @@
   ],
   "icon": "ae2:drive",
   "x": 3,
-  "y": 2,
+  "y": 4,
   "deps": {
     "all": [
       "applied_energistics/inscriber"

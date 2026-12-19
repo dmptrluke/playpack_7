@@ -1,0 +1,11 @@
+{
+  "title": "Thermal",
+  "icon": "thermal:machine_pulverizer",
+  "order": 14,
+  "scope": "team",
+  "group": "technology",
+  "defaults": {
+    "progression": "flexible"
+  },
+  "world": "eqpack:thermal"
+}

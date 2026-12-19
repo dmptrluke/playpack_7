@@ -1,0 +1,15 @@
+{
+  "name": "Millrace Works",
+  "form": "island",
+  "match": {"priority": 0},
+  "sky": {"colors": ["#6F9FB4", "#ECDCB4", "#CBD2B0", "#8FB1B2", "#527789"], "daylit": true, "clouds": {"color": "#FFF0D1", "opacity": 0.7}},
+  "terrain": {"top": "minecraft:packed_mud", "under": "minecraft:andesite", "deep": "minecraft:stone", "tip": "minecraft:stone_bricks", "ores": ["minecraft:iron_ore", "minecraft:copper_ore", "minecraft:granite"], "plinth": "minecraft:stone_bricks", "fluid": "minecraft:water", "bed": "minecraft:clay"},
+  "land": {"relief": 0.12, "spread": 0.42, "ponds": 0.15, "river": 0.2, "pond_clear": 3.0},
+  "paths": {"laid": "minecraft:polished_andesite", "marker": "minecraft:cut_copper", "loose": "minecraft:gravel"},
+  "pedestal": {"post": "minecraft:stone_brick_wall", "cap": "minecraft:spruce_slab", "goal": "minecraft:chiseled_stone_bricks", "challenge": "minecraft:copper_block", "pad": "minecraft:lodestone"},
+  "banner": "orange",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_create.nbt", "at": [12, -6]}
+  ],
+  "particles": {"style": "motes", "count": 12, "color": "#F2C58D"}
+}

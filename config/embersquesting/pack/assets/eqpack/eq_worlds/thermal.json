@@ -1,0 +1,15 @@
+{
+  "name": "Leadworks",
+  "form": "island",
+  "match": {"priority": 0},
+  "sky": {"colors": ["#643E42", "#E8B183", "#BA7D5F", "#865243", "#44323C"], "daylit": true, "clouds": {"color": "#C99A85", "opacity": 0.72}},
+  "terrain": {"top": "minecraft:gray_terracotta", "under": "minecraft:tuff", "deep": "minecraft:deepslate", "tip": "minecraft:basalt", "ores": ["thermal:lead_ore", "minecraft:coal_ore", "minecraft:magma_block"], "plinth": "minecraft:bricks", "bed": "minecraft:blackstone"},
+  "land": {"relief": 0.16, "spread": 0.35, "ponds": -0.5},
+  "paths": {"laid": "minecraft:cobbled_deepslate", "marker": "minecraft:cut_copper", "loose": "minecraft:tuff"},
+  "pedestal": {"post": "minecraft:brick_wall", "cap": "minecraft:stone_slab", "goal": "minecraft:chiseled_stone_bricks", "challenge": "minecraft:copper_block", "pad": "minecraft:lodestone"},
+  "banner": "orange",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_thermal.nbt", "at": [3, -7]}
+  ],
+  "particles": {"style": "motes", "count": 16, "color": "#FFAD59"}
+}

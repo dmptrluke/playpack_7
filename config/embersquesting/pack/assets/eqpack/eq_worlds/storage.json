@@ -1,0 +1,15 @@
+{
+  "name": "Sorting Yard",
+  "form": "island",
+  "match": {"priority": 0},
+  "sky": {"colors": ["#7499B1", "#D9E3DC", "#B4CBD0", "#7EA6BA", "#4C778D"], "daylit": true, "clouds": {"color": "#F1F1E5", "opacity": 0.8}},
+  "terrain": {"top": "minecraft:gravel", "under": "minecraft:packed_mud", "deep": "minecraft:stone", "tip": "minecraft:cobblestone", "ores": ["minecraft:cobblestone", "minecraft:andesite", "minecraft:clay"], "plinth": "minecraft:stone_bricks", "bed": "minecraft:gravel"},
+  "land": {"relief": 0.13, "spread": 0.47, "ponds": -0.5},
+  "paths": {"laid": "minecraft:spruce_planks", "marker": "minecraft:stone_bricks", "loose": "minecraft:packed_mud"},
+  "pedestal": {"post": "minecraft:cobblestone_wall", "cap": "minecraft:spruce_slab", "goal": "minecraft:chiseled_stone_bricks", "challenge": "minecraft:gold_block", "pad": "minecraft:lodestone"},
+  "banner": "brown",
+  "decorations": [
+    {"type": "structure", "id": "eqpack:structures/quest_storage.nbt", "at": [17, 9]}
+  ],
+  "particles": {"style": "motes", "count": 10, "color": "#E8D6AF"}
+}
