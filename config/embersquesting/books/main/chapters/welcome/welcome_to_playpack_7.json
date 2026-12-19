@@ -1,9 +1,11 @@
 {
-  "title": "Welcome To PlayPack 7",
+  "title": "First Things First",
   "description": [
     "Welcome to PlayPack 7!",
     "",
-    "Make a Crafting Table and pick one of the five starter boxes to get going.",
+    "Make a Crafting Table and take your pick of some supplies to get started.",
+    "",
+    "Every kit comes with a Stone Pickaxe, 12 Bread and 16 Torches.",
     "",
     "F7 opens your quests, and F6 opens your Field Guide."
   ],
@@ -18,11 +20,46 @@
   ],
   "rewards": [
     {
-      "title": "Starter Box",
-      "table": "starter_boxes",
-      "mode": "choice",
-      "type": "table",
-      "claim_all": false
+      "type": "choice",
+      "claim_all": false,
+      "options": [
+        {
+          "type": "custom",
+          "id": "playpack:starter/angler",
+          "label": "The Angler · Rod, tackle, bait and boat",
+          "icon": "starcatcher:starcatcher_rod"
+        },
+        {
+          "type": "custom",
+          "id": "playpack:starter/naturalist",
+          "label": "The Naturalist · Compass and camp gear",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "custom",
+          "id": "playpack:starter/homesteader",
+          "label": "The Homesteader · Iron hoe and crops",
+          "icon": "farmersdelight:cabbage"
+        },
+        {
+          "type": "custom",
+          "id": "playpack:starter/millwright",
+          "label": "The Millwright · Materials for Create",
+          "icon": "create:cogwheel"
+        },
+        {
+          "type": "custom",
+          "id": "playpack:starter/stonemason",
+          "label": "The Stonemason · Trowel and stonecutter",
+          "icon": "quark:trowel"
+        },
+        {
+          "type": "custom",
+          "id": "playpack:starter/apprentice",
+          "label": "The Apprentice · Summon Horse scroll",
+          "icon": "irons_spellbooks:copper_spell_book"
+        }
+      ]
     }
   ],
   "shape": "circle"
