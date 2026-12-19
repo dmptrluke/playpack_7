@@ -34,12 +34,14 @@ StartupEvents.modifyCreativeTab('darkutils:creative_tab', event => {
     event.addAfter('darkutils:blank_plate', 'darkutils:infused_plate');
 });
 
-// Starcatcher builds its tab from Fancy Tab Sections and skips Forge's creative tab event.
-ClientEvents.init(() => {
-    const FancyTabSections = Java.loadClass('net.mcexpanded.fancytabsections.FancyTabSections');
-    const essentials = FancyTabSections.getSection('starcatcher:must_have');
-    essentials['add(net.minecraft.world.item.ItemStack)'](Item.of('selling_bin:selling_bin'));
-});
+if (Platform.isClientEnvironment()) {
+    // Starcatcher builds its tab from Fancy Tab Sections and skips Forge's creative tab event.
+    ClientEvents.init(() => {
+        const FancyTabSections = Java.loadClass('net.mcexpanded.fancytabsections.FancyTabSections');
+        const essentials = FancyTabSections.getSection('starcatcher:must_have');
+        essentials['add(net.minecraft.world.item.ItemStack)'](Item.of('selling_bin:selling_bin'));
+    });
+}
 
 StartupEvents.modifyCreativeTab('plushie_buddies:plushie_tab', event => {
     event.add([
