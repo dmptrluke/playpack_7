@@ -29,3 +29,25 @@ StartupEvents.modifyCreativeTab('minecraft:spawn_eggs', event => {
 StartupEvents.modifyCreativeTab('mekanism:mekanism', event => {
     event.remove('mekanism:upgrade_anchor');
 });
+
+StartupEvents.modifyCreativeTab('darkutils:creative_tab', event => {
+    event.addAfter('darkutils:blank_plate', 'darkutils:infused_plate');
+});
+
+// Starcatcher builds its tab from Fancy Tab Sections and skips Forge's creative tab event.
+ClientEvents.init(() => {
+    const FancyTabSections = Java.loadClass('net.mcexpanded.fancytabsections.FancyTabSections');
+    const essentials = FancyTabSections.getSection('starcatcher:must_have');
+    essentials['add(net.minecraft.world.item.ItemStack)'](Item.of('selling_bin:selling_bin'));
+});
+
+StartupEvents.modifyCreativeTab('plushie_buddies:plushie_tab', event => {
+    event.add([
+        'plushie_buddies:plushie_dark_father',
+        'plushie_buddies:plushie_emperor',
+        'plushie_buddies:plushie_yoga',
+        'plushie_buddies:plushie_chewie',
+        'plushie_buddies:plushie_dan_rolo',
+        'plushie_buddies:plushie_storm_soldier'
+    ]);
+});

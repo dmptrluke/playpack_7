@@ -13,6 +13,7 @@ ClientEvents.highPriorityAssets(event => {
     variants('irons_spellbooks', 'item', ['scroll']);
     variants('mekanism', 'block', ['creative_fluid_tank', 'creative_chemical_tank']);
     variants('quark', 'item', ['seed_pouch', 'ancient_tome']);
+    variants('starcatcher', 'item', ['message_in_a_bottle']);
     variants('supplementaries', 'item', ['bunting', 'bamboo_spikes_tipped']);
     variants('tconstruct', 'block', [
         'seared_fuel_tank', 'seared_fuel_gauge', 'seared_ingot_tank', 'seared_ingot_gauge', 'seared_lantern',
@@ -90,8 +91,17 @@ ClientEvents.highPriorityAssets(event => {
     group('furnace_boats', '[a-z_]+:.+_furnace_(boat|raft)');
     group('large_boats', '[a-z_]+:([^:]+/)?(large_.+_boat|wide_.+_raft)');
 
-    event.add('playpack:stack_groups/wooden_buttons', { type: 'remi:tag', tag: 'minecraft:wooden_buttons' });
-    event.add('playpack:stack_groups/wooden_pressure_plates', { type: 'remi:tag', tag: 'minecraft:wooden_pressure_plates' });
+    function tagGroup(id, tag) {
+        event.add('playpack:stack_groups/' + id, { type: 'remi:tag', tag: tag });
+    }
+
+    tagGroup('bank_cards', 'numismatics:cards');
+    tagGroup('authorized_cards', 'numismatics:authorized_cards');
+    tagGroup('id_cards', 'numismatics:id_cards');
+    tagGroup('flags', 'supplementaries:flags');
+    tagGroup('fishing_rod_templates', 'starcatcher:templates');
+    tagGroup('wooden_buttons', 'minecraft:wooden_buttons');
+    tagGroup('wooden_pressure_plates', 'minecraft:wooden_pressure_plates');
     group('large_buttons', '(infinitybuttons:|everycomp:ib/).+_large_button');
     group('secret_buttons', '(infinitybuttons:|everycomp:ib/).+_secret_button');
     group('emergency_buttons', 'infinitybuttons:(?!.*safe_).+_emergency_button');
