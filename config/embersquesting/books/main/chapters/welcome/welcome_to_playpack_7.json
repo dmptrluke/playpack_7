@@ -1,7 +1,11 @@
 {
   "title": "Welcome To PlayPack 7",
   "description": [
-    "Welcome to PlayPack 7!"
+    "Welcome to PlayPack 7!",
+    "",
+    "Make a Crafting Table and pick one of the five starter boxes to get going.",
+    "",
+    "F7 opens your quests, and F6 opens your Field Guide."
   ],
   "icon": "minecraft:crafting_table",
   "x": -1,

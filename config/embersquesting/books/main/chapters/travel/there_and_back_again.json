@@ -8,7 +8,8 @@
   "y": 0,
   "tasks": [
     {
-      "block": "waystones:waystone",
+      "block": "#waystones:waystone",
+      "icon": "waystones:waystone",
       "type": "use_on_block",
       "title": "Use a Waystone"
     }

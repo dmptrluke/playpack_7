@@ -3,7 +3,7 @@
   "icon": "farmersdelight:cooking_pot",
   "order": 7,
   "scope": "team",
-  "center_on": "kitchen/a_delightful_meal",
+  "center_on": "kitchen/whats_cooking",
   "group": "everyday_life",
   "defaults": {
     "progression": "flexible"

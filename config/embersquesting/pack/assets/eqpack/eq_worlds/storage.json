@@ -9,7 +9,7 @@
   "pedestal": {"post": "minecraft:cobblestone_wall", "cap": "minecraft:spruce_slab", "goal": "minecraft:chiseled_stone_bricks", "challenge": "minecraft:gold_block", "pad": "minecraft:lodestone"},
   "banner": "brown",
   "decorations": [
-    {"type": "structure", "id": "eqpack:structures/quest_storage.nbt", "at": [17, 9]}
+    {"type": "structure", "id": "eqpack:structures/quest_storage.nbt", "at": [6, -7]}
   ],
   "particles": {"style": "motes", "count": 10, "color": "#E8D6AF"}
 }

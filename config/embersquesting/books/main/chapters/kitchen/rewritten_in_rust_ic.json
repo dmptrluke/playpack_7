@@ -1,10 +1,10 @@
 {
   "title": "Rewritten in Rust-ic",
-  "x": 7,
-  "y": 5,
+  "x": 5,
+  "y": 7,
   "deps": {
     "all": [
-      "kitchen/a_delightful_meal"
+      "kitchen/whats_cooking"
     ]
   },
   "tasks": [

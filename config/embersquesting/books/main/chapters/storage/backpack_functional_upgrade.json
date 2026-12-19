@@ -4,8 +4,8 @@
     "Functional upgrades add useful features such as crafting, feeding, item pickup, smelting."
   ],
   "icon": "travelersbackpack:pickup_upgrade",
-  "x": 4,
-  "y": 8,
+  "x": 5,
+  "y": 2.5,
   "deps": {
     "all": [
       "storage/backpack_tier_upgrade"

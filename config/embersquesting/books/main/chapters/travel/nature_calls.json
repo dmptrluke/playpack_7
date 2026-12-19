@@ -14,7 +14,7 @@
   ],
   "rewards": [
     {
-      "item": "minecraft:map",
+      "item": "waystones:return_scroll",
       "count": 2,
       "type": "item"
     }

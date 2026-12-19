@@ -1,9 +1,10 @@
 {
   "title": "Devilishly Hungry (For Eggs)",
-  "y": 6,
+  "x": 1,
+  "y": 7,
   "deps": {
     "all": [
-      "kitchen/a_delightful_meal"
+      "kitchen/whats_cooking"
     ]
   },
   "tasks": [

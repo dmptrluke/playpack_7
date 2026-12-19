@@ -11,8 +11,8 @@
     }
   ],
   "icon": "travelersbackpack:iron_tier_upgrade",
-  "x": 2,
-  "y": 8,
+  "x": 3,
+  "y": 2.5,
   "deps": {
     "all": [
       "storage/backpack_basics"

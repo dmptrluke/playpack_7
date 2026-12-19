@@ -1,10 +1,9 @@
 {
   "title": "Ending World Hunger",
-  "x": 2,
-  "y": 8,
+  "y": 9.5,
   "deps": {
     "all": [
-      "kitchen/a_delightful_meal"
+      "kitchen/whats_cooking"
     ]
   },
   "tasks": [

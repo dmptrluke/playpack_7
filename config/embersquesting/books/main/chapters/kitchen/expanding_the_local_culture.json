@@ -1,10 +1,10 @@
 {
   "title": "Expanding The Local Culture",
-  "x": 4,
-  "y": 8,
+  "x": 2,
+  "y": 9.5,
   "deps": {
     "all": [
-      "kitchen/a_delightful_meal"
+      "kitchen/whats_cooking"
     ]
   },
   "aliases": [

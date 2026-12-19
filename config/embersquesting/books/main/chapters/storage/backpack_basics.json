@@ -4,7 +4,8 @@
     "A Traveler's Backpack gives you portable storage and tanks for liquid."
   ],
   "icon": "travelersbackpack:standard",
-  "y": 8,
+  "x": 1,
+  "y": 2.5,
   "tasks": [
     {
       "item": "travelersbackpack:standard",

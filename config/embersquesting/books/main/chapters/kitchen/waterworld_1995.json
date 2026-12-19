@@ -1,10 +1,10 @@
 {
   "title": "Waterworld  (1995)",
-  "x": 1,
+  "x": 3,
   "y": 7,
   "deps": {
     "all": [
-      "kitchen/a_delightful_meal"
+      "kitchen/whats_cooking"
     ]
   },
   "tasks": [

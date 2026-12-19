@@ -6,8 +6,8 @@
     "Farmer's Delight overhauls vanilla cooking, without removing anything from the base game, by adding more fruits, vegetables, and sources of food to give you unique benefits. You might need to invest in some bowls and a pot for cooking, or maybe a skillet!"
   ],
   "icon": "farmersdelight:honey_glazed_ham_block",
-  "x": 3,
-  "y": 3,
+  "x": 4,
+  "y": 2,
   "tasks": [
     {
       "type": "checkmark",

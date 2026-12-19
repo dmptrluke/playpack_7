@@ -1,7 +1,7 @@
 {
   "title": "Local Special",
   "description": [
-    "Some fish are only found in particular habitats. Catch any region-specific fish and bring it back."
+    "Catch one of the fish below. Check your Starcatcher guide to see where it lives."
   ],
   "icon": "starcatcher:frostjaw_trout",
   "x": 4,
@@ -17,7 +17,8 @@
         "fish": "starcatcher:frostjaw_trout"
       },
       "type": "criterion",
-      "title": "Catch a Frostjaw Trout"
+      "title": "Catch a Frostjaw Trout",
+      "icon": "starcatcher:frostjaw_trout"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -25,7 +26,8 @@
         "fish": "starcatcher:frostgill_chub"
       },
       "type": "criterion",
-      "title": "Catch a Frostgill Chub"
+      "title": "Catch a Frostgill Chub",
+      "icon": "starcatcher:frostgill_chub"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -33,7 +35,8 @@
         "fish": "starcatcher:wintery_pike"
       },
       "type": "criterion",
-      "title": "Catch a Wintery Pike"
+      "title": "Catch a Wintery Pike",
+      "icon": "starcatcher:wintery_pike"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -41,7 +44,8 @@
         "fish": "starcatcher:petal_bass"
       },
       "type": "criterion",
-      "title": "Catch a Petal Bass"
+      "title": "Catch a Petal Bass",
+      "icon": "starcatcher:petal_bass"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -49,7 +53,8 @@
         "fish": "starcatcher:blossomfish"
       },
       "type": "criterion",
-      "title": "Catch a Blossomfish"
+      "title": "Catch a Blossomfish",
+      "icon": "starcatcher:blossomfish"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -57,7 +62,8 @@
         "fish": "starcatcher:sandtail"
       },
       "type": "criterion",
-      "title": "Catch a Sandtail"
+      "title": "Catch a Sandtail",
+      "icon": "starcatcher:sandtail"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -65,7 +71,8 @@
         "fish": "starcatcher:agave_bream"
       },
       "type": "criterion",
-      "title": "Catch an Agave Bream"
+      "title": "Catch an Agave Bream",
+      "icon": "starcatcher:agave_bream"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -73,7 +80,8 @@
         "fish": "starcatcher:lily_snapper"
       },
       "type": "criterion",
-      "title": "Catch a Lily Snapper"
+      "title": "Catch a Lily Snapper",
+      "icon": "starcatcher:lily_snapper"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -81,7 +89,8 @@
         "fish": "starcatcher:yellowstone_fish"
       },
       "type": "criterion",
-      "title": "Catch a Yellowstone Fish"
+      "title": "Catch a Yellowstone Fish",
+      "icon": "starcatcher:yellowstone_fish"
     },
     {
       "trigger": "starcatcher:fish_caught",
@@ -89,7 +98,8 @@
         "fish": "starcatcher:dripfin"
       },
       "type": "criterion",
-      "title": "Catch a Dripfin"
+      "title": "Catch a Dripfin",
+      "icon": "starcatcher:dripfin"
     }
   ],
   "rewards": [

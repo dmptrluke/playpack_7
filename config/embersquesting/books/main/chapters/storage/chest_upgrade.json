@@ -4,8 +4,8 @@
     "Use an Iron Chests upgrade to convert a chest to a larger tier."
   ],
   "icon": "ironchests:iron_chest_upgrade",
-  "x": 2,
-  "y": 4,
+  "x": 4,
+  "y": 5,
   "deps": {
     "all": [
       "storage/iron_chest_basics"

@@ -5,8 +5,8 @@
     "It's the base of all liquid recipes for Brewing & Chewing!</center>"
   ],
   "icon": "brewinandchewin:keg",
-  "x": 6,
-  "y": 6,
+  "x": 6.5,
+  "y": 2.5,
   "deps": {
     "all": [
       "kitchen/a_delightful_meal"

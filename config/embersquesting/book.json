@@ -19,7 +19,7 @@
     },
     "technology": {
       "title": "Technology",
-      "icon": "mekanism:enrichment_chamber",
+      "icon": "create:cogwheel",
       "order": 4
     },
     "adventure": {

@@ -19,8 +19,8 @@
   ],
   "rewards": [
     {
-      "item": "minecraft:experience_bottle",
-      "count": 4,
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
       "type": "item"
     }
   ]

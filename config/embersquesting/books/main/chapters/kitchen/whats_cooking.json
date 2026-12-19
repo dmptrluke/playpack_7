@@ -1,0 +1,40 @@
+{
+  "title": "What's Cooking?",
+  "description": [
+    "Stick a Cooking Pot over a lit campfire.",
+    {
+      "recipe": {
+        "id": "farmersdelight:cooking_pot",
+        "category": "minecraft:crafting"
+      },
+      "type": "recipe"
+    },
+    "Add three Beetroot, one per slot. Pop a Bowl in the container slot to serve the soup."
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 2,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "kitchen/a_delightful_meal"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:cooking_pot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:beetroot",
+      "count": 3,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:bowl",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

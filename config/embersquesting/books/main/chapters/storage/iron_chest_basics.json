@@ -4,7 +4,8 @@
     "Iron Chests offer larger storage than ordinary chests. Don't know why making it out of metal makes it bigger, but hey, it's a video game."
   ],
   "icon": "ironchests:iron_chest",
-  "y": 4,
+  "x": 2,
+  "y": 5,
   "tasks": [
     {
       "items": [

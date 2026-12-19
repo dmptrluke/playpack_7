@@ -44,7 +44,6 @@ biomeBlendRadius:2
 renderClouds:"true"
 resourcePacks:["vanilla","mod_resources","Moonlight Mods Dynamic Assets"]
 incompatibleResourcePacks:[]
-lastServer:""
 lang:en_us
 soundDevice:""
 chatVisibility:0
