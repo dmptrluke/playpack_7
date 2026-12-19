@@ -8145,6 +8145,50 @@
             ]
         },
         {
+            "pakku_id": "4gjDfeuZfdYnKWHX",
+            "pakku_links": [
+                "oJ2MoMYd531vt8AB",
+                "URgQrZG7kPG8BW0z"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "reliable-emi"
+            },
+            "name": {
+                "modrinth": "Reliable EMI (REMI)"
+            },
+            "id": {
+                "modrinth": "N9WucjHL"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "remi-forge-1.20.1-4.10.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/N9WucjHL/versions/KjqtAO6a/remi-forge-1.20.1-4.10.0.jar",
+                    "id": "KjqtAO6a",
+                    "parent_id": "N9WucjHL",
+                    "hashes": {
+                        "sha512": "67e31b26b9d496ee2ea295b7da23c1251ae1ec8e39da4475f65d047ed36f45a03d043bea704d6842c2ac677bc4a5a339f524658a1eb0e43952c514eb3db4b8ce",
+                        "sha1": "428fecdf940a286ca61aed71abbfb1c9e91bfbac"
+                    },
+                    "required_dependencies": [
+                        "1eAoo2KR",
+                        "fRiHVvU7"
+                    ],
+                    "size": 966531,
+                    "date_published": "2026-12-13T21:12:51.441247Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "aoZB6YUPQHhLAi2S",
             "pakku_links": [
                 "56hv0QMgYy253PHc"

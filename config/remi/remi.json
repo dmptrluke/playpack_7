@@ -1,0 +1,43 @@
+{
+  "syncSelectedCreativeModeTab": false,
+  "disabledCreativeModeTabs": [
+    "minecraft:op_blocks",
+    "ae2:facades",
+    "irons_spellbooks:spellbook_scrolls",
+    "kubejs:tab",
+    "lootr:lootr",
+    "runelic:creative_tab",
+    "tconstruct:fluids",
+    "waystones:waystones"
+  ],
+  "stackGroupsCraftables": false,
+  "stackGroupsWorkstation": false,
+  "disabledStackGroups": [
+    "create:casings",
+    "create:sails",
+    "forge:dusts",
+    "forge:glass_blocks",
+    "forge:glass_panes",
+    "forge:ingots",
+    "forge:nuggets",
+    "forge:ores",
+    "forge:raw_materials",
+    "forge:seeds",
+    "minecraft:animal_armors",
+    "minecraft:axes",
+    "minecraft:boats",
+    "minecraft:buttons",
+    "minecraft:copper_blocks",
+    "minecraft:flowers",
+    "minecraft:hoes",
+    "minecraft:logs",
+    "minecraft:minecarts",
+    "minecraft:pickaxes",
+    "minecraft:planks",
+    "minecraft:pressure_plates",
+    "minecraft:rails",
+    "minecraft:saplings",
+    "minecraft:shovels",
+    "minecraft:swords"
+  ]
+}
