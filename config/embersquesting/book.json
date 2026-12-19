@@ -1,7 +1,7 @@
 {
   "style": "world",
   "inventory": {
-    "mode": "ribbon",
+    "mode": "flag",
     "anchor": "top_left",
     "color": "#E32B32",
     "ribbon": "banner"
