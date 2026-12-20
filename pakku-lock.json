@@ -1668,7 +1668,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "collective-1.20.1-9.2.jar",
+                    "file_name": "collective-1.20.1-9.5.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1679,16 +1679,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/LCN3TMua/collective-1.20.1-9.2.jar",
-                    "id": "LCN3TMua",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/wkJs83sf/collective-1.20.1-9.5.jar",
+                    "id": "wkJs83sf",
                     "parent_id": "e0M1UDsY",
                     "hashes": {
-                        "sha512": "de2ab43c5c773505d3d0deb81d6f018ddc85f04eeb2ba332463535c9a566ee5d8c13460080e3b0ef08ac7813a31db2f2ed250b91053eb5806248ea21119daaae",
-                        "sha1": "1c5a0551dd9f232d0482a8cd2bda5c8a41d0155f"
+                        "sha512": "cff5a7dcd9a16aa55a491dae66e654e3342597cd87b7005a3e0ce2f163224108617bcfd2d77c85a2e581e95c8518bb71d865e2996963a6dc732e087e7706abc9",
+                        "sha1": "39965820dfe355a46e0d0ef9fd59a1c6f7209c88"
                     },
                     "required_dependencies": [],
-                    "size": 1232124,
-                    "date_published": "2026-12-17T16:06:30.183956Z"
+                    "size": 1240500,
+                    "date_published": "2026-12-19T22:29:55.906762Z"
                 }
             ]
         },
@@ -4818,7 +4818,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fieldguide-1.27.5+1.20.1-forge.jar",
+                    "file_name": "fieldguide-1.27.6+1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4826,19 +4826,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/72RRCWM6/versions/RnigmHKd/fieldguide-1.27.5+1.20.1-forge.jar",
-                    "id": "RnigmHKd",
+                    "url": "https://cdn.modrinth.com/data/72RRCWM6/versions/cqPaxbNc/fieldguide-1.27.6+1.20.1-forge.jar",
+                    "id": "cqPaxbNc",
                     "parent_id": "72RRCWM6",
                     "hashes": {
-                        "sha512": "4f4082cfc766bf5a116c8df3f979ec713e052d5c3223c1b67d6bd7169a7c556555be4ff82ee867e07d70f71dddba77f80aefd86cef0ad49ca99ff6ec27fc17f7",
-                        "sha1": "7b1cbaa162cb761aa065bb2ddb88fe45749a82e1"
+                        "sha512": "41e050f3366b7cf9b505a3a01c205ea0df8b384c16afa77dc62313bdf21f96ad4e29dc6b9c5185919e3e11a3472fd308abbe37161cd63280d0f904b4b0c9b646",
+                        "sha1": "c658f94a01863536dfa207b2ba907598781c93d5"
                     },
                     "required_dependencies": [
                         "UaizcMKP",
                         "PKoLkD98"
                     ],
-                    "size": 1364657,
-                    "date_published": "2026-12-17T23:44:19.017650Z"
+                    "size": 1365063,
+                    "date_published": "2026-12-18T23:47:06.296315Z"
                 }
             ]
         },
@@ -4987,7 +4987,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "friendsandfoes-forge-5.0.8+mc1.20.1.jar",
+                    "file_name": "friendsandfoes-forge-5.0.9+mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
@@ -4996,16 +4996,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/CM3idO8r/friendsandfoes-forge-5.0.8+mc1.20.1.jar",
-                    "id": "CM3idO8r",
+                    "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/DL6kOjBS/friendsandfoes-forge-5.0.9+mc1.20.1.jar",
+                    "id": "DL6kOjBS",
                     "parent_id": "BOCJKD49",
                     "hashes": {
-                        "sha512": "2a28b0eacce2bfeb429621b6af09603a12350a4e7fc4ff6bd7e8f7fc2048d05160fae480a1ce458c29ccdcfa6ec6cfb98f6289846fd8d1ae04f2e2c9f7c5838a",
-                        "sha1": "d847c9e30a9351683ba7ea0707b4aa087e041097"
+                        "sha512": "5709af149ae7bd0f90444a0f885b73e0a346dcacf548f388f4385d47919f6d7db5a6bbb0fd7d026b4b64dc15e4661ad832d382ac54d85cce8a7fc0ad5de6228a",
+                        "sha1": "f078d14449daa9c306c9c21a9ed4d9153b9cd0bc"
                     },
                     "required_dependencies": [],
-                    "size": 5492926,
-                    "date_published": "2026-12-15T08:31:41.111666Z"
+                    "size": 5492912,
+                    "date_published": "2026-12-19T18:27:28.730216Z"
                 }
             ]
         },
@@ -5565,7 +5565,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "irons_spellbooks-1.20.1-3.16.4.jar",
+                    "file_name": "irons_spellbooks-1.20.1-3.16.5.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -5573,16 +5573,21 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar",
-                    "id": "cBUZsds9",
+                    "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/4GspUk0R/irons_spellbooks-1.20.1-3.16.5.jar",
+                    "id": "4GspUk0R",
                     "parent_id": "s4OWxYQQ",
                     "hashes": {
-                        "sha512": "c370a1d5f63a4d1b0fc6102acb01bde5af0512cc3aa8ef501f02c14b38ebc26eb12860dc1107b53128920b99919ffdd7850faffae2e4b3af3e16b243b16938f9",
-                        "sha1": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed"
+                        "sha512": "a260abb03f4730d0f0ff87ea7469fc102679e2e2a1fb2df4799e8422352a6431084305821008559b285f843b53ad03b0e9acb99707f7148bd6f904ff0b61d2fc",
+                        "sha1": "96a70457e3b074bb06c61c2e705a40c1a83b1257"
                     },
-                    "required_dependencies": [],
-                    "size": 15553271,
-                    "date_published": "2026-11-19T16:15:55.102816Z"
+                    "required_dependencies": [
+                        "9nfaJPtX",
+                        "gedNE4y2",
+                        "vvuO3ImH",
+                        "8BmcQJ2H"
+                    ],
+                    "size": 15771537,
+                    "date_published": "2026-12-19T02:20:54.067878Z"
                 }
             ]
         },
@@ -6506,7 +6511,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "mezz_config-1.20.1-forge-0.7.4.jar",
+                    "file_name": "mezz_config-1.20.1-forge-0.7.5.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6514,16 +6519,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/MoVMSmoS/mezz_config-1.20.1-forge-0.7.4.jar",
-                    "id": "MoVMSmoS",
+                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/dZht77ga/mezz_config-1.20.1-forge-0.7.5.jar",
+                    "id": "dZht77ga",
                     "parent_id": "7tEfOcA7",
                     "hashes": {
-                        "sha512": "e7aeee5da78a1d571c89cafb907f60acf33527cf99fd18b44209bbad1bc907eba9a9a920687786dfd1abf00944e7a1400c764c36089aabe307110c526b884bac",
-                        "sha1": "09eb067de398e56ae691a94cbf3b25eb5c77b24c"
+                        "sha512": "03d6489e5525508b6a7fba0deb8394e7410d40e6b329ac601155d8672ad07fc7c754fa24340e00abfe73f52442e0abc8d98b59259a3ac199929cc4678a3e044d",
+                        "sha1": "6138cde023d781e9d5a3aab0bef32e0c83e0849e"
                     },
                     "required_dependencies": [],
-                    "size": 386919,
-                    "date_published": "2026-12-14T14:35:03.379907Z"
+                    "size": 386918,
+                    "date_published": "2026-12-18T15:15:02.572420Z"
                 }
             ]
         },
@@ -6663,7 +6668,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modernfix-forge-5.28.10+mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.28.14+mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6671,16 +6676,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bCLtNjlN/modernfix-forge-5.28.10+mc1.20.1.jar",
-                    "id": "bCLtNjlN",
+                    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/LIS9Aj7N/modernfix-forge-5.28.14+mc1.20.1.jar",
+                    "id": "LIS9Aj7N",
                     "parent_id": "nmDcB62a",
                     "hashes": {
-                        "sha512": "8c09f5d3ffc61800edd8ef963d962f168eaef893c68a3720ca1daec0f068c90ce2866a7533267a1b83dec70f129da007cad76c1dc92cd073d656880a81633f34",
-                        "sha1": "bc20cfdce8a6155cc03514e6e71c56d61284bc63"
+                        "sha512": "51c57543363f00d1d43c30fceda216f654b27e29cc1237b762d15cb144947aec85d2d58114f44a42f096b99ff8214a93306ebc6d33d73c59fadc23036eb15d59",
+                        "sha1": "569a4145486bb76048b1035cafadda3ef13a05a6"
                     },
                     "required_dependencies": [],
-                    "size": 1045859,
-                    "date_published": "2026-12-15T22:25:39.566033Z"
+                    "size": 1060906,
+                    "date_published": "2026-12-19T16:29:39.194578Z"
                 }
             ]
         },
@@ -9039,7 +9044,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "supermartijn642corelib-1.1.28.1-forge-mc1.20.1.jar",
+                    "file_name": "supermartijn642corelib-1.1.29-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -9048,16 +9053,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/v8eCq9Va/supermartijn642corelib-1.1.28.1-forge-mc1.20.1.jar",
-                    "id": "v8eCq9Va",
+                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/OHEx5lbW/supermartijn642corelib-1.1.29-forge-mc1.20.1.jar",
+                    "id": "OHEx5lbW",
                     "parent_id": "rOUBggPv",
                     "hashes": {
-                        "sha512": "84883b52653dd6086de49e0febe56696bcb547e2dd1d08eaba657ce32e6a0b9bac20a501683216786533c52da6ca2a91f70f9137e6670e300d0c52d77b2c582a",
-                        "sha1": "5fe96d3af4087b32b2146d157cd8c63e57a573bd"
+                        "sha512": "1ceaad605c46abf4bed41b8f5874ac86350e65a76c97153a815a707b90879c8908b6c7a731cd33682a66bf3254395606b72414423e80514e385c54ab85967f50",
+                        "sha1": "745ea853245c8629f74575ceed84634229a7001e"
                     },
                     "required_dependencies": [],
-                    "size": 783780,
-                    "date_published": "2026-12-17T16:25:11.645338Z"
+                    "size": 784734,
+                    "date_published": "2026-12-18T15:34:14.200527Z"
                 }
             ]
         },
