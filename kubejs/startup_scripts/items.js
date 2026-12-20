@@ -53,3 +53,17 @@ StartupEvents.modifyCreativeTab('plushie_buddies:plushie_tab', event => {
         'plushie_buddies:plushie_storm_soldier'
     ]);
 });
+
+global.disabledBuilderCards = [
+    'rftoolsbuilder:shape_card_quarry',
+    'rftoolsbuilder:shape_card_quarry_fortune',
+    'rftoolsbuilder:shape_card_quarry_silk',
+    'rftoolsbuilder:shape_card_quarry_clear',
+    'rftoolsbuilder:shape_card_quarry_clear_fortune',
+    'rftoolsbuilder:shape_card_quarry_clear_silk',
+    'rftoolsbuilder:shape_card_void'
+];
+
+StartupEvents.modifyCreativeTab('rftoolsbase:rftoolsbuilder', event => {
+    global.disabledBuilderCards.forEach(card => event.remove(card));
+});

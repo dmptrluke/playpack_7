@@ -5,6 +5,8 @@ JEIEvents.hideItems(event => {
     event.hide('tconstruct:fishing_rod');
     event.hide('mekanism:upgrade_anchor');
 
+    global.disabledBuilderCards.forEach(card => event.hide(card));
+
     // weird rotating wood
     event.hide('everycomp:all_woods');
 
