@@ -2,6 +2,8 @@
   "title": "Hot Stuff",
   "description": [
     "Hook a Redstone Furnace up to your Fluxducts and it'll smelt anything a regular furnace can using power instead of fuel.",
+    "",
+    "A basic Redstone Furnace uses 20 FE/t. A Magma Crucible uses 80 FE/t. If power runs short, processing pauses until the machine has enough energy to continue.",
     {
       "recipe": {
         "id": "thermal:machine_furnace",

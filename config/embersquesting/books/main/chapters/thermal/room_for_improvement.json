@@ -1,7 +1,7 @@
 {
   "title": "Room for Improvement",
   "description": [
-    "Slot a Hardened Integral Component into a machine to double its processing speed.",
+    "Slot a Hardened Integral Component into a machine to double its processing speed. Faster machines need more power per tick. An Energy Cell can cover short dips in supply.",
     "",
     "You can also double the output of a Dynamo or the capacity and transfer rate of an Energy Cell.",
     {

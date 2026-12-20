@@ -1,11 +1,11 @@
 {
   "title": "Kill x2 Illusioners",
-  "icon": "guardvillagers:illusioner_spawn_egg",
+  "icon": "friendsandfoes:illusioner_spawn_egg",
   "x": 17.25,
   "y": 12.75,
   "tasks": [
     {
-      "entity": "minecraft:illusioner",
+      "tag": "playpack:illusioners",
       "count": 2,
       "type": "kill"
     }

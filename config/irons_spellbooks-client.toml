@@ -47,7 +47,7 @@
 
 	[UI.RecastOverlay]
 		#Allowed Values: Center, TopCenter, TopLeft, TopRight, BottomLeft, BottomRight
-		recastAnchor = "TopCenter"
+		recastAnchor = "TopLeft"
 		recastXOffset = 0
 		recastYOffset = 0
 

@@ -1,7 +1,11 @@
 {
   "title": "Doom Scrolling",
   "description": [
-    "Scrolls are single-use magic, hold onto them until you can put them into a spell book!"
+    "You can cast most scrolls once or inscribe them into a spellbook to use them repeatedly.",
+    "",
+    "Some spells, including Summon Horse, must be inscribed before you can cast them.",
+    "",
+    "Chose the Apprentice kit? Use your copper, paper and string to craft a Flimsy Journal. Add three wooden slabs and two fences to a book to make an Inscription Table. Inscribe Summon Horse in the journal, then equip it to cast!"
   ],
   "icon": "irons_spellbooks:scroll",
   "tasks": [

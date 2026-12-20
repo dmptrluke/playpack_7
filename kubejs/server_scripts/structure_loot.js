@@ -104,4 +104,23 @@ ServerEvents.highPriorityData(event => {
         table('idas:chests/apothecary_abode/apothecary_abode'),
         table('nova_structures:chests/badland_miner_outpost_towers')
     ]);
+
+    // Run after the mods' additions so every generated stack has the same chance of removal.
+    // Include specialist chests and the CTOV integration's three redirected village tables.
+    const chests = villageTables.concat([
+        table('chefsdelight:chests/cooker'),
+        table('irons_spellbooks:chests/priest_house'),
+        table('ctov:village/desert/'),
+        table('ctov:village/desert_fortified/bakery'),
+        table('ctov:village/swamp/leatherworker')
+    ]);
+    event.addJson('forge:loot_modifiers/global_loot_modifiers', {
+        replace: false,
+        entries: ['playpatches:ctov_chests']
+    });
+    event.addJson('playpatches:loot_modifiers/ctov_chests', {
+        type: 'playpatches:reduce_loot',
+        removal_chance: 0.25,
+        conditions: [anyOf(chests), anyOf(villages)]
+    });
 });

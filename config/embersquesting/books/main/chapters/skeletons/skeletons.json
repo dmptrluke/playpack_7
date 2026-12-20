@@ -5,7 +5,7 @@
   "y": 3,
   "tasks": [
     {
-      "entity": "irons_spellbooks:dead_king_corpse",
+      "entity": "minecraft:skeleton",
       "count": 5,
       "type": "kill"
     }

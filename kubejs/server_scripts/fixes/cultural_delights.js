@@ -1,5 +1,25 @@
 // Cultural Delights 0.16.7 uses the obsolete "alternative" condition on both leaf types.
 ServerEvents.highPriorityData(event => {
+    // Slice & Dice treats Mechanical Harvesters as knives. Straw is an extra drop.
+    const corn = 'culturaldelights:corn_upper';
+    const ripe = { condition: 'minecraft:block_state_property', block: corn, properties: { age: '3' } };
+    event.addJson('culturaldelights:loot_tables/blocks/corn_upper', {
+        type: 'minecraft:block',
+        pools: [
+            {
+                rolls: 1, conditions: [ripe],
+                entries: [{ type: 'minecraft:item', name: 'culturaldelights:corn_cob' }]
+            },
+            {
+                rolls: 1, conditions: [ripe, {
+                    condition: 'minecraft:match_tool', predicate: { tag: 'farmersdelight:tools/knives' }
+                }],
+                entries: [{ type: 'minecraft:item', name: 'farmersdelight:straw' }]
+            }
+        ],
+        functions: [{ function: 'minecraft:explosion_decay' }]
+    });
+
     const collectLeaves = {
         condition: 'minecraft:any_of',
         terms: [

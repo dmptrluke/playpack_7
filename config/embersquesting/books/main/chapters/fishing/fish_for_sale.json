@@ -1,7 +1,7 @@
 {
   "title": "Fish for Sale",
   "description": [
-    "Sell any Starcatcher fish in a Selling Bin. Toss a fish in the bin and get some Emeralds back!"
+    "Sell any fish you've caught with Starcatcher in a Selling Bin. Smaller catches might only earn a fraction of an Emerald, but the value adds up as you sell more fish."
   ],
   "icon": "selling_bin:selling_bin",
   "x": 8,
@@ -15,7 +15,7 @@
       "trigger": "selling_bin:item_sold",
       "conditions": {
         "item": {
-          "tag": "starcatcher:starcaught_fishable_fish"
+          "tag": "starcatcher:fishable"
         }
       },
       "type": "criterion",

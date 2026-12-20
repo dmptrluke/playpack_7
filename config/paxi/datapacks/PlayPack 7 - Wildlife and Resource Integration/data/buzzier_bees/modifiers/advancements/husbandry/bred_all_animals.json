@@ -1,0 +1,33 @@
+{
+  "modifiers": [
+    {
+      "type": "criteria",
+      "config": {
+        "criteria": {
+          "buzzier_bees:moobloom": {
+            "conditions": {
+              "child": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "type": "friendsandfoes:moobloom"
+                  }
+                }
+              ]
+            },
+            "trigger": "minecraft:bred_animals"
+          }
+        },
+        "requirements": [
+          [
+            "buzzier_bees:moobloom"
+          ]
+        ],
+        "should_replace_requirements": false
+      }
+    }
+  ],
+  "priority": "normal",
+  "selector": "minecraft:husbandry/bred_all_animals"
+}

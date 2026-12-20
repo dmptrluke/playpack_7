@@ -56,7 +56,7 @@
         {
           "type": "custom",
           "id": "playpack:starter/apprentice",
-          "label": "The Apprentice · Summon Horse scroll",
+          "label": "The Apprentice · Summon Horse (requires inscription)",
           "icon": "irons_spellbooks:copper_spell_book"
         }
       ]

@@ -49,7 +49,7 @@ ServerEvents.recipes(function biofuelRecipes(event) {
     add('moss_carpet', 3, 4, ['minecraft:moss_carpet']);
     add('hay_bale', 1, 18, ['minecraft:hay_block', '#forge:storage_blocks/wheat']);
     add('dried_kelp_block', 1, 9, ['minecraft:dried_kelp_block', '#forge:storage_blocks/dried_kelp']);
-    add('nether_wart_block', 1, 18, ['minecraft:nether_wart_block']);
+    add('nether_wart_block', 1, 8, ['minecraft:nether_wart_block']);
     add('pumpkin_pie', 1, 7, ['minecraft:pumpkin_pie']);
     add('large_crops', 1, 6, [
         'minecraft:melon', 'minecraft:pumpkin', 'minecraft:cake',
