@@ -3782,7 +3782,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "EuphoriaPatcher-1.11.7-r5.10.1-forge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.8-r5.10.1-forge.jar",
                     "mc_versions": [
                         "1.13",
                         "18w30a",
@@ -4313,22 +4313,27 @@
                         "26.4-pre-3",
                         "26.4-rc-1",
                         "26.4-rc-2",
-                        "26.4"
+                        "26.4",
+                        "26.4.1-rc-1",
+                        "26.4.1-rc-2",
+                        "26.4.1-rc-3",
+                        "26.4.1-rc-4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EgFskvwn/EuphoriaPatcher-1.11.7-r5.10.1-forge.jar",
-                    "id": "EgFskvwn",
+                    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/jMEzvL84/EuphoriaPatcher-1.11.8-r5.10.1-forge.jar",
+                    "id": "jMEzvL84",
                     "parent_id": "4H6sumDB",
                     "hashes": {
-                        "sha512": "de81cbf8ab08c48685b87b04d799bf0163cbd7127dc14f9180a9f272b6265e0d868b84987e374664de8cdfbefbb53a57a70fb271301c7bc0d8453cc570ca1eca",
-                        "sha1": "826e543ce03380c52c41db348430bc1bc3384cf2"
+                        "sha512": "1e4c04f621cca4f0cb9dce46e2f3255b143392bbc04d3fbabf89fb3d60034fa81191fdfb44248ad500a1b70db281de9488fa24e4db1cfe6b7b1667e5eb65fbca",
+                        "sha1": "4bda1a74a8a7cc5b64bba8b233be8c0b23137483"
                     },
                     "required_dependencies": [],
-                    "size": 4113295,
-                    "date_published": "2026-12-10T22:49:09.035818Z"
+                    "size": 4115196,
+                    "date_published": "2026-12-21T17:37:40.091975Z"
                 }
             ]
         },
@@ -6511,7 +6516,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "mezz_config-1.20.1-forge-0.7.5.jar",
+                    "file_name": "mezz_config-1.20.1-forge-0.7.6.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6519,16 +6524,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/dZht77ga/mezz_config-1.20.1-forge-0.7.5.jar",
-                    "id": "dZht77ga",
+                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/Jwr2EwNV/mezz_config-1.20.1-forge-0.7.6.jar",
+                    "id": "Jwr2EwNV",
                     "parent_id": "7tEfOcA7",
                     "hashes": {
-                        "sha512": "03d6489e5525508b6a7fba0deb8394e7410d40e6b329ac601155d8672ad07fc7c754fa24340e00abfe73f52442e0abc8d98b59259a3ac199929cc4678a3e044d",
-                        "sha1": "6138cde023d781e9d5a3aab0bef32e0c83e0849e"
+                        "sha512": "332d2fc549a7a67bfa7a358f755e815fe9e4e7bfa52c905ba3f174c2a1f551d7854ce4222f0f47e7c1cf373915b859f6a78bf9e7c5295b1cbba458230db03769",
+                        "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783"
                     },
                     "required_dependencies": [],
                     "size": 386918,
-                    "date_published": "2026-12-18T15:15:02.572420Z"
+                    "date_published": "2026-12-20T03:03:17.862609Z"
                 }
             ]
         },
@@ -6742,7 +6747,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "MoogsStructureLib-forge-1.20-4.1.1.jar",
+                    "file_name": "MoogsStructureLib-forge-1.20-4.1.2.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1",
@@ -6754,16 +6759,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/GHmWIkZq/MoogsStructureLib-forge-1.20-4.1.1.jar",
-                    "id": "GHmWIkZq",
+                    "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/ihlvUitE/MoogsStructureLib-forge-1.20-4.1.2.jar",
+                    "id": "ihlvUitE",
                     "parent_id": "1oUDhxuy",
                     "hashes": {
-                        "sha512": "0b1dcf8acad268fecdd164716ad63b795d7255193aff3bc94229245c6346a5b4ed8170edfa89c9a26276151b5ca08abe9791f9d0788fcc6406ec88a05fdf814e",
-                        "sha1": "748f16adf06414d052a3965ef061427a145b8517"
+                        "sha512": "baee6cdde96e66378bc4130b79e23b4d27202e81416ddd251c87f0f8c002dc27149fa291a424aac5b4830dd03b6f641ad6cc474ae183a01d5d8b299c496416c7",
+                        "sha1": "89b1739e1d4f9d4f9a9857675aef93fe2e251d70"
                     },
                     "required_dependencies": [],
-                    "size": 1189992,
-                    "date_published": "2026-12-10T17:11:56.106920Z"
+                    "size": 1189990,
+                    "date_published": "2026-12-20T15:18:19.117065Z"
                 }
             ]
         },
@@ -6783,7 +6788,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "moonlight-1.20-2.16.39-forge.jar",
+                    "file_name": "moonlight-1.20-2.16.40-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6792,16 +6797,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar",
-                    "id": "rF6052yd",
+                    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/1564o9VP/moonlight-1.20-2.16.40-forge.jar",
+                    "id": "1564o9VP",
                     "parent_id": "twkfQtEc",
                     "hashes": {
-                        "sha512": "972d18375a4d028e421d755c111d0a523787b831fabb3160d5c5eced0df9b863f2fb515582b6fc117995c2abf908e17eb6fd17e88cf62e0c8f6adcbd777a3f17",
-                        "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc"
+                        "sha512": "467ef31bd43cd8c497c5aa6c2029b4a8c65fee8ed6a476c1c134fb77c416323b00ecaa16b73a178bb680ad27cb6637d284bd0cb537ca5ee9b1362b36981363f7",
+                        "sha1": "4d136d57ce5f7903eba6b4d8e7cd21bf20e00962"
                     },
                     "required_dependencies": [],
-                    "size": 1423451,
-                    "date_published": "2026-11-07T14:03:09.893554Z"
+                    "size": 1426982,
+                    "date_published": "2026-12-21T03:45:02.394338Z"
                 }
             ]
         },
@@ -8750,6 +8755,92 @@
             ]
         },
         {
+            "pakku_id": "TlOgmce5WvWodAyQ",
+            "pakku_links": [
+                "AZTPXC8KBRXDRrwy",
+                "kfA6vDiZ6AwitJSI"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "sodium-dynamic-lights"
+            },
+            "name": {
+                "modrinth": "Sodium Dynamic Lights"
+            },
+            "id": {
+                "modrinth": "PxQSWIcD"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium_dynamic_lights-2.0.2+1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/l7RKog7p/sodium_dynamic_lights-2.0.2+1.20.1-forge.jar",
+                    "id": "l7RKog7p",
+                    "parent_id": "PxQSWIcD",
+                    "hashes": {
+                        "sha512": "7c246b8f42076027ffa1cc5d55f6a21b522ec2cf3a69dbce5836561e265bf3cc97071f51831dfbee9d9f97b7b050fe331bb6198a01793f11be4bbcd0f8222abf",
+                        "sha1": "1d62983d056606921fb6bc94ce72c8014b9022ee"
+                    },
+                    "required_dependencies": [
+                        "vBbPDuOs",
+                        "Es5v4eyq"
+                    ],
+                    "size": 517683,
+                    "date_published": "2026-12-18T00:53:20.951839Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "kfA6vDiZ6AwitJSI",
+            "pakku_links": [
+                "1JrwMS3WLQ8KOupU"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "sodium-options-api"
+            },
+            "name": {
+                "modrinth": "Sodium Options API"
+            },
+            "id": {
+                "modrinth": "Es5v4eyq"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium_options_api-2.2.0+1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/idcTtQy2/sodium_options_api-2.2.0+1.20.1-forge.jar",
+                    "id": "idcTtQy2",
+                    "parent_id": "Es5v4eyq",
+                    "hashes": {
+                        "sha512": "2dc12aba7cf9380a75687507f4fd6b265e65be139db92489f094062d0f9bb09a53f7d5bbb38ba46e8e442c85bdcd51dc9b802b9fa32f2ec5b526b3da3a710e5b",
+                        "sha1": "ef6be825726e6ce373e6f5925ce5a690d1159130"
+                    },
+                    "required_dependencies": [
+                        "sk9rgfiA"
+                    ],
+                    "size": 725758,
+                    "date_published": "2026-12-21T13:01:30.621328Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "8NWzmtFJjTxnxMjL",
             "type": "MOD",
             "side": "CLIENT",
@@ -9598,6 +9689,43 @@
                     "required_dependencies": [],
                     "size": 33847,
                     "date_published": "2026-07-12T00:49:31.891682Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "AZTPXC8KBRXDRrwy",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "txnilib"
+            },
+            "name": {
+                "modrinth": "TxniLib"
+            },
+            "id": {
+                "modrinth": "vBbPDuOs"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "txnilib-2.1.0+1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/TpKwaH5T/txnilib-2.1.0+1.20.1-forge.jar",
+                    "id": "TpKwaH5T",
+                    "parent_id": "vBbPDuOs",
+                    "hashes": {
+                        "sha512": "42076f841792b3d6d5428cf4fe34dce072a7ae77bdc71a53b0c2c1647af85353bcafd5a8f67009e44738300625f1220a9eafb88f40d201aea55f69a777f7ee94",
+                        "sha1": "f685489c9d1303f8aefc5afe2eb62f5d82721925"
+                    },
+                    "required_dependencies": [],
+                    "size": 719549,
+                    "date_published": "2026-12-14T06:45:35.421718Z"
                 }
             ]
         },

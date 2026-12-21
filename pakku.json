@@ -6,6 +6,9 @@
     "data_packs": "config/paxi/datapacks"
   },
   "projects": {
+    "txnilib": {
+        "side": "CLIENT"
+    },
     "yeetus-experimentus": {
         "side": "CLIENT"
     },

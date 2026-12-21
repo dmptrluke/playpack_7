@@ -1,0 +1,6 @@
+[sodiumdynamiclights]
+    mode = "REALTIME"
+    self = true
+    entities = false
+    block_entities = false
+    water_sensitive_check = true
