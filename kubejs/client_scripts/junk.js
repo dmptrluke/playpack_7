@@ -3,6 +3,7 @@
 JEIEvents.hideItems(event => {
 
     event.hide('tconstruct:fishing_rod');
+    event.hide('mekanism:cardboard_box');
     event.hide('mekanism:upgrade_anchor');
 
     global.disabledBuilderCards.forEach(card => event.hide(card));

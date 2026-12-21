@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "BEB",
+    "IOI"
+  ],
+  "key": {
+    "I": {
+      "item": "create:industrial_iron_block"
+    },
+    "P": {
+      "tag": "forge:ender_pearls"
+    },
+    "B": {
+      "tag": "forge:storage_blocks/iron"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "item": "travelanchors:travel_anchor",
+    "count": 2
+  }
+}
