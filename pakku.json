@@ -6,6 +6,35 @@
     "data_packs": "config/paxi/datapacks"
   },
   "projects": {
+    "distanthorizons": { "side": "SERVER" },
+    "baguettelib": { "side": "BOTH" },
+    "ct-overhaul-village": { "side": "BOTH" },
+    "corpse-x-curios-api-compat": { "side": "BOTH" },
+    "create-structures": { "side": "BOTH" },
+    "formations": { "side": "BOTH" },
+    "formations-nether": { "side": "BOTH" },
+    "ibo": { "side": "BOTH" },
+    "incendium": { "side": "BOTH" },
+    "lithostitched": { "side": "BOTH" },
+    "mes-moogs-end-structures": { "side": "BOTH" },
+    "moogs-structure-lib": { "side": "BOTH" },
+    "netherportalfix": { "side": "BOTH" },
+    "noisiumed": { "side": "BOTH" },
+    "nullscape": { "side": "BOTH" },
+    "servercore": { "side": "BOTH" },
+    "structure-layout-optimizer": { "side": "BOTH" },
+    "terralith": { "side": "BOTH" },
+    "yungs-better-caves": { "side": "BOTH" },
+    "yungs-better-desert-temples": { "side": "BOTH" },
+    "yungs-better-dungeons": { "side": "BOTH" },
+    "yungs-better-end-island": { "side": "BOTH" },
+    "yungs-better-jungle-temples": { "side": "BOTH" },
+    "yungs-better-mineshafts": { "side": "BOTH" },
+    "yungs-better-nether-fortresses": { "side": "BOTH" },
+    "yungs-better-ocean-monuments": { "side": "BOTH" },
+    "yungs-better-strongholds": { "side": "BOTH" },
+    "yungs-better-witch-huts": { "side": "BOTH" },
+    "yungs-extras": { "side": "BOTH" },
     "txnilib": {
         "side": "CLIENT"
     },
@@ -32,5 +61,5 @@
   ],
   "client_overrides": [],
   "server_overrides": [],
-  "export_server_side_projects_to_client": true
+  "export_server_side_projects_to_client": false
 }

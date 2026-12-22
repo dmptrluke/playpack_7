@@ -3138,6 +3138,44 @@
             ]
         },
         {
+            "pakku_id": "S8Hq3ZGAVZksQB3V",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "distanthorizons"
+            },
+            "name": {
+                "modrinth": "Distant Horizons"
+            },
+            "id": {
+                "modrinth": "uCdwusMi"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "DistantHorizons-3.4.1-1.20.1-fabric-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/OyenP0BB/DistantHorizons-3.4.1-1.20.1-fabric-forge.jar",
+                    "id": "OyenP0BB",
+                    "parent_id": "uCdwusMi",
+                    "hashes": {
+                        "sha512": "b29d9fc1769f591dace3a05be8f10c96d54bd0c4aee11a50715a7186ef699e8bb88d6b64f4dbe828b8957476cbe2a58f35f40803a81a4b5238fd5ece96089591",
+                        "sha1": "b823027f82f214f7abd3de422923cb7cfd6ec2a3"
+                    },
+                    "required_dependencies": [],
+                    "size": 29585742,
+                    "date_published": "2026-12-09T02:18:13.480516Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "yDO6kGnAl7sVzqN3",
             "pakku_links": [
                 "XBGgzlvdtFMKnfvs"
@@ -8961,6 +8999,53 @@
                     ],
                     "size": 2126610,
                     "date_published": "2026-12-20T12:31:32.208805Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "veGt87vx9bmy52IG",
+            "pakku_links": [
+                "iCbzD0JygjA72bft",
+                "czseI5xSUiBY6TwC",
+                "4qmiqzc1nKligLEo"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "sophisticated-storage-create-integration"
+            },
+            "name": {
+                "modrinth": "Sophisticated Storage Create Integration"
+            },
+            "id": {
+                "modrinth": "MJ0hdevs"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/sER8pvs8/sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
+                    "id": "sER8pvs8",
+                    "parent_id": "MJ0hdevs",
+                    "hashes": {
+                        "sha512": "098a577e247bed18c3c0a64814df326b60d77cd1706d28196e356d1e2170986e48966587d174164a8b1c253a57310fd4c873a2350ed990610a320dbdcbe96f93",
+                        "sha1": "2b572420eb8f03c48da98d3d017d92304ed08182"
+                    },
+                    "required_dependencies": [
+                        "LNytGWDc",
+                        "nmoqTijg",
+                        "hMlaZH8f"
+                    ],
+                    "size": 177317,
+                    "date_published": "2026-11-30T00:46:47.180261Z"
                 }
             ]
         },
