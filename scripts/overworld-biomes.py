@@ -220,9 +220,30 @@ def generate(pack, output):
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(json.dumps(definition, indent=2) + "\n", encoding="utf-8")
 
-    target = output / DIMENSION
+    # A dimension override wins over the player's world type, including Superflat.
+    # Use Terralith only in Normal and keep vanilla fallbacks for the other dimensions.
+    preset = {"dimensions": {
+        "minecraft:overworld": dimension,
+        "minecraft:the_end": {
+            "type": "minecraft:the_end",
+            "generator": {
+                "type": "minecraft:noise",
+                "biome_source": {"type": "minecraft:the_end"},
+                "settings": "minecraft:end",
+            },
+        },
+        "minecraft:the_nether": {
+            "type": "minecraft:the_nether",
+            "generator": {
+                "type": "minecraft:noise",
+                "biome_source": {"type": "minecraft:multi_noise", "preset": "minecraft:nether"},
+                "settings": "minecraft:nether",
+            },
+        },
+    }}
+    target = output / "minecraft/worldgen/world_preset/normal.json"
     target.parent.mkdir(parents=True)
-    target.write_text(json.dumps(dimension, separators=(",", ":")), encoding="utf-8")
+    target.write_text(json.dumps(preset, separators=(",", ":")), encoding="utf-8")
 
     disabled = {"levels": [], "weight": 1, "provider": {"type": "blueprint:original"}}
     for key in sorted(slices):

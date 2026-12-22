@@ -2,5 +2,13 @@
   "pack": {
     "pack_format": 15,
     "description": "PlayPack 7 - Overworld Biomes"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "minecraft",
+        "path": "dimension/overworld\\.json"
+      }
+    ]
   }
 }
