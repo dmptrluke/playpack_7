@@ -1,5 +1,39 @@
-// Cultural Delights 0.16.7 uses the obsolete "alternative" condition on both leaf types.
 ServerEvents.highPriorityData(event => {
+    // Match wild cucumbers and eggplants by guaranteeing seeds unless sheared.
+    const shears = { condition: 'minecraft:match_tool', predicate: { tag: 'forge:shears' } };
+    event.addJson('culturaldelights:loot_tables/blocks/wild_corn', {
+        type: 'minecraft:block',
+        pools: [
+            {
+                rolls: 1,
+                entries: [{
+                    type: 'minecraft:alternatives',
+                    children: [
+                        { type: 'minecraft:item', name: 'culturaldelights:wild_corn', conditions: [shears] },
+                        {
+                            type: 'minecraft:item', name: 'culturaldelights:corn_kernels',
+                            functions: [
+                                {
+                                    function: 'minecraft:apply_bonus', enchantment: 'minecraft:fortune',
+                                    formula: 'minecraft:uniform_bonus_count', parameters: { bonusMultiplier: 2 }
+                                },
+                                { function: 'minecraft:explosion_decay' }
+                            ]
+                        }
+                    ]
+                }]
+            },
+            {
+                rolls: 1,
+                conditions: [
+                    { condition: 'minecraft:inverted', term: shears },
+                    { condition: 'minecraft:random_chance', chance: 0.5 }
+                ],
+                entries: [{ type: 'minecraft:item', name: 'minecraft:wheat_seeds' }]
+            }
+        ]
+    });
+
     // Slice & Dice treats Mechanical Harvesters as knives. Straw is an extra drop.
     const corn = 'culturaldelights:corn_upper';
     const ripe = { condition: 'minecraft:block_state_property', block: corn, properties: { age: '3' } };
@@ -20,6 +54,7 @@ ServerEvents.highPriorityData(event => {
         functions: [{ function: 'minecraft:explosion_decay' }]
     });
 
+    // Cultural Delights 0.16.7 uses the obsolete "alternative" condition on both leaf types.
     const collectLeaves = {
         condition: 'minecraft:any_of',
         terms: [
