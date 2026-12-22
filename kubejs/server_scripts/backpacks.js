@@ -1,5 +1,10 @@
 // requires: sophisticatedbackpacks
 
+// Let the bag handle sleep without replacing the player's spawn or home bed.
+ServerEvents.tags('block', event => {
+    event.add('sleep_tight:laying_beds_blacklist', 'sophisticatedbackpacks:sleeping_bag');
+});
+
 ServerEvents.recipes(event => {
     event.forEachRecipe({ id: 'sophisticatedbackpacks:upgrade_base' }, recipe => {
         recipe.merge({ result: { item: 'sophisticatedbackpacks:upgrade_base', count: 4 } });
