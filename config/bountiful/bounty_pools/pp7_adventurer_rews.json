@@ -1,9 +1,9 @@
 {
   "replace": true,
   "content": {
-    "item_travelersbackpack_standard": {
+    "item_sophisticatedbackpacks_backpack": {
       "type": "item",
-      "content": "travelersbackpack:standard",
+      "content": "sophisticatedbackpacks:backpack",
       "amount": {
         "min": 1,
         "max": 1
@@ -12,9 +12,9 @@
       "rarity": "RARE",
       "weightMult": 1.58273
     },
-    "item_travelersbackpack_blue_sleeping_bag": {
+    "item_upgrade_aquatic_blue_bedroll": {
       "type": "item",
-      "content": "travelersbackpack:blue_sleeping_bag",
+      "content": "upgrade_aquatic:blue_bedroll",
       "amount": {
         "min": 1,
         "max": 2

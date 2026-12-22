@@ -1,16 +1,17 @@
 {
   "title": "More Baggage",
   "description": [
-    "Tier upgrades improve a Traveler's Backpack. The upgrade is applied to a backpack at a smithing table.",
+    "Surround a backpack with eight copper or iron ingots at a crafting table. If you start with copper, you only need four iron ingots for the next tier.",
+    "Keep upgrading with gold and diamond, then use a smithing table for netherite.",
     {
       "recipe": {
-        "id": "travelersbackpack:standard_smithing",
-        "category": "minecraft:smithing"
+        "id": "sophisticatedbackpacks:iron_backpack",
+        "category": "minecraft:crafting"
       },
       "type": "recipe"
     }
   ],
-  "icon": "travelersbackpack:iron_tier_upgrade",
+  "icon": "sophisticatedbackpacks:iron_backpack",
   "x": 3,
   "y": 2.5,
   "deps": {
@@ -21,13 +22,15 @@
   "tasks": [
     {
       "items": [
-        "travelersbackpack:iron_tier_upgrade",
-        "travelersbackpack:gold_tier_upgrade",
-        "travelersbackpack:diamond_tier_upgrade",
-        "travelersbackpack:netherite_tier_upgrade"
+        "sophisticatedbackpacks:copper_backpack",
+        "sophisticatedbackpacks:iron_backpack",
+        "sophisticatedbackpacks:gold_backpack",
+        "sophisticatedbackpacks:diamond_backpack",
+        "sophisticatedbackpacks:netherite_backpack"
       ],
       "type": "item",
-      "title": "Get Any Backpack Tier Upgrade"
+      "slots": ["inventory", "curios"],
+      "title": "Get a Copper Backpack or Better"
     }
   ],
   "rewards": [

@@ -31,6 +31,10 @@ StartupEvents.modifyCreativeTab('mekanism:mekanism', event => {
     event.remove('mekanism:upgrade_anchor');
 });
 
+for (const tab of ['minecraft:functional_blocks', 'minecraft:tools_and_utilities']) {
+    StartupEvents.modifyCreativeTab(tab, event => event.remove('@ironchests'));
+}
+
 StartupEvents.modifyCreativeTab('darkutils:creative_tab', event => {
     event.addAfter('darkutils:blank_plate', 'darkutils:infused_plate');
 });

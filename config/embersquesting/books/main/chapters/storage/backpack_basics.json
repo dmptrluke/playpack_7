@@ -1,15 +1,24 @@
 {
   "title": "Pack It In",
   "description": [
-    "A Traveler's Backpack gives you portable storage and tanks for liquid."
+    "Equip a backpack in your back slot and press B to open it. A basic backpack holds 27 stacks and has two upgrade slots."
   ],
-  "icon": "travelersbackpack:standard",
+  "icon": "sophisticatedbackpacks:backpack",
   "x": 1,
   "y": 2.5,
   "tasks": [
     {
-      "item": "travelersbackpack:standard",
-      "type": "item"
+      "items": [
+        "sophisticatedbackpacks:backpack",
+        "sophisticatedbackpacks:copper_backpack",
+        "sophisticatedbackpacks:iron_backpack",
+        "sophisticatedbackpacks:gold_backpack",
+        "sophisticatedbackpacks:diamond_backpack",
+        "sophisticatedbackpacks:netherite_backpack"
+      ],
+      "type": "item",
+      "slots": ["inventory", "curios"],
+      "title": "Get a Backpack"
     }
   ],
   "rewards": [

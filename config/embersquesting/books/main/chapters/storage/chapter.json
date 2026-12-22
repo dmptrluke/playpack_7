@@ -1,6 +1,6 @@
 {
   "title": "Storage Wars",
-  "icon": "ironchests:iron_chest",
+  "icon": "sophisticatedstorage:iron_chest",
   "order": 14,
   "scope": "team",
   "group": "everyday_life",

@@ -1,0 +1,172 @@
+[server]
+	controllerRange = 12
+
+	# Limit stationary storage to a single 2x upgrade. Portable storage uses ordinary stacks.
+	maxUpgradesPerStorage = [
+		"chest|stack_upgrades|1",
+		"barrel|stack_upgrades|1",
+		"limited_barrel|stack_upgrades|1",
+		"shulker_box|stack_upgrades|0",
+		"chest|furnace_upgrades|1",
+		"chest|jukebox_upgrades|1",
+		"barrel|furnace_upgrades|1",
+		"barrel|jukebox_upgrades|1",
+		"limited_barrel|furnace_upgrades|1",
+		"limited_barrel|jukebox_upgrades|1",
+		"shulker_box|furnace_upgrades|1",
+		"shulker_box|jukebox_upgrades|1"
+	]
+
+	[server.advancedHopperUpgrade]
+		transferSpeedTicks = 8
+		maxTransferStackSize = 4
+
+	[server.shulkerBoxDisallowedItems]
+		containerItemsDisallowed = true
+		disallowedItems = ["thermal:satchel", "supplementaries:sack", "minecraft:bundle", "quark:backpack"]
+
+	# Match backpack capacities. Inventories above 81 slots use twelve columns.
+	[server.WoodChest]
+		inventorySlotCount = 27
+		upgradeSlotCount = 1
+
+	[server.CopperChest]
+		inventorySlotCount = 36
+		upgradeSlotCount = 1
+
+	[server.IronChest]
+		inventorySlotCount = 45
+		upgradeSlotCount = 2
+
+	[server.GoldChest]
+		inventorySlotCount = 63
+		upgradeSlotCount = 2
+
+	[server.DiamondChest]
+		inventorySlotCount = 81
+		upgradeSlotCount = 3
+
+	[server.NetheriteChest]
+		inventorySlotCount = 108
+		upgradeSlotCount = 4
+
+	[server.WoodBarrel]
+		inventorySlotCount = 27
+		upgradeSlotCount = 1
+
+	[server.CopperBarrel]
+		inventorySlotCount = 36
+		upgradeSlotCount = 1
+
+	[server.IronBarrel]
+		inventorySlotCount = 45
+		upgradeSlotCount = 2
+
+	[server.GoldBarrel]
+		inventorySlotCount = 63
+		upgradeSlotCount = 2
+
+	[server.DiamondBarrel]
+		inventorySlotCount = 81
+		upgradeSlotCount = 3
+
+	[server.NetheriteBarrel]
+		inventorySlotCount = 108
+		upgradeSlotCount = 4
+
+	[server.ShulkerBox]
+		inventorySlotCount = 27
+		upgradeSlotCount = 1
+
+	[server.CopperShulkerBox]
+		inventorySlotCount = 36
+		upgradeSlotCount = 2
+
+	[server.IronShulkerBox]
+		inventorySlotCount = 45
+		upgradeSlotCount = 2
+
+	[server.GoldShulkerBox]
+		inventorySlotCount = 63
+		upgradeSlotCount = 2
+
+	[server.DiamondShulkerBox]
+		inventorySlotCount = 81
+		upgradeSlotCount = 2
+
+	[server.NetheriteShulkerBox]
+		inventorySlotCount = 108
+		upgradeSlotCount = 3
+
+	# Divide each tier’s bulk capacity evenly across the displayed compartments.
+	[server.LimitedBarrelI]
+		baseSlotLimitMultiplier = 60
+
+	[server.LimitedBarrelII]
+		baseSlotLimitMultiplier = 30
+
+	[server.LimitedBarrelIII]
+		baseSlotLimitMultiplier = 20
+
+	[server.LimitedBarrelIV]
+		baseSlotLimitMultiplier = 15
+
+	[server.LimitedCopperBarrelI]
+		baseSlotLimitMultiplier = 96
+
+	[server.LimitedCopperBarrelII]
+		baseSlotLimitMultiplier = 48
+
+	[server.LimitedCopperBarrelIII]
+		baseSlotLimitMultiplier = 32
+
+	[server.LimitedCopperBarrelIV]
+		baseSlotLimitMultiplier = 24
+
+	[server.LimitedIronBarrelI]
+		baseSlotLimitMultiplier = 120
+
+	[server.LimitedIronBarrelII]
+		baseSlotLimitMultiplier = 60
+
+	[server.LimitedIronBarrelIII]
+		baseSlotLimitMultiplier = 40
+
+	[server.LimitedIronBarrelIV]
+		baseSlotLimitMultiplier = 30
+
+	[server.LimitedGoldBarrelI]
+		baseSlotLimitMultiplier = 180
+
+	[server.LimitedGoldBarrelII]
+		baseSlotLimitMultiplier = 90
+
+	[server.LimitedGoldBarrelIII]
+		baseSlotLimitMultiplier = 60
+
+	[server.LimitedGoldBarrelIV]
+		baseSlotLimitMultiplier = 45
+
+	[server.LimitedDiamondBarrelI]
+		baseSlotLimitMultiplier = 240
+
+	[server.LimitedDiamondBarrelII]
+		baseSlotLimitMultiplier = 120
+
+	[server.LimitedDiamondBarrelIII]
+		baseSlotLimitMultiplier = 80
+
+	[server.LimitedDiamondBarrelIV]
+		baseSlotLimitMultiplier = 60
+
+	[server.LimitedNetheriteBarrelI]
+		baseSlotLimitMultiplier = 300
+
+	[server.LimitedNetheriteBarrelII]
+		baseSlotLimitMultiplier = 150
+
+	[server.LimitedNetheriteBarrelIII]
+		baseSlotLimitMultiplier = 100
+
+	[server.LimitedNetheriteBarrelIV]
+		baseSlotLimitMultiplier = 75

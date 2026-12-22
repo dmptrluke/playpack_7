@@ -1,19 +1,21 @@
 {
   "title": "Bigger on the Inside",
   "description": [
-    "Iron Chests offer larger storage than ordinary chests. Don't know why making it out of metal makes it bigger, but hey, it's a video game."
+    "Upgrade a wooden chest or barrel to copper for an extra row of storage, or iron for two. You can apply tier upgrades directly to a placed chest or barrel."
   ],
-  "icon": "ironchests:iron_chest",
+  "icon": "sophisticatedstorage:iron_chest",
   "x": 2,
   "y": 5,
   "tasks": [
     {
       "items": [
-        "ironchests:copper_chest",
-        "ironchests:iron_chest"
+        "sophisticatedstorage:copper_chest",
+        "sophisticatedstorage:iron_chest",
+        "sophisticatedstorage:copper_barrel",
+        "sophisticatedstorage:iron_barrel"
       ],
       "type": "item",
-      "title": "Get a Copper or Iron Chest"
+      "title": "Get a Copper or Iron Chest or Barrel"
     }
   ],
   "rewards": [

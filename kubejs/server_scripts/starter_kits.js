@@ -21,7 +21,7 @@ starterKit('naturalist', player => {
     player.give(Item.of('minecraft:copper_ingot', 2));
     player.give('minecraft:compass');
     player.give('minecraft:leather_boots');
-    player.give('travelersbackpack:white_sleeping_bag');
+    player.give('upgrade_aquatic:white_bedroll');
 });
 
 starterKit('homesteader', player => {

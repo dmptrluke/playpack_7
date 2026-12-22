@@ -1,9 +1,9 @@
 {
   "title": "Chest Improvement",
   "description": [
-    "Use an Iron Chests upgrade to convert a chest to a larger tier."
+    "Place a Storage Controller next to a group of connected chests and barrels. Double right-click it to deposit matching items from your inventory. Memorise a slot to keep accepting that item even when the slot is empty."
   ],
-  "icon": "ironchests:iron_chest_upgrade",
+  "icon": "sophisticatedstorage:controller",
   "x": 4,
   "y": 5,
   "deps": {
@@ -14,16 +14,10 @@
   "tasks": [
     {
       "items": [
-        "ironchests:copper_chest_upgrade",
-        "ironchests:iron_chest_upgrade",
-        "ironchests:gold_chest_upgrade",
-        "ironchests:diamond_chest_upgrade",
-        "ironchests:obsidian_chest_upgrade",
-        "ironchests:netherite_chest_upgrade",
-        "ironchests:crystal_chest_upgrade"
+        "sophisticatedstorage:controller"
       ],
       "type": "item",
-      "title": "Get Any Chest Upgrade"
+      "title": "Get a Storage Controller"
     }
   ],
   "rewards": [

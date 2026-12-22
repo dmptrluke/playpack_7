@@ -73,6 +73,13 @@ ClientEvents.highPriorityAssets(event => {
     group('log_bridge_stairs', bridges + '.+_log_bridge_stair');
     group('rope_bridge_stairs', bridges + '.+_rope_bridge_stair');
 
+    // Collapse wood finishes while keeping each tier and compartment count visible.
+    ['', 'copper_', 'iron_', 'gold_', 'diamond_', 'netherite_'].forEach(tier => {
+        const blocks = ['chest', 'barrel', 'shulker_box'].map(block => tier + block);
+        [1, 2, 3, 4].forEach(count => blocks.push('limited_' + tier + 'barrel_' + count));
+        blocks.forEach(block => group('sophisticated_' + block, 'sophisticatedstorage:' + block));
+    });
+
     const drawers = '(storagedrawers:(?!compacting_)|everycomp:sd/).+_';
     group('drawer_trim', drawers + 'trim');
     ['full', 'half'].forEach(depth => {

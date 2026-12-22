@@ -56,10 +56,12 @@ key_key.mekanism.description:key.keyboard.n:SHIFT
 key_key.mekanism.module_tweaker:key.keyboard.backslash:NONE
 key_key.mekanism.key_boost:key.keyboard.left.control:NONE
 key_key.mekanism.key_hud:key.keyboard.f9:NONE
-key_key.travelersbackpack.inventory:key.keyboard.b:NONE
-key_key.travelersbackpack.sort:key.keyboard.unknown:NONE
-key_key.travelersbackpack.ability:key.keyboard.unknown:NONE
-key_key.travelersbackpack.cycle_tool:key.keyboard.x:NONE
+key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b:NONE
+key_key.sophisticatedbackpacks.tool_swap:key.keyboard.x:NONE
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown:NONE
+key_key.sophisticatedcore.sort:key.keyboard.unknown:NONE
+key_key.sophisticatedcore.transfer_to_storage:key.keyboard.unknown:NONE
+key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.unknown:NONE
 key_key.cofh.mode_change_increment:key.keyboard.c:NONE
 key_key.cofh.mode_change_decrement:key.keyboard.unknown:NONE
 key_key.ponder.ponder:key.keyboard.w:NONE

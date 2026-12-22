@@ -1,9 +1,9 @@
 {
   "title": "Handy Luggage",
   "description": [
-    "Functional upgrades add useful features such as crafting, feeding, item pickup, smelting."
+    "Add a crafting grid, pick up nearby items or smelt ores by fitting upgrades to your backpack. Each tank upgrade stores one fluid and takes up two columns of storage."
   ],
-  "icon": "travelersbackpack:pickup_upgrade",
+  "icon": "sophisticatedbackpacks:pickup_upgrade",
   "x": 5,
   "y": 2.5,
   "deps": {
@@ -14,16 +14,36 @@
   "tasks": [
     {
       "items": [
-        "travelersbackpack:crafting_upgrade",
-        "travelersbackpack:feeding_upgrade",
-        "travelersbackpack:pickup_upgrade",
-        "travelersbackpack:furnace_upgrade",
-        "travelersbackpack:blast_furnace_upgrade",
-        "travelersbackpack:smoker_upgrade",
-        "travelersbackpack:stonecutter_upgrade",
-        "travelersbackpack:anvil_upgrade",
-        "travelersbackpack:magnet_upgrade",
-        "travelersbackpack:tanks_upgrade"
+        "sophisticatedbackpacks:advanced_deposit_upgrade",
+        "sophisticatedbackpacks:advanced_feeding_upgrade",
+        "sophisticatedbackpacks:advanced_filter_upgrade",
+        "sophisticatedbackpacks:advanced_jukebox_upgrade",
+        "sophisticatedbackpacks:advanced_magnet_upgrade",
+        "sophisticatedbackpacks:advanced_pickup_upgrade",
+        "sophisticatedbackpacks:advanced_refill_upgrade",
+        "sophisticatedbackpacks:advanced_restock_upgrade",
+        "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
+        "sophisticatedbackpacks:advanced_void_upgrade",
+        "sophisticatedbackpacks:anvil_upgrade",
+        "sophisticatedbackpacks:blasting_upgrade",
+        "sophisticatedbackpacks:crafting_upgrade",
+        "sophisticatedbackpacks:deposit_upgrade",
+        "sophisticatedbackpacks:everlasting_upgrade",
+        "sophisticatedbackpacks:feeding_upgrade",
+        "sophisticatedbackpacks:filter_upgrade",
+        "sophisticatedbackpacks:jukebox_upgrade",
+        "sophisticatedbackpacks:magnet_upgrade",
+        "sophisticatedbackpacks:pickup_upgrade",
+        "sophisticatedbackpacks:refill_upgrade",
+        "sophisticatedbackpacks:restock_upgrade",
+        "sophisticatedbackpacks:sleeping_upgrade",
+        "sophisticatedbackpacks:smelting_upgrade",
+        "sophisticatedbackpacks:smithing_upgrade",
+        "sophisticatedbackpacks:smoking_upgrade",
+        "sophisticatedbackpacks:stonecutter_upgrade",
+        "sophisticatedbackpacks:tank_upgrade",
+        "sophisticatedbackpacks:tool_swapper_upgrade",
+        "sophisticatedbackpacks:void_upgrade"
       ],
       "type": "item",
       "title": "Get Any Functional Backpack Upgrade"
