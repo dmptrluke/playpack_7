@@ -1,7 +1,7 @@
 {
   "title": "Putting the Presses to Work",
   "description": [
-    "Make yourself an Inscriber and hook it up to power.",
+    "Use the matching press in an Inscriber or Multiservo Press. Gold Ingots make Logic Circuits, diamonds make Engineering Circuits and Certus Quartz makes Calculation Circuits.",
     {
       "recipe": {
         "id": "ae2:network/blocks/inscribers",
@@ -9,27 +9,33 @@
       },
       "type": "recipe"
     },
-    "Put a press in the top slot and the material in the middle. Gold makes Logic Circuits, diamonds make Engineering Circuits and Certus Quartz makes Calculation Circuits.",
+    "In an Inscriber, put the press in the top slot and the material in the middle.",
     {
       "recipe": {
-        "id": "ae2:inscriber/logic_processor_print",
+        "id": "playpack:inscriber/logic_processor_print",
         "category": "ae2:inscriber"
       },
       "type": "recipe"
-    }
+    },
+    "With Create, give the press to a Deployer and follow it with a Mechanical Press. Use a Golden Sheet for Logic Circuits."
   ],
-  "icon": "ae2:inscriber",
-  "x": -1,
+  "icon": "ae2:printed_logic_processor",
+  "x": -2,
   "y": 4,
   "deps": {
     "all": [
-      "applied_energistics/inscriber_presses"
+      "applied_energistics/making_fluix"
     ]
   },
   "tasks": [
     {
-      "item": "ae2:inscriber",
-      "type": "item"
+      "items": [
+        "ae2:printed_logic_processor",
+        "ae2:printed_calculation_processor",
+        "ae2:printed_engineering_processor"
+      ],
+      "type": "item",
+      "title": "Obtain any printed circuit"
     }
   ],
   "rewards": [

@@ -1,14 +1,7 @@
 {
   "title": "Controlling the System",
   "description": [
-    "Smelt the four blocks of Sky Stone you brought back. For Fluix, toss Charged Certus Quartz, Redstone Dust and Nether Quartz into water. You can charge more Certus Quartz in your Charger.",
-    {
-      "recipe": {
-        "id": "ae2:transform/fluix_crystals",
-        "category": "ae2:item_transformation"
-      },
-      "type": "recipe"
-    },
+    "Smelt the four blocks of Sky Stone you brought back from the meteorite.",
     {
       "recipe": {
         "id": "ae2:network/blocks/controller",
@@ -20,7 +13,7 @@
   ],
   "icon": "ae2:controller",
   "x": 1,
-  "y": 4,
+  "y": 6,
   "deps": {
     "all": [
       "applied_energistics/some_assembly_required"

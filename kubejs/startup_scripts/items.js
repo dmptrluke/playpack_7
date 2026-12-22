@@ -1,4 +1,11 @@
 StartupEvents.registry('item', event => {
+    ['Logic', 'Calculation', 'Engineering'].forEach(kind => {
+        const processor = kind.toLowerCase() + '_processor';
+        event.create('unfinished_' + processor)
+            .displayName('Unfinished ' + kind + ' Processor')
+            .texture('ae2:item/' + processor);
+    });
+
     event.create('darkutils:infused_plate')
         .modelJson({
             parent: 'darkutils:block/trap_base',

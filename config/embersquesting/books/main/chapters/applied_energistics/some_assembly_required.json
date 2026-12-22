@@ -1,9 +1,13 @@
 {
   "title": "Some Assembly Required",
   "description": [
-    "Set up two Deployers and a Mechanical Press over a moving belt, in that order.",
+    "Any circuit works. Start with Engineering if you're building an ME Controller or Drive.",
     "",
-    "Start with Printed Silicon. Have the first Deployer add a printed circuit and the second add Redstone Dust. Any circuit works, but you'll need Engineering Processors for the Controller and Drive.",
+    "Join Printed Silicon and a printed circuit in a Multiservo Press or Combiner. Both parts are used up.",
+    "",
+    "Solder the Unfinished Processor with one Redstone Dust in an Induction Smelter or 10 units of Redstone in a Metallurgic Infuser.",
+    "",
+    "With Create, start with Printed Silicon on a belt. Use two Deployers to add the circuit and then Redstone Dust. Finish with a Mechanical Press.",
     {
       "recipe": {
         "id": "ae2:inscriber/engineering_processor",
@@ -13,10 +17,11 @@
     }
   ],
   "icon": "ae2:engineering_processor",
-  "x": 1,
+  "x": -1,
   "y": 6,
   "deps": {
     "all": [
+      "applied_energistics/inscriber",
       "applied_energistics/silicon_valley"
     ]
   },

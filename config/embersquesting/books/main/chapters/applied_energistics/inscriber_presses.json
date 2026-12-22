@@ -3,7 +3,9 @@
   "description": [
     "Break the Mysterious Cube without Silk Touch to get all four presses.",
     "",
-    "Need spares? Use a Deployer holding the original press on an Iron Sheet, then run it under a Mechanical Press.",
+    "The presses are reusable. To copy one, use an Iron Block in an Inscriber or four Iron Ingots in a Multiservo Press.",
+    "",
+    "With Create, give the original press to a Deployer. Run an Iron Sheet under the Deployer and then a Mechanical Press.",
     {
       "recipe": {
         "id": "ae2:inscriber/silicon_press",

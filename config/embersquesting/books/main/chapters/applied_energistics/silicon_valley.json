@@ -1,7 +1,7 @@
 {
   "title": "Silicon Valley",
   "description": [
-    "Run some Certus Quartz through a Millstone or a Mekanism Crusher, then smelt the dust.",
+    "Grind Certus Quartz in a Millstone, Crusher or Pulverizer, then smelt the dust into Silicon.",
     {
       "recipe": {
         "id": "ae2:smelting/silicon_from_certus_quartz_dust",
@@ -9,21 +9,22 @@
       },
       "type": "recipe"
     },
-    "Use the Silicon Press in your Inscriber to make Printed Silicon. You'll need one for every processor.",
+    "Use the Silicon Press in an Inscriber or Multiservo Press. You'll need one Printed Silicon per processor.",
     {
       "recipe": {
-        "id": "ae2:inscriber/silicon_print",
+        "id": "playpack:inscriber/silicon_print",
         "category": "ae2:inscriber"
       },
       "type": "recipe"
-    }
+    },
+    "A Deployer holding the Silicon Press followed by a Mechanical Press gives you two Printed Silicon per Silicon."
   ],
   "icon": "ae2:printed_silicon",
-  "x": -1,
-  "y": 6,
+  "x": 0,
+  "y": 4,
   "deps": {
     "all": [
-      "applied_energistics/inscriber"
+      "applied_energistics/making_fluix"
     ]
   },
   "tasks": [

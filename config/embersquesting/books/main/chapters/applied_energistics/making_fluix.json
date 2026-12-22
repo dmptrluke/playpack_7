@@ -1,0 +1,36 @@
+{
+  "title": "Making Fluix",
+  "description": [
+    "Charge a Certus Quartz Crystal in your Charger. Toss it into water with one Redstone Dust and one Nether Quartz to make two Fluix Crystals.",
+    {
+      "recipe": {
+        "id": "ae2:transform/fluix_crystals",
+        "category": "ae2:item_transformation"
+      },
+      "type": "recipe"
+    },
+    "You'll need Fluix for your ME network. Set one crystal aside if you're making an Inscriber."
+  ],
+  "icon": "ae2:fluix_crystal",
+  "x": -1,
+  "y": 2,
+  "deps": {
+    "all": [
+      "applied_energistics/getting_quartz",
+      "applied_energistics/inscriber_presses"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ae2:fluix_crystal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:quartz",
+      "count": 4,
+      "type": "item"
+    }
+  ]
+}

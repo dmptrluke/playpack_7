@@ -3,7 +3,7 @@
   "description": [
     "Stick a Storage Bus on a chest and connect it to your ME network. Everything inside will be accessible through your terminal.",
     "",
-    "This also works on a Drawer Controller, giving you access to an entire wall of drawers with a single bus.",
+    "Put the bus on a Drawer Controller or a Sophisticated Storage Controller to access all the storage linked to it.",
     {
       "recipe": {
         "id": "ae2:network/parts/storage_bus",
