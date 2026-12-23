@@ -1,0 +1,8 @@
+_version = 6
+
+[common.logging.warning]
+    showGarbageCollectorWarning = false
+    showLowMemoryWarningOnStartup = false
+    showSlowWorldGenSettingWarnings = false
+    # DH groups the Chunky notice with other startup compatibility warnings.
+    showModCompatibilityWarningsOnStartup = false
