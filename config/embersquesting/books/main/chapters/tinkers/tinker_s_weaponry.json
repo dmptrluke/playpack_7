@@ -1,7 +1,7 @@
 {
   "title": "Tinker's Weaponry",
   "description": [
-    "Tinker's Weapons open the door to hitting harder and swinging faster without any enchantments at all."
+    "Choose a Tinkers' weapon for close combat, ranged attacks or spellcasting."
   ],
   "icon": "tconstruct:sword{Damage:0,tic_broken:0b,tic_persistent:{}}",
   "x": 2.75,
@@ -9,9 +9,8 @@
   "tasks": [
     {
       "keep": true,
-      "match_components": "none",
-      "item": "tconstruct:sword",
-      "components": "{Damage:0,tic_broken:0b,tic_persistent:{}}",
+      "tag": "playpack:tinkers_weapons",
+      "title": "Obtain any Tinkers' weapon",
       "type": "item"
     }
   ],
