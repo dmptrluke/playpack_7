@@ -6,6 +6,7 @@
     "sodium:general.render_distance": 10,
     "sodium:general.simulation_distance": 6,
     "sodium:quality.graphics": "FAST",
+    "sodium:quality.leaves_quality": "FANCY",
     "sodium:quality.entity_distance_scaling": 75,
     "sodium:quality.particles": "DECREASED",
     "sodium:quality.render_clouds": "FAST",

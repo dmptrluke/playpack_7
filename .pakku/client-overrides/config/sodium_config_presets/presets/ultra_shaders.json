@@ -5,7 +5,7 @@
     "sodium:general.render_distance": 12,
     "sodium:general.simulation_distance": 10,
     "sodium:quality.graphics": "FANCY",
-    "sodium:quality.entity_distance_scaling": 150,
+    "sodium:quality.entity_distance_scaling": 125,
     "sodium:quality.particles": "ALL",
     "sodium:quality.render_clouds": "OFF",
     "sodium:quality.entity_shadows": true,
