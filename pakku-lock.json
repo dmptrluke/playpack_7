@@ -8793,6 +8793,47 @@
             ]
         },
         {
+            "pakku_id": "BvQGtudDVHEHQBGm",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "sodium-config-presets"
+            },
+            "name": {
+                "modrinth": "Sodium Config Presets"
+            },
+            "id": {
+                "modrinth": "vDRQ9P4P"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium_config_presets-1.0.0+1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/vDRQ9P4P/versions/fWLlOvg4/sodium_config_presets-1.0.0+1.20.1-forge.jar",
+                    "id": "fWLlOvg4",
+                    "parent_id": "vDRQ9P4P",
+                    "hashes": {
+                        "sha512": "cac2fbd30ae7204f6dd2931405e2f9e6b0b79915aaffc796b898434ddf9582bde99872bb44ff66490405dd8c2699248f15b135d7b57e3c8e477b00625b2c417d",
+                        "sha1": "74979e0e872f90f51aa71c751e6d663d18f1f4d0"
+                    },
+                    "required_dependencies": [
+                        "sk9rgfiA",
+                        "Es5v4eyq",
+                        "vBbPDuOs"
+                    ],
+                    "size": 115817,
+                    "date_published": "2026-12-21T13:02:55.275245Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "TlOgmce5WvWodAyQ",
             "pakku_links": [
                 "AZTPXC8KBRXDRrwy",

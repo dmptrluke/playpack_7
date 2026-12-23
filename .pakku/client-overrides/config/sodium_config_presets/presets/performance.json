@@ -1,0 +1,26 @@
+{
+  "name": "Performance",
+  "order": 0,
+  "default_for": "low",
+  "options": {
+    "sodium:general.render_distance": 10,
+    "sodium:general.simulation_distance": 6,
+    "sodium:quality.graphics": "FAST",
+    "sodium:quality.entity_distance_scaling": 75,
+    "sodium:quality.particles": "DECREASED",
+    "sodium:quality.render_clouds": "FAST",
+    "sodium:quality.entity_shadows": false,
+    "sodium:quality.biome_blend_radius": 1,
+    "sodium:quality.mipmap_levels": 4,
+    "sodium_dynamic_lights:page.mode": "FAST",
+    "distanthorizons:terrain.rendering": false,
+    "distanthorizons:terrain.distance": 32,
+    "distanthorizons:terrain.quality": "LOW",
+    "distanthorizons:terrain.cpu": "MINIMAL_IMPACT",
+    "distanthorizons:terrain.generation": "DISABLED",
+    "distanthorizons:terrain.chunks": "PRE_EXISTING_ONLY"
+  },
+  "shaders": {
+    "enabled": false
+  }
+}

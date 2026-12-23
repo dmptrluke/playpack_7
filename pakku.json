@@ -6,7 +6,7 @@
     "data_packs": "config/paxi/datapacks"
   },
   "projects": {
-    "distanthorizons": { "side": "SERVER" },
+    "distanthorizons": { "side": "BOTH" },
     "baguettelib": { "side": "BOTH" },
     "ct-overhaul-village": { "side": "BOTH" },
     "corpse-x-curios-api-compat": { "side": "BOTH" },
