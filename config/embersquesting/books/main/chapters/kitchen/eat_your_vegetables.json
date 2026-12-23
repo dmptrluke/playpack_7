@@ -1,0 +1,19 @@
+{
+  "title": "Eat Your Vegetables",
+  "x": 6,
+  "y": 9.5,
+  "deps": {
+    "all": [
+      "kitchen/whats_cooking"
+    ]
+  },
+  "tasks": [
+    {
+      "keep": true,
+      "tag": "playpack:foods/veggiesdelight",
+      "type": "item",
+      "title": "Submit Any Veggies Delight Food Items"
+    }
+  ],
+  "shape": "circle"
+}

@@ -72,6 +72,9 @@ ServerEvents.recipes(function biofuelRecipes(event) {
         // PlayPack crop extensions
         'farmersdelight:cabbage', 'farmersdelight:onion', 'farmersdelight:tomato',
         'farmersdelight:rice', 'farmersdelight:rice_panicle',
+        'veggiesdelight:bellpepper', 'veggiesdelight:broccoli', 'veggiesdelight:cauliflower',
+        'veggiesdelight:garlic', 'veggiesdelight:sweet_potato',
+        'veggiesdelight:turnip', 'veggiesdelight:zucchini',
         'culturaldelights:corn_cob', 'culturaldelights:eggplant',
         'culturaldelights:cucumber', 'culturaldelights:avocado', 'culturaldelights:white_eggplant',
         'rusticdelight:bell_pepper_green', 'rusticdelight:bell_pepper_red',

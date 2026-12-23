@@ -27,6 +27,10 @@ ServerEvents.tags('item', event => {
             'honey_pancakes', 'pancakes', 'pumpkin_pancakes', 'vegetable_pancakes',
             'rice_roll_royale'
         ],
+        veggiesdelight: [
+            'beetroot_brownie_tray', 'carrot_cake', 'lasagna_pan', 'stuffed_bellpeppers_block',
+            'sweet_potato_pie', 'vegan_pizza', 'zucchini_quiche'
+        ],
         windswept_delights: []
     };
 

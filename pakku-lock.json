@@ -10060,6 +10060,43 @@
             ]
         },
         {
+            "pakku_id": "8nnFbfDszhRQilH9",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "veggies-delight"
+            },
+            "name": {
+                "modrinth": "Veggies Delight (A Farmer's Delight Add-on)"
+            },
+            "id": {
+                "modrinth": "emQ94xri"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "VeggiesDelight-1.20.1-1.9.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/emQ94xri/versions/fNQAXtVi/VeggiesDelight-1.20.1-1.9.3.jar",
+                    "id": "fNQAXtVi",
+                    "parent_id": "emQ94xri",
+                    "hashes": {
+                        "sha512": "ad814f48bb9362cab06a5a7fcb53098cb0da90ae92b6a26abbc6d5a3b2079a845e8363fc7c0f167627b3a6285193e72b318c50fa6057437d01d58c70be54dc2f",
+                        "sha1": "783d60320cb58c677197bcebf5db72d0c1c7a727"
+                    },
+                    "required_dependencies": [],
+                    "size": 598808,
+                    "date_published": "2026-07-22T10:06:19.929117Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "HXyfSjI14HmyemAu",
             "type": "MOD",
             "side": "BOTH",
