@@ -3,7 +3,7 @@
   "order": 0,
   "default_for": "low",
   "options": {
-    "sodium:general.render_distance": 10,
+    "sodium:general.render_distance": 8,
     "sodium:general.simulation_distance": 6,
     "sodium:quality.graphics": "FAST",
     "sodium:quality.leaves_quality": "FANCY",
@@ -11,7 +11,7 @@
     "sodium:quality.particles": "DECREASED",
     "sodium:quality.render_clouds": "FAST",
     "sodium:quality.entity_shadows": false,
-    "sodium:quality.biome_blend_radius": 1,
+    "sodium:quality.biome_blend_radius": 2,
     "sodium:quality.mipmap_levels": 4,
     "sodium_dynamic_lights:page.mode": "FAST",
     "distanthorizons:terrain.rendering": false,

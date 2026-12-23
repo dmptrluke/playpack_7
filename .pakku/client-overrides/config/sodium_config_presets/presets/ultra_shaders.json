@@ -9,7 +9,7 @@
     "sodium:quality.particles": "ALL",
     "sodium:quality.render_clouds": "OFF",
     "sodium:quality.entity_shadows": true,
-    "sodium:quality.biome_blend_radius": 3,
+    "sodium:quality.biome_blend_radius": 4,
     "sodium:quality.mipmap_levels": 4,
     "sodium_dynamic_lights:page.mode": "REALTIME",
     "distanthorizons:terrain.rendering": true,
