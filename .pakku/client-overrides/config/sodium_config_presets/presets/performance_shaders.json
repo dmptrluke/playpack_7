@@ -1,5 +1,5 @@
 {
-  "name": "Performance + Shaders",
+  "name": "Shaders Low",
   "order": 4,
   "options": {
     "sodium:general.render_distance": 10,

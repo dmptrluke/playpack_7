@@ -1,5 +1,5 @@
 {
-  "name": "Ultra + Shaders",
+  "name": "Shaders Ultra",
   "order": 7,
   "options": {
     "sodium:general.render_distance": 12,

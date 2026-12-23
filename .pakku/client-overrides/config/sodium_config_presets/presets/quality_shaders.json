@@ -1,5 +1,5 @@
 {
-  "name": "Quality + Shaders",
+  "name": "Shaders High",
   "order": 6,
   "options": {
     "sodium:general.render_distance": 10,

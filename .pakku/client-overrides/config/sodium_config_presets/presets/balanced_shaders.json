@@ -1,6 +1,7 @@
 {
-  "name": "Balanced + Shaders",
+  "name": "Shaders Medium",
   "order": 5,
+  "default_for": "high",
   "options": {
     "sodium:general.render_distance": 8,
     "sodium:general.simulation_distance": 8,

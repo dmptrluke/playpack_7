@@ -1,7 +1,6 @@
 {
   "name": "Quality",
   "order": 2,
-  "default_for": "high",
   "options": {
     "sodium:general.render_distance": 10,
     "sodium:general.simulation_distance": 8,
