@@ -13,11 +13,11 @@
     "sodium:quality.mipmap_levels": 4,
     "sodium_dynamic_lights:page.mode": "REALTIME",
     "distanthorizons:terrain.rendering": true,
-    "distanthorizons:terrain.distance": 256,
-    "distanthorizons:terrain.quality": "MEDIUM",
+    "distanthorizons:terrain.distance": 192,
+    "distanthorizons:terrain.quality": "HIGH",
     "distanthorizons:terrain.cpu": "BALANCED",
-    "distanthorizons:terrain.generation": "SURFACE_THEN_CHUNKS",
-    "distanthorizons:terrain.chunks": "FEATURES"
+    "distanthorizons:terrain.generation": "CHUNKS_ONLY",
+    "distanthorizons:terrain.chunks": "PRE_EXISTING_ONLY"
   },
   "shaders": {
     "enabled": false
