@@ -13,9 +13,9 @@
     "sodium:quality.mipmap_levels": 4,
     "sodium_dynamic_lights:page.mode": "REALTIME",
     "distanthorizons:terrain.rendering": true,
-    "distanthorizons:terrain.distance": 192,
-    "distanthorizons:terrain.quality": "HIGH",
-    "distanthorizons:terrain.cpu": "BALANCED",
+    "distanthorizons:terrain.distance": 128,
+    "distanthorizons:terrain.quality": "MEDIUM",
+    "distanthorizons:terrain.cpu": "LOW_IMPACT",
     "distanthorizons:terrain.generation": "CHUNKS_ONLY",
     "distanthorizons:terrain.chunks": "PRE_EXISTING_ONLY"
   },
