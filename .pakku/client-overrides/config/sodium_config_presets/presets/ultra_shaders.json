@@ -15,9 +15,9 @@
     "distanthorizons:terrain.rendering": true,
     "distanthorizons:terrain.distance": 128,
     "distanthorizons:terrain.quality": "MEDIUM",
-    "distanthorizons:terrain.cpu": "LOW_IMPACT",
-    "distanthorizons:terrain.generation": "CHUNKS_ONLY",
-    "distanthorizons:terrain.chunks": "PRE_EXISTING_ONLY"
+    "distanthorizons:terrain.cpu": "BALANCED",
+    "distanthorizons:terrain.generation": "SURFACE_THEN_CHUNKS",
+    "distanthorizons:terrain.chunks": "FEATURES"
   },
   "shaders": {
     "enabled": true,

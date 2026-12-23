@@ -18,7 +18,7 @@
     "distanthorizons:terrain.quality": "LOW",
     "distanthorizons:terrain.cpu": "MINIMAL_IMPACT",
     "distanthorizons:terrain.generation": "DISABLED",
-    "distanthorizons:terrain.chunks": "PRE_EXISTING_ONLY"
+    "distanthorizons:terrain.chunks": "FEATURES"
   },
   "shaders": {
     "enabled": true,
