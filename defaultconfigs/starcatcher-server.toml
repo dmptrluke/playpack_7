@@ -1,3 +1,6 @@
+[first_join]
 disable_vanilla_rod = true
-max_tackle_box_fish_storage = 256
 give_guide = false
+
+[items_and_blocks]
+max_tackle_box_fish_storage = 256

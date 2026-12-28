@@ -109,7 +109,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "alltheleaks-1.1.6-1.20.1-forge.jar",
+                    "file_name": "alltheleaks-2.1.0-1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -117,16 +117,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9640/602/alltheleaks-1.1.6-1.20.1-forge.jar",
-                    "id": "9640602",
+                    "url": "https://edge.forgecdn.net/files/10671/695/alltheleaks-2.1.0-1.20.1-forge.jar",
+                    "id": "10671695",
                     "parent_id": "1091339",
                     "hashes": {
-                        "sha1": "e61dfd54696a2feaa836c14cb4f523b5d227d3d1",
-                        "md5": "283db3a8f993bbbf304e6260f98bc570"
+                        "sha1": "8f92de5580ac54ecfb1808338b4fe372abb92799",
+                        "md5": "6a5c62b59815c93b21d9f3fd35e84fbb"
                     },
                     "required_dependencies": [],
-                    "size": 1274425,
-                    "date_published": "2026-11-16T01:05:18.653Z"
+                    "size": 1445830,
+                    "date_published": "2026-12-28T07:55:36.84Z"
                 }
             ]
         },
@@ -1668,7 +1668,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "collective-1.20.1-9.5.jar",
+                    "file_name": "collective-1.20.1-9.8.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1679,16 +1679,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/wkJs83sf/collective-1.20.1-9.5.jar",
-                    "id": "wkJs83sf",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/RGH35kCM/collective-1.20.1-9.8.jar",
+                    "id": "RGH35kCM",
                     "parent_id": "e0M1UDsY",
                     "hashes": {
-                        "sha512": "cff5a7dcd9a16aa55a491dae66e654e3342597cd87b7005a3e0ce2f163224108617bcfd2d77c85a2e581e95c8518bb71d865e2996963a6dc732e087e7706abc9",
-                        "sha1": "39965820dfe355a46e0d0ef9fd59a1c6f7209c88"
+                        "sha512": "ac0f7e4907fd62cfed9d3fd0ac49acbe4e0ece713d830d65319c61e5f7b69c2b8fedf78b978b55bf02465e1f5c9e2e1e2250bfa920825ad2b7970d3b4e80cef4",
+                        "sha1": "ccefd80941af6795af993011731fe4f2cb598475"
                     },
                     "required_dependencies": [],
-                    "size": 1240500,
-                    "date_published": "2026-12-19T22:29:55.906762Z"
+                    "size": 1244983,
+                    "date_published": "2026-12-23T16:43:21.541270Z"
                 }
             ]
         },
@@ -3153,7 +3153,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "DistantHorizons-3.4.1-1.20.1-fabric-forge.jar",
+                    "file_name": "DistantHorizons-3.5.0-1.20.1-fabric-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3162,16 +3162,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/OyenP0BB/DistantHorizons-3.4.1-1.20.1-fabric-forge.jar",
-                    "id": "OyenP0BB",
+                    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/RGAfD4UQ/DistantHorizons-3.5.0-1.20.1-fabric-forge.jar",
+                    "id": "RGAfD4UQ",
                     "parent_id": "uCdwusMi",
                     "hashes": {
-                        "sha512": "b29d9fc1769f591dace3a05be8f10c96d54bd0c4aee11a50715a7186ef699e8bb88d6b64f4dbe828b8957476cbe2a58f35f40803a81a4b5238fd5ece96089591",
-                        "sha1": "b823027f82f214f7abd3de422923cb7cfd6ec2a3"
+                        "sha512": "0c4d033beb5a38ec2aef54686f52198199c0cb1e49d27d26d9903ac7f8c591e73c69c672e7f21553de64d4bdaf65019803b8e1de22de552fab77e1a7a46b4c25",
+                        "sha1": "58d5d44ee88c754567f5e37b564b94342f2cf88b"
                     },
                     "required_dependencies": [],
-                    "size": 29585742,
-                    "date_published": "2026-12-09T02:18:13.480516Z"
+                    "size": 29747257,
+                    "date_published": "2026-12-24T04:51:53.805401Z"
                 }
             ]
         },
@@ -4391,7 +4391,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "everycomp-1.20-2.9.30-forge.jar",
+                    "file_name": "everycomp-1.20-2.9.33-forge.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -4400,18 +4400,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/Umhk0BTp/everycomp-1.20-2.9.30-forge.jar",
-                    "id": "Umhk0BTp",
+                    "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/2bFKM32I/everycomp-1.20-2.9.33-forge.jar",
+                    "id": "2bFKM32I",
                     "parent_id": "eiktJyw1",
                     "hashes": {
-                        "sha512": "cb9fa949c3fcc08460ac582140feb4d788f841dfd793fd71b539bcd5b52215da1c867521fbcd3d09a6625c0475feeaea29c578954dc7503a29cfc9ed7b823293",
-                        "sha1": "6d209b0c15f8c6f4aa14deb32ce08f58e293ba9f"
+                        "sha512": "490e22c9387e7b414fe8b306e8133693f0b7d24d43640fa31098f431c4dcb60ee8cec5d41e9865c73994b7f8ade229014a1ea5a1dd3d91802e042f75b65382a4",
+                        "sha1": "303aaf1864b6d3404ddff5eaec3dbc275cc9888d"
                     },
                     "required_dependencies": [
                         "twkfQtEc"
                     ],
-                    "size": 3211871,
-                    "date_published": "2026-11-19T19:30:35.453409Z"
+                    "size": 3193603,
+                    "date_published": "2026-12-28T00:51:46.993351Z"
                 }
             ]
         },
@@ -4547,7 +4547,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fancytabsections-6.3-FORGE-1.20.1.jar",
+                    "file_name": "fancytabsections-7.0-FORGE-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4555,16 +4555,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/K0NYarUG/versions/i8dJmNmT/fancytabsections-6.3-FORGE-1.20.1.jar",
-                    "id": "i8dJmNmT",
+                    "url": "https://cdn.modrinth.com/data/K0NYarUG/versions/DWjIwSi8/fancytabsections-7.0-FORGE-1.20.1.jar",
+                    "id": "DWjIwSi8",
                     "parent_id": "K0NYarUG",
                     "hashes": {
-                        "sha512": "edb712dde35707b8eb976a1def66211df041564364d25882545877560ec42910213a2eb687a453c0476a4a85357333babd4e0a1a55c01b25050f5800ecf49f65",
-                        "sha1": "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d"
+                        "sha512": "8f0ea3097b77ab8e0a4402fc1cca7ca78d966510b4b68fda9ca70f24c7e2a0927cedbd452e704e4fc429b8f7a5e216d3a23605ed8585a45a1401a5fc947bae44",
+                        "sha1": "147d4d6f7306c926d48e22ac806faa643c97afa4"
                     },
                     "required_dependencies": [],
-                    "size": 92087,
-                    "date_published": "2026-11-15T01:22:56.810634Z"
+                    "size": 119699,
+                    "date_published": "2026-12-23T08:35:54.022740Z"
                 }
             ]
         },
@@ -5068,7 +5068,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fusion-1.3.18-forge-mc1.20.1.jar",
+                    "file_name": "fusion-1.3.20-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -5078,16 +5078,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/RhHFlr6k/fusion-1.3.18-forge-mc1.20.1.jar",
-                    "id": "RhHFlr6k",
+                    "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/J2NXAmqI/fusion-1.3.20-forge-mc1.20.1.jar",
+                    "id": "J2NXAmqI",
                     "parent_id": "p19vrgc2",
                     "hashes": {
-                        "sha512": "d6a8a920661b48ecba32417384f8d8b7f4eb2522b50b131e13a7d16daf15610330f567e8ea8cf4a50165641cc17157e53ceb70aeb7ca96aed53ef821e6f8d171",
-                        "sha1": "3668624aeef11db3764572744e22bfe6ceade2aa"
+                        "sha512": "879f648c50f5697aa482b17843498eb9280904db13c1905fd780e9b6ffa43a179bc63e250561bfabc1b3577b8fe26ef5d638f26a0d8e1c88652dda2dadf0ae6d",
+                        "sha1": "4823661cd39aa73d1765142b242e8400b1c2ef13"
                     },
                     "required_dependencies": [],
-                    "size": 1158861,
-                    "date_published": "2026-12-18T00:30:16.691255Z"
+                    "size": 1159206,
+                    "date_published": "2026-12-26T20:14:50.728509Z"
                 }
             ]
         },
@@ -5262,7 +5262,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
+                    "file_name": "ImmediatelyFast-Forge-1.5.7+1.20.4.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1",
@@ -5274,16 +5274,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/6XSg01MA/ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
-                    "id": "6XSg01MA",
+                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/DUaCWd0j/ImmediatelyFast-Forge-1.5.7+1.20.4.jar",
+                    "id": "DUaCWd0j",
                     "parent_id": "5ZwdcRci",
                     "hashes": {
-                        "sha512": "7fe3a5a42c72c220e4aad0f7e525d491fbc3efd90365c69dee45fe3bd68c84d3f12293200850aa919b599faf780d811c72b11b329aef1c1e9a6808bcf789a1a9",
-                        "sha1": "a26bba8e847880a7cfb11aafbd81b0aabd85f19d"
+                        "sha512": "4b6a0d8c67f21b9e24cb2dfb62ce61b94630f6f435f717f0d7f5d2c17166fd4c7b080943a7fc0171537922baf62cd43717917162bca36db5d3bf9eaa624a85d2",
+                        "sha1": "bbf42d444ad862885e86adbe7369043faf24a5a1"
                     },
                     "required_dependencies": [],
-                    "size": 532088,
-                    "date_published": "2026-12-14T18:34:26.447771Z"
+                    "size": 530940,
+                    "date_published": "2026-12-27T23:52:01.902081Z"
                 }
             ]
         },
@@ -6359,7 +6359,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "mcjtylib-1.20-8.0.12.jar",
+                    "file_name": "mcjtylib-1.20-8.0.13.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6367,16 +6367,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/1Zu0uTEE/versions/SsRjAEiL/mcjtylib-1.20-8.0.12.jar",
-                    "id": "SsRjAEiL",
+                    "url": "https://cdn.modrinth.com/data/1Zu0uTEE/versions/AhVn5iRE/mcjtylib-1.20-8.0.13.jar",
+                    "id": "AhVn5iRE",
                     "parent_id": "1Zu0uTEE",
                     "hashes": {
-                        "sha512": "8c46aba7ef392f1922219364dfc4109416b09d91a3265022b13c513cf26878ebfeb12017e8307bd2d21b22f974bbc10ab069b2d6eee510bd4850a2fff5b3703b",
-                        "sha1": "4e6e610962fafb9126cd374f723b62d378af5c16"
+                        "sha512": "59041b16530862c44e993418d04f122d3dd43f6cdb6b6fa81c4979f996481b798e371d63d8f8a10cdd22620637a4e109ae1fd7e024d23be173e35727d335efc5",
+                        "sha1": "de20348a0f165141bd4cecf6c122d237448e24db"
                     },
                     "required_dependencies": [],
-                    "size": 713851,
-                    "date_published": "2026-11-25T12:45:47.489223Z"
+                    "size": 714319,
+                    "date_published": "2026-12-27T08:08:13.953971Z"
                 }
             ]
         },
@@ -6711,7 +6711,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modernfix-forge-5.28.14+mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.29.2+mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6719,16 +6719,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/LIS9Aj7N/modernfix-forge-5.28.14+mc1.20.1.jar",
-                    "id": "LIS9Aj7N",
+                    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/GFNpglP1/modernfix-forge-5.29.2+mc1.20.1.jar",
+                    "id": "GFNpglP1",
                     "parent_id": "nmDcB62a",
                     "hashes": {
-                        "sha512": "51c57543363f00d1d43c30fceda216f654b27e29cc1237b762d15cb144947aec85d2d58114f44a42f096b99ff8214a93306ebc6d33d73c59fadc23036eb15d59",
-                        "sha1": "569a4145486bb76048b1035cafadda3ef13a05a6"
+                        "sha512": "941ace08fecf4d2a9405baf4d9194c4f6f648a5256fd01cec4c3334d2f66065410ed2251057b0e3fb0704c43d56f6498abd098efd3cb23cd7ada3a8e6ed912ba",
+                        "sha1": "aab1c2f3d4b67c8ac28690550038130d65001f13"
                     },
                     "required_dependencies": [],
-                    "size": 1060906,
-                    "date_published": "2026-12-19T16:29:39.194578Z"
+                    "size": 1047386,
+                    "date_published": "2026-12-26T23:23:27.677396Z"
                 }
             ]
         },
@@ -6826,7 +6826,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "moonlight-1.20-2.16.40-forge.jar",
+                    "file_name": "moonlight-1.20-2.16.41-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6835,16 +6835,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/1564o9VP/moonlight-1.20-2.16.40-forge.jar",
-                    "id": "1564o9VP",
+                    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/BNR06GEA/moonlight-1.20-2.16.41-forge.jar",
+                    "id": "BNR06GEA",
                     "parent_id": "twkfQtEc",
                     "hashes": {
-                        "sha512": "467ef31bd43cd8c497c5aa6c2029b4a8c65fee8ed6a476c1c134fb77c416323b00ecaa16b73a178bb680ad27cb6637d284bd0cb537ca5ee9b1362b36981363f7",
-                        "sha1": "4d136d57ce5f7903eba6b4d8e7cd21bf20e00962"
+                        "sha512": "f28538909671e15c318e1056d6d489ca69c9c5ba172be70ae44e620d6281567df7e724cf0c136147ee811f187d916b40d15e02e86c218380fcfa558ddaa564c4",
+                        "sha1": "20d25f57785273b9aaf8f63b6b84b650a8ae0ffc"
                     },
                     "required_dependencies": [],
-                    "size": 1426982,
-                    "date_published": "2026-12-21T03:45:02.394338Z"
+                    "size": 1426999,
+                    "date_published": "2026-12-25T21:05:05.759128Z"
                 }
             ]
         },
@@ -7819,7 +7819,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "plushie_buddies-1.0.2-1.20.1.jar",
+                    "file_name": "plushie_buddies-1.0.3-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -7827,16 +7827,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5hoSWfrw/versions/Q4klVI3F/plushie_buddies-1.0.2-1.20.1.jar",
-                    "id": "Q4klVI3F",
+                    "url": "https://cdn.modrinth.com/data/5hoSWfrw/versions/ujCkgn7s/plushie_buddies-1.0.3-1.20.1.jar",
+                    "id": "ujCkgn7s",
                     "parent_id": "5hoSWfrw",
                     "hashes": {
-                        "sha512": "856f993f3e33e18bfb23df89f70b101973b05e5e0e32a4e1f68aaad8233931ddbeb355d94343f9365cb403043be914fe572c5cdd25491177e155f7e026b6af76",
-                        "sha1": "4ed5f81c867460e38179daa3e847a0d3162f118c"
+                        "sha512": "4b8f70deb267ebed3ea191111b354076bb5779ace4c6977ca9234b8048c074e0f56910432f0c2a36ba79d545111a33741bf632cef03ffb926abb7382ca4058fe",
+                        "sha1": "62ee334310d7cc74f3e48b2340b7bce85a9b9553"
                     },
                     "required_dependencies": [],
-                    "size": 482040,
-                    "date_published": "2026-10-30T21:50:13.077756Z"
+                    "size": 449301,
+                    "date_published": "2026-12-26T12:33:34.869451Z"
                 }
             ]
         },
@@ -8099,7 +8099,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "rftoolsbase-1.20-5.0.9.jar",
+                    "file_name": "rftoolsbase-1.20-5.0.10.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8107,18 +8107,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hIO8IsD8/versions/jgyGunNz/rftoolsbase-1.20-5.0.9.jar",
-                    "id": "jgyGunNz",
+                    "url": "https://cdn.modrinth.com/data/hIO8IsD8/versions/536LGKYq/rftoolsbase-1.20-5.0.10.jar",
+                    "id": "536LGKYq",
                     "parent_id": "hIO8IsD8",
                     "hashes": {
-                        "sha512": "491f45627eb41e91c2e2d7e7c1302bdbe315c86815d3bde3c00445c9d1277316d49e96fe76cf9ede77196ca53646e9c465b63c98c91790fee09cc36cd81ae11d",
-                        "sha1": "3fe28addee60516a3b7385e04537bf6d4df7a0bb"
+                        "sha512": "57a3b6e3ce4bcb241798b7315ab8deb41e64c511b803ba65fc55859fa18fee64f654aa44e4a253877bbb17c95f8c08b2259d9c89256fc7bfce911927479f027d",
+                        "sha1": "9696bd77f01e3ecdeed2a5ccdcb8cada9f0aa397"
                     },
                     "required_dependencies": [
                         "1Zu0uTEE"
                     ],
-                    "size": 421658,
-                    "date_published": "2026-12-07T08:14:24.505477Z"
+                    "size": 420305,
+                    "date_published": "2026-12-26T14:05:47.293377Z"
                 }
             ]
         },
@@ -8896,7 +8896,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium_options_api-2.2.0+1.20.1-forge.jar",
+                    "file_name": "sodium_options_api-2.2.1+1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8904,18 +8904,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/idcTtQy2/sodium_options_api-2.2.0+1.20.1-forge.jar",
-                    "id": "idcTtQy2",
+                    "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/QTiNnsPp/sodium_options_api-2.2.1+1.20.1-forge.jar",
+                    "id": "QTiNnsPp",
                     "parent_id": "Es5v4eyq",
                     "hashes": {
-                        "sha512": "2dc12aba7cf9380a75687507f4fd6b265e65be139db92489f094062d0f9bb09a53f7d5bbb38ba46e8e442c85bdcd51dc9b802b9fa32f2ec5b526b3da3a710e5b",
-                        "sha1": "ef6be825726e6ce373e6f5925ce5a690d1159130"
+                        "sha512": "f588869b1af683478c88c759ff45ad5db5a28b4e680582f9a404ef8fd921961452ea4c72ee3d8e4b02670004c9a7c4930d5566983121e8efcc276618f1a26fac",
+                        "sha1": "51732016dfb798c124acfca9345cb26822e22842"
                     },
                     "required_dependencies": [
                         "sk9rgfiA"
                     ],
-                    "size": 725758,
-                    "date_published": "2026-12-21T13:01:30.621328Z"
+                    "size": 725795,
+                    "date_published": "2026-12-28T09:45:27.579154Z"
                 }
             ]
         },
@@ -8938,7 +8938,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8947,18 +8947,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
-                    "id": "WVSWWqHW",
+                    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/TZ9P1WZp/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
+                    "id": "TZ9P1WZp",
                     "parent_id": "TyCTlI4b",
                     "hashes": {
-                        "sha512": "36f0ac4b20237f1e2fb5c5559f1cb2a528a45dc6e9e0a4ee8623ce1f435682083caff88cfdd223c11f2239c186a505f8d6b4ac7f35642aa48704f990a5a1abc8",
-                        "sha1": "2cb4af9d24eea23fbf4844ecac915a5633b020ac"
+                        "sha512": "d61735ff888fd2b99e5ab6ea86bff5e30a44544794955e545dfe316c9aabb2e1bd7f21552dd4d173b53a2ca85aba401730d6e8cc5a39d41afbdabd9578ccdf22",
+                        "sha1": "68561d5f36462ea8324cda78e851f04162e3efe5"
                     },
                     "required_dependencies": [
                         "nmoqTijg"
                     ],
-                    "size": 1350084,
-                    "date_published": "2026-12-11T16:21:26.330508Z"
+                    "size": 1351421,
+                    "date_published": "2026-12-27T10:29:52.379276Z"
                 }
             ]
         },
@@ -8978,7 +8978,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedcore-1.20.1-1.5.50.2543.jar",
+                    "file_name": "sophisticatedcore-1.20.1-1.5.53.2562.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8987,16 +8987,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/IW9FvZxV/sophisticatedcore-1.20.1-1.5.50.2543.jar",
-                    "id": "IW9FvZxV",
+                    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/YfE7Eymi/sophisticatedcore-1.20.1-1.5.53.2562.jar",
+                    "id": "YfE7Eymi",
                     "parent_id": "nmoqTijg",
                     "hashes": {
-                        "sha512": "c7220d6b62a13109be843597e821f65830b1e7879d9a215a80c4fc20c7d1c543f7fabba44bfa4d3dfe8f233a53e988e27dafccfd3f94607e5b78f4a02c196ef3",
-                        "sha1": "4574c037c7ec5e003ab7c5b190f9c63a776c804f"
+                        "sha512": "cdbd4ea161c937372602aeeb01528536f7767a5317fec192a881de6844ef4a033e7d09fda29748a60b7bc0fe49711c4568d1ed3ac66d31cf22e5ebd370ed27df",
+                        "sha1": "81c90162eab548a6b765a1ae76ac0b9e0669bd52"
                     },
                     "required_dependencies": [],
-                    "size": 1817731,
-                    "date_published": "2026-12-20T12:30:51.394744Z"
+                    "size": 1819323,
+                    "date_published": "2026-12-27T19:48:12.760189Z"
                 }
             ]
         },
@@ -9019,7 +9019,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedstorage-1.20.1-1.5.32.2285.jar",
+                    "file_name": "sophisticatedstorage-1.20.1-1.5.33.2294.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -9028,18 +9028,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/xxoRA6Bh/sophisticatedstorage-1.20.1-1.5.32.2285.jar",
-                    "id": "xxoRA6Bh",
+                    "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/LM4yhUKS/sophisticatedstorage-1.20.1-1.5.33.2294.jar",
+                    "id": "LM4yhUKS",
                     "parent_id": "hMlaZH8f",
                     "hashes": {
-                        "sha512": "6529315b8d4a0eb56ef8549ba116226f58b20bf868e4dbf4095e11c9a0952d191611fbb1ef2b85cb5ee96e9a58cbf46961b0624e346ffc9db935ec3ce479e3a2",
-                        "sha1": "b7e308f9168292795200c0907ce198d633f93a28"
+                        "sha512": "52c74fd69ce9d4c9b7bbb42f75ee4a112e0b6afe3bb01304a2066638cd6eea341254bc55d06035a9ab6500a717dbe79e65bbbe70ef984050cf8fd63e3022720b",
+                        "sha1": "d8aa099c167578801b5909851555acb43a6af1f6"
                     },
                     "required_dependencies": [
                         "nmoqTijg"
                     ],
-                    "size": 2126610,
-                    "date_published": "2026-12-20T12:31:32.208805Z"
+                    "size": 2141590,
+                    "date_published": "2026-12-25T23:23:02.701560Z"
                 }
             ]
         },
@@ -9064,7 +9064,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
+                    "file_name": "sophisticatedstoragecreateintegration-1.20.1-0.1.30.277.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -9073,20 +9073,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/sER8pvs8/sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
-                    "id": "sER8pvs8",
+                    "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/YDHtLux0/sophisticatedstoragecreateintegration-1.20.1-0.1.30.277.jar",
+                    "id": "YDHtLux0",
                     "parent_id": "MJ0hdevs",
                     "hashes": {
-                        "sha512": "098a577e247bed18c3c0a64814df326b60d77cd1706d28196e356d1e2170986e48966587d174164a8b1c253a57310fd4c873a2350ed990610a320dbdcbe96f93",
-                        "sha1": "2b572420eb8f03c48da98d3d017d92304ed08182"
+                        "sha512": "00348189f57b86af1083930a8dbb6ff00d2652ad0728c4b8d5b35b80d61254e5f9a93f93f913567419f9e142181dcaafc5137964691b8009d983a03bf65963a1",
+                        "sha1": "1928a02dd971477ef1f144d88860bec4e63b2d54"
                     },
                     "required_dependencies": [
-                        "LNytGWDc",
+                        "hMlaZH8f",
                         "nmoqTijg",
-                        "hMlaZH8f"
+                        "LNytGWDc"
                     ],
-                    "size": 177317,
-                    "date_published": "2026-11-30T00:46:47.180261Z"
+                    "size": 177184,
+                    "date_published": "2026-12-25T23:28:41.409798Z"
                 }
             ]
         },
@@ -9149,7 +9149,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "starcatcher-5.4-FORGE-1.20.1.jar",
+                    "file_name": "starcatcher-6.4-FORGE-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -9157,20 +9157,20 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/bOM7vY7L/starcatcher-5.4-FORGE-1.20.1.jar",
-                    "id": "bOM7vY7L",
+                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/rZNYjb4D/starcatcher-6.4-FORGE-1.20.1.jar",
+                    "id": "rZNYjb4D",
                     "parent_id": "h2jXvxNR",
                     "hashes": {
-                        "sha512": "85ed0f3d41845ba8bd01c3a75d91d8237afb376fa81b238d2455edac0446dd6ad7705bc360e282c1bb643fb892aedc4d94a22b3fd8dca08cf89849393beac3f1",
-                        "sha1": "d62f15913c3bd286fc42c915343d6c2eac94aa4c"
+                        "sha512": "5a784042e2520c9d45c40897dc09274b68000ca4754df9f4175b5689f336cebc1a665f022d3b4a9db96ac60a74ad2ac744a4d0ec3ffb610d336f5a281aa88562",
+                        "sha1": "c26a40e1427439cf3b621c65fee656130a1db939"
                     },
                     "required_dependencies": [
+                        "K0NYarUG",
                         "niDbB1Li",
-                        "L95W3cqk",
-                        "K0NYarUG"
+                        "L95W3cqk"
                     ],
-                    "size": 7845344,
-                    "date_published": "2026-12-16T05:41:07.636602Z"
+                    "size": 8707149,
+                    "date_published": "2026-12-27T14:01:25.572710Z"
                 }
             ]
         },
@@ -9346,26 +9346,25 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+                    "file_name": "supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
                     ],
                     "loaders": [
-                        "forge",
-                        "neoforge"
+                        "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
-                    "id": "ZKor79dR",
+                    "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/KT8WtKbg/supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar",
+                    "id": "KT8WtKbg",
                     "parent_id": "LN9BxssP",
                     "hashes": {
-                        "sha512": "476595aacc7c66a0cf7bcd56143975122ea54ae4c5b61a232d3b0b9b1e3c013575efcc05de31a5d2c4e129542bfd8ae255a25d1486a4e08961cc4a303940fd19",
-                        "sha1": "f80f9eed728966adcfbcc848633e789645057281"
+                        "sha512": "382d1f6284f76d0f0a720d206772bcb2218103d365059fde6f36ee9b32a54c8008342b8d301af1002a8801ea8c79c2247bf9146463e588204e0c85cb86398171",
+                        "sha1": "5bb8014fa7fd0c48d6284aa7a6dbce5f1ff43d4c"
                     },
                     "required_dependencies": [],
-                    "size": 206584,
-                    "date_published": "2023-08-21T13:15:59.833389Z"
+                    "size": 391879,
+                    "date_published": "2026-12-23T15:06:24.454432Z"
                 }
             ]
         },
@@ -9385,7 +9384,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "supermartijn642corelib-1.1.29-forge-mc1.20.1.jar",
+                    "file_name": "supermartijn642corelib-1.1.30-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -9394,16 +9393,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/OHEx5lbW/supermartijn642corelib-1.1.29-forge-mc1.20.1.jar",
-                    "id": "OHEx5lbW",
+                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/yVTpqu7i/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar",
+                    "id": "yVTpqu7i",
                     "parent_id": "rOUBggPv",
                     "hashes": {
-                        "sha512": "1ceaad605c46abf4bed41b8f5874ac86350e65a76c97153a815a707b90879c8908b6c7a731cd33682a66bf3254395606b72414423e80514e385c54ab85967f50",
-                        "sha1": "745ea853245c8629f74575ceed84634229a7001e"
+                        "sha512": "21b5292aa0d058a43e26c9a4cfc2a1a8be8a704545ce50df86000adfb6ff00869aa1e6adead1720db8cfc34824d9f4095e9e11afc29ceef27c0e8c6017763627",
+                        "sha1": "3cd6b1e982a36867a08bcb6655c62b8ae9aa91b4"
                     },
                     "required_dependencies": [],
-                    "size": 784734,
-                    "date_published": "2026-12-18T15:34:14.200527Z"
+                    "size": 784975,
+                    "date_published": "2026-12-26T00:48:43.420212Z"
                 }
             ]
         },
@@ -10400,7 +10399,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "xnet-1.20-6.1.10.jar",
+                    "file_name": "xnet-1.20-6.1.11.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -10408,19 +10407,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/iu1jkWqa/versions/B77y0qoQ/xnet-1.20-6.1.10.jar",
-                    "id": "B77y0qoQ",
+                    "url": "https://cdn.modrinth.com/data/iu1jkWqa/versions/Mq6CMx8h/xnet-1.20-6.1.11.jar",
+                    "id": "Mq6CMx8h",
                     "parent_id": "iu1jkWqa",
                     "hashes": {
-                        "sha512": "018a172cf121b20e1cf52cc51ab977d1239446ea33d36e950839dab187cebf5bb3ced3e39ec7ecdf444c18229bb8953a7d5e80f57975c3325aa39cdd2e7a7285",
-                        "sha1": "e3a87db9198ce4100bd071e2a2a8c8059c058fa1"
+                        "sha512": "0e5013ed74cc4db1c92838363e4d31a353847aa03c7e870e30eb94aa8f07020b7de282575c57fa7363ee7b7a9c21b6f7723264a0b7d233c37b4a663e8f503125",
+                        "sha1": "cc1f29e3ffbc64fedc4f742a9e7d0a597e232b00"
                     },
                     "required_dependencies": [
                         "hIO8IsD8",
                         "1Zu0uTEE"
                     ],
-                    "size": 602602,
-                    "date_published": "2026-12-07T08:18:33.341084Z"
+                    "size": 605283,
+                    "date_published": "2026-12-27T08:14:27.803590Z"
                 }
             ]
         },
@@ -11296,7 +11295,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "selling_bin-2.0-FORGE-1.20.1.jar",
+                    "file_name": "selling_bin-2.2-FORGE-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -11304,16 +11303,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/niDbB1Li/versions/jCJveT5c/selling_bin-2.0-FORGE-1.20.1.jar",
-                    "id": "jCJveT5c",
+                    "url": "https://cdn.modrinth.com/data/niDbB1Li/versions/rZ42ygwe/selling_bin-2.2-FORGE-1.20.1.jar",
+                    "id": "rZ42ygwe",
                     "parent_id": "niDbB1Li",
                     "hashes": {
-                        "sha512": "75f4a62d9af4b876ffa45212e47cefb993af06a0e63bb2b4214ac599563e0a8c46dfabe315bf2bec2ad24a6fcada1903eba2d33891876435ac8409cc84e7e9ff",
-                        "sha1": "638c63534675d12c0276336df0ac35d636dd8e30"
+                        "sha512": "b894038a50fc3e88d1c033ef4bad916c16de5ae38b49e829e6c0c0e219ae191d5f2a1d0b901c952cf8e1d9406d374fbf23f5357b2989c85ea4ba65b7372798b5",
+                        "sha1": "70d2b7e1e20504e7e4235f1511ccfb8fd32afd1c"
                     },
                     "required_dependencies": [],
-                    "size": 3655854,
-                    "date_published": "2026-12-08T20:14:17.564710Z"
+                    "size": 3748999,
+                    "date_published": "2026-12-23T20:43:58.649153Z"
                 }
             ]
         }

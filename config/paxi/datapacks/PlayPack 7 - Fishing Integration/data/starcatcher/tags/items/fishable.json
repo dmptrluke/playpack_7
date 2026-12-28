@@ -1,6 +1,13 @@
 {
   "replace": false,
   "values": [
+    "#starcatcher:starcaught_fishable",
+    "minecraft:cod",
+    "minecraft:salmon",
+    "minecraft:pufferfish",
+    "minecraft:tropical_fish",
+    "starcatcher:clam",
+    "starcatcher:conch",
     "upgrade_aquatic:perch",
     "upgrade_aquatic:pike",
     "upgrade_aquatic:lionfish",
