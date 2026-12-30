@@ -119,7 +119,7 @@ mob-spawning:
 
     - category: 'AXOLOTLS'
       mobcap: 5
-      spawn-interval: 1
+      spawn-interval: 2
 
     - category: 'UNDERGROUND_WATER_CREATURE'
       mobcap: 5
@@ -156,13 +156,13 @@ commands:
 # Note: while this is a very powerful feature, it can still slow down mobfarms and break very specific technical contraptions.
 activation-range:
   # Enables activation range.
-  enabled: false
+  enabled: true
   # Briefly ticks entities newly added to the world for 10 seconds (includes both spawning and loading).
   # This gives them a chance to properly immunize when they are spawned if they should be. Can be helpful for mobfarms.
   tick-new-entities: true
   # Enables vertical range checks. By default, activation ranges only work horizontally.
   # This can greatly improve performance on taller worlds, but might break a few very specific ai-based mobfarms.
-  use-vertical-range: false
+  use-vertical-range: true
   # Skips 1/4th of entity ticks whilst not immune.
   # This affects entities that are within the activation range, but not immune (for example by falling or being in water).
   skip-non-immune: false
@@ -183,9 +183,10 @@ activation-range:
   # ► wakeup-interval = The interval between inactive entity wakeups in seconds.
   # ► extra-height-up = Allows entities to be ticked when far above the player when vertical range is in use.
   # ► extra-height-down = Allows entities to be ticked when far below the player when vertical range is in use.
+  # Tick every entity normally unless its type is listed below.
   default-activation-type:
     activation-range: 16
-    tick-interval: 20
+    tick-interval: 1
     wakeup-interval: -1
     extra-height-up: false
     extra-height-down: false
@@ -198,91 +199,28 @@ activation-range:
   #   - Typeof class matching   |   Uses the 'typeof:' prefix.          |  'typeof:monster' matches all monsters.
   # ► Available typeof classes: mob, monster, raider, neutral, ambient, animal, water_animal, flying_animal, flying_monster, villager, projectile.
   custom-activation-types:
-    - name: 'raider'
-      activation-range: 48
-      tick-interval: 20
-      wakeup-interval: 20
-      extra-height-up: true
-      extra-height-down: false
-      entity-matcher:
-        - 'typeof:raider'
-
-    - name: 'water'
-      activation-range: 16
-      tick-interval: 20
-      wakeup-interval: 60
-      extra-height-up: false
-      extra-height-down: false
-      entity-matcher:
-        - 'typeof:water_animal'
-
-    - name: 'villager'
-      activation-range: 16
-      tick-interval: 20
+    - name: 'bat'
+      activation-range: 40
+      tick-interval: 5
       wakeup-interval: 30
       extra-height-up: false
       extra-height-down: false
       entity-matcher:
-        - 'typeof:villager'
+        - 'minecraft:bat'
 
-    - name: 'zombie'
-      activation-range: 16
-      tick-interval: 20
+    - name: 'hostiles'
+      activation-range: 48
+      # Minecraft checks for new goals on alternate ticks. An odd interval lets mobs run both phases.
+      tick-interval: 3
       wakeup-interval: 20
-      extra-height-up: true
+      extra-height-up: false
       extra-height-down: false
       entity-matcher:
+        - 'minecraft:skeleton'
+        - 'minecraft:stray'
+        - 'minecraft:spider'
+        - 'minecraft:cave_spider'
+        - 'minecraft:creeper'
+        - 'creeperoverhaul:cave_creeper'
         - 'minecraft:zombie'
         - 'minecraft:husk'
-
-    - name: 'monster-below'
-      activation-range: 32
-      tick-interval: 20
-      wakeup-interval: 20
-      extra-height-up: true
-      extra-height-down: true
-      entity-matcher:
-        - 'minecraft:creeper'
-        - 'minecraft:slime'
-        - 'minecraft:magma_cube'
-        - 'minecraft:hoglin'
-
-    - name: 'flying-monster'
-      activation-range: 48
-      tick-interval: 20
-      wakeup-interval: 20
-      extra-height-up: true
-      extra-height-down: false
-      entity-matcher:
-        - 'minecraft:ghast'
-        - 'minecraft:phantom'
-
-    - name: 'monster'
-      activation-range: 32
-      tick-interval: 20
-      wakeup-interval: 20
-      extra-height-up: true
-      extra-height-down: false
-      entity-matcher:
-        - 'typeof:monster'
-
-    - name: 'animal'
-      activation-range: 16
-      tick-interval: 20
-      wakeup-interval: 60
-      extra-height-up: false
-      extra-height-down: false
-      entity-matcher:
-        - 'typeof:animal'
-        - 'typeof:ambient'
-
-    - name: 'creature'
-      activation-range: 24
-      tick-interval: 20
-      wakeup-interval: 30
-      extra-height-up: false
-      extra-height-down: false
-      entity-matcher:
-        - 'typeof:mob'
-
-
