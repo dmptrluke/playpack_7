@@ -22,6 +22,7 @@
   "collisionDamageMultiplier": 40.0,
   "burnFuelInCreative": false,
   "acceptVanillaFuel": true,
+  "autoRefuel": false,
   "useCustomKeybindSystem": true,
   "showHotbarEngineGauge": true,
   "weaponsAreDestructive": false,
