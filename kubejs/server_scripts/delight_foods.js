@@ -22,9 +22,7 @@ ServerEvents.tags('item', event => {
         oceansdelight: ['guardian_soup'],
         rusticdelight: [
             'bell_pepper_medley', 'dark_bell_pepper_medley', 'pale_bell_pepper_medley',
-            'cherry_blossom_cheesecake', 'coffee_cheesecake', 'syrup_cheesecake',
-            'cherry_blossom_pancakes', 'chocolate_pancakes', 'coffee_pancakes',
-            'honey_pancakes', 'pancakes', 'pumpkin_pancakes', 'vegetable_pancakes',
+            'cherry_blossom_cheesecake', 'coffee_cheesecake', 'frozen_cheesecake', 'syrup_cheesecake',
             'rice_roll_royale'
         ],
         veggiesdelight: [
@@ -33,6 +31,8 @@ ServerEvents.tags('item', event => {
         ],
         windswept_delights: []
     };
+
+    event.add('playpack:foods/rusticdelight', '#rusticdelight:pancakes');
 
     Object.keys(dishes).forEach(mod => {
         const foods = dishes[mod].map(name => mod + ':' + name);

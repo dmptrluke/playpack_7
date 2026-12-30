@@ -98,8 +98,8 @@ ClientEvents.highPriorityAssets(event => {
     group('furnace_boats', '[a-z_]+:.+_furnace_(boat|raft)');
     group('large_boats', '[a-z_]+:([^:]+/)?(large_.+_boat|wide_.+_raft)');
 
-    function tagGroup(id, tag) {
-        event.add('playpack:stack_groups/' + id, { type: 'remi:tag', tag: tag });
+    function tagGroup(id, tag, priority) {
+        event.add('playpack:stack_groups/' + id, { type: 'remi:tag', tag: tag, priority: priority || 0 });
     }
 
     tagGroup('bank_cards', 'numismatics:cards');
@@ -109,6 +109,37 @@ ClientEvents.highPriorityAssets(event => {
     tagGroup('fishing_rod_templates', 'starcatcher:templates');
     tagGroup('wooden_buttons', 'minecraft:wooden_buttons');
     tagGroup('wooden_pressure_plates', 'minecraft:wooden_pressure_plates');
+
+    // Group railway finishes by shape so each style stays searchable alongside the working parts.
+    const palettes = [
+        'riveted', 'flat_riveted', 'slashed', 'flat_slashed', 'plated', 'pillar', 'vent', 'flywheel',
+        'boiler', 'smokebox', 'end_ladder', 'rung_ladder', 'trapdoor', 'hinged_door', 'sliding_door',
+        'folding_door', 'round_pane_window', 'single_pane_window', 'two_pane_window', 'four_pane_window',
+        'hazard_stripes_chevron_black', 'hazard_stripes_chevron_white',
+        'hazard_stripes_diagonal_black', 'hazard_stripes_diagonal_white'
+    ];
+    ['brass', 'copper', 'iron'].forEach(metal => {
+        ['boiler', 'smokebox', 'slashed'].forEach(shape => palettes.push(metal + '_wrapped_' + shape));
+    });
+    // Prefer each Locometal door style over the general Doors and Trapdoors groups.
+    palettes.forEach(shape => tagGroup('locometal_' + shape, 'railways:palettes/dye_groups/' + shape, 1));
+
+    const railwayFinishes = [
+        'coalburner_stack', 'long_stack', 'oilburner_stack', 'streamlined_stack', 'woodburner_stack',
+        'wooden_headstocks', 'copycat_headstocks', 'deco_couplers', 'conductor_caps', 'filled_paint_pitchers'
+    ];
+    railwayFinishes.forEach(tag => tagGroup('railways_' + tag, 'railways:' + tag));
+
+    // Only combine sleeper materials. Tieless, phantom and monorail tracks behave differently.
+    const sleepers = '(acacia|bamboo|birch|blackstone|cherry|create_andesite|crimson|dark_oak|ender|' +
+        'jungle|mangrove|oak|quark_ancient|quark_azalea|quark_blossom|spruce|stripped_bamboo|warped)';
+    ['', 'narrow', 'wide'].forEach(gauge => {
+        const name = gauge ? gauge + '_train_tracks' : 'train_tracks';
+        const pattern = sleepers + (gauge ? '_' + gauge : '');
+        group(name, 'railways:track_' + pattern);
+        group('incomplete_' + name, 'railways:track_incomplete_' + pattern);
+    });
+
     group('large_buttons', '(infinitybuttons:|everycomp:ib/).+_large_button');
     group('secret_buttons', '(infinitybuttons:|everycomp:ib/).+_secret_button');
     group('emergency_buttons', 'infinitybuttons:(?!.*safe_).+_emergency_button');
@@ -122,6 +153,7 @@ ClientEvents.highPriorityAssets(event => {
     group('sharestones', 'waystones:' + color + '_sharestone');
     group('paint_balls', 'ae2:' + color + '_paint_ball');
     group('lumen_paint_balls', 'ae2:' + color + '_lumen_paint_ball');
+    group('incomplete_conductor_caps', 'railways:' + color + '_incomplete_conductor_cap');
     group('floor_chairs', 'interiors:' + color + '_floor_chair');
     group('interiors_chairs', 'interiors:' + color + '_chair');
     group('cushions', 'interiors:' + color + '_cushion');

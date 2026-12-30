@@ -38,4 +38,6 @@ wild_coffee_chance = 15
 #Chance of generating a patch of bell pepper blocks in the jungle. Smaller value = more frequent (vanilla melons use 6).
 #Range: > 0
 bell_pepper_block_patch_chance = 16
+#Should drinking coffee count as rest? It keeps Phantoms away, as sleeping in a bed does.
+coffee_keeps_phantoms_away = true
 
