@@ -4582,43 +4582,6 @@
             ]
         },
         {
-            "pakku_id": "Py5gmvguZnzXUb75",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "extreme_sound_muffler"
-            },
-            "name": {
-                "modrinth": "Extreme sound muffler"
-            },
-            "id": {
-                "modrinth": "5IIKsxiL"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/drxm9tKI/ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
-                    "id": "drxm9tKI",
-                    "parent_id": "5IIKsxiL",
-                    "hashes": {
-                        "sha512": "144a21b27d6ae4ea31c165c8bd7936df6cdf2822d8c20e727218ecedac3d2c685eeded405cd7e2a10ccaae090f435e86721aca566b35f81463f2c47edc0dcee9",
-                        "sha1": "025499c74e1e9305fa931b44c3832f43b1925ec7"
-                    },
-                    "required_dependencies": [],
-                    "size": 270331,
-                    "date_published": "2026-01-16T18:46:57.602582Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "7Xhax8kEy4cPanIa",
             "type": "MOD",
             "side": "BOTH",
@@ -4969,45 +4932,6 @@
                     ],
                     "size": 1367881,
                     "date_published": "2026-12-29T01:15:10.421185Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "AQqbbF93vZHlZslz",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "findme"
-            },
-            "name": {
-                "modrinth": "FindMe"
-            },
-            "id": {
-                "modrinth": "rEuzehyH"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "findme-3.2.3-forge.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/rEuzehyH/versions/kmUvAUwY/findme-3.2.3-forge.jar",
-                    "id": "kmUvAUwY",
-                    "parent_id": "rEuzehyH",
-                    "hashes": {
-                        "sha512": "99ec2055022dc58ed17547ca6ffea0694cfa9692f5703d3113f3821892c130661dfa6466e6a6f69e5f9bf22aa6b8165a0e87bdbfdf11635a960af6815c5cf201",
-                        "sha1": "7b46df9e34d81bb678e9547a662cca15a04855e5"
-                    },
-                    "required_dependencies": [
-                        "lhGA9TYQ"
-                    ],
-                    "size": 38674,
-                    "date_published": "2025-10-05T11:20:38.668451Z"
                 }
             ]
         },
@@ -7421,44 +7345,6 @@
                     "required_dependencies": [],
                     "size": 399214,
                     "date_published": "2024-09-26T16:58:03.670196Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "rAbVHVul9k4Lw74F",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "oceans-delight"
-            },
-            "name": {
-                "modrinth": "Ocean's Delight"
-            },
-            "id": {
-                "modrinth": "DGiq4ZSW"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "oceansdelight-1.0.2-1.20.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/9jLLNENb/oceansdelight-1.0.2-1.20.jar",
-                    "id": "9jLLNENb",
-                    "parent_id": "DGiq4ZSW",
-                    "hashes": {
-                        "sha512": "64ba0396d7168c73c810c8aefc135eebd7c2d5780e482fb36e96de87d0f226625b3ebb4249372b896ededa335895efda5d134846522e2e45c0a8d3a97ae2bf93",
-                        "sha1": "32af985453bde77bfa56d59cdfb11cab5662c8e1"
-                    },
-                    "required_dependencies": [],
-                    "size": 90353,
-                    "date_published": "2023-11-23T20:21:12.640900Z"
                 }
             ]
         },
@@ -10262,43 +10148,6 @@
                     ],
                     "size": 59412,
                     "date_published": "2026-11-08T14:49:04.016651Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "TWCJVY3NGuDhPoqE",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "visuality-forge"
-            },
-            "name": {
-                "modrinth": "Visuality: Reforged"
-            },
-            "id": {
-                "modrinth": "z13R7Et1"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "visuality-forge-2.2.0.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/z13R7Et1/versions/XuoohJcp/visuality-forge-2.2.0.jar",
-                    "id": "XuoohJcp",
-                    "parent_id": "z13R7Et1",
-                    "hashes": {
-                        "sha512": "dc38f799560ee952e5c3606681879a5f08a76e7bfdaddb3ec7d6e6ce0e77bc4aaa7f4d3161d6d06bc7ce9cbec8587facfe5a9bfaaba2146b5afd9b6e33f913e0",
-                        "sha1": "d2e97dc6e001757191beef81c17c5269a2cf5600"
-                    },
-                    "required_dependencies": [],
-                    "size": 226834,
-                    "date_published": "2026-08-02T03:50:58.452357Z"
                 }
             ]
         },

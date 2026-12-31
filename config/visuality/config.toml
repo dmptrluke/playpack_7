@@ -2,6 +2,8 @@
 [slime]
 	#Slime Blobs Enabled
 	enabled = true
+	#Slime blob RGB color (0x000000 - 0xFFFFFF)
+	color = 8978297
 
 [charge]
 	#Charge Particle Enabled

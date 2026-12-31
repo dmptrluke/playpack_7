@@ -4,11 +4,12 @@
 	#Blacklisted Sounds - add the name of the sounds to blacklist, separated with comma
 	#Default: "ui.", "music.", "ambient."
 	forbiddenSounds = ["ui.", "music.", "ambient."]
-	#General mod muffling, any sound from these mods will be muffled down to the provided volume. 
-	#Name of the mod and desired volume, separated by ":" 
-	#Example: "minecraft:50", "extremesoundmuffler:0"
-	#Default: empty
+	#Legacy mod volumes from 3.51. Use the Mods tab for new entries.
 	modsMuffled = []
+	#Mods hidden from the Mods tab
+	forbiddenMods = ["fabricloader", "forge", "java", "mixinextras", "fiber", "extremesoundmuffler"]
+	#Share muffled sounds with other instances
+	useGlobalMuffledSounds = false
 	#Allow the "ALL" sounds list to include the blacklisted sounds?
 	#Default: false
 	lawfulAllList = false
