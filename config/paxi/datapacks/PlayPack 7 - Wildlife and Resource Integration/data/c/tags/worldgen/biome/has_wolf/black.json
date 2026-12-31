@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:pine_barrens",
+    "minecraft:old_growth_pine_taiga"
+  ]
+}

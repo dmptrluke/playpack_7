@@ -202,10 +202,10 @@ def apply_rules(rows, targets, rules_file):
 
 def generate(pack, output):
     dimension, slices, caves = read_sources(pack)
-    regional = set().union(*slices.values())
+    regional = set().union(*slices.values(), {"minecraft:pale_garden", "minecraft:dappled_forest"})
     source = dimension["generator"]["biome_source"]
     surface = apply_rules(source["biomes"], regional, RULES)
-    source["biomes"] = apply_rules(surface, {"quark:glimmering_weald", *CAVE_CREEPERS}, CAVE_RULES)
+    source["biomes"] = apply_rules(surface, {"quark:glimmering_weald", "minecraft:sulfur_caves", *CAVE_CREEPERS}, CAVE_RULES)
 
     tags = {
         "terralith/tags/worldgen/biome/has_structure/mining_outpost.json": {

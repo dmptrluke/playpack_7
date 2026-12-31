@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "values": [
+    "#playpack:habitat/savanna",
+    "minecraft:plains",
+    "minecraft:snowy_plains",
+    "minecraft:sunflower_plains",
+    "terralith:highlands",
+    "terralith:mountain_steppe",
+    "terralith:shield_clearing",
+    "terralith:steppe",
+    "terralith:temperate_highlands"
+  ]
+}

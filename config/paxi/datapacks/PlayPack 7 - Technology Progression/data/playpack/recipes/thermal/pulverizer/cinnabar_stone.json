@@ -1,0 +1,12 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:cinnabar"
+  },
+  "result": [
+    {
+      "item": "thermal:cinnabar_dust",
+      "chance": 0.1
+    }
+  ]
+}

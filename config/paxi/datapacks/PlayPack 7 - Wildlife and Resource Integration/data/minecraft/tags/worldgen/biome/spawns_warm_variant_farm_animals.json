@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:is_nether",
+    "#playpack:habitat/savanna",
+    "#playpack:habitat/tropical",
+    "#playpack:wildlife/arid",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:mangrove_swamp",
+    "minecraft:warm_ocean",
+    "terralith:warm_river"
+  ]
+}

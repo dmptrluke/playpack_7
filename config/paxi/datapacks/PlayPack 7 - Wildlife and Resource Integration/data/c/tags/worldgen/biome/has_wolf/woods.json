@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "autumnity:maple_forest",
+    "minecraft:dappled_forest",
+    "minecraft:forest",
+    "terralith:forested_highlands",
+    "windswept:chestnut_forest"
+  ]
+}

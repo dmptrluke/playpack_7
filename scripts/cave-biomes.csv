@@ -3,3 +3,4 @@ quark:glimmering_weald,terralith:cave/deep_caves,,,,-0.16..-0.04,-1.2..0.75,,Kee
 quark:glimmering_weald,terralith:cave/deep_caves,1.0001..1.2,,,-0.28..0.08,-1.2..0.75,,Widen the erosion range only at greater depths so more Weald generates underground.
 yungscavebiomes:lost_caves,terralith:cave/deep_caves,,0.15..1,-1..-0.07,,-0.19..1,,Match Lost Caves to warm dry surface climates.
 yungscavebiomes:frosted_caves,terralith:cave/deep_caves,,-2..-0.44,,,-0.19..1,,Match Frosted Caves to cold surface climates regardless of humidity.
+minecraft:sulfur_caves,terralith:cave/deep_caves,,,,,-0.19..1,-1..-0.4,Use remaining Deep Caves after the existing cave rules.

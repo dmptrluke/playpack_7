@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:blossom_woods",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    "terralith:birch_taiga"
+  ]
+}

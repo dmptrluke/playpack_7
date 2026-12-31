@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:grove",
+    "terralith:alpine_grove",
+    "terralith:snowy_shield"
+  ]
+}

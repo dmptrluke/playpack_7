@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:cinnabar"
+    }
+  ],
+  "processingTime": 200,
+  "results": [
+    {
+      "item": "thermal:cinnabar_dust",
+      "chance": 0.1
+    }
+  ]
+}

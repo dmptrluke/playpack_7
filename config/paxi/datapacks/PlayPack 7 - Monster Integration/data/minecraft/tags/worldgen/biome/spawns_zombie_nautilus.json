@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:spawns_nautilus",
+    "#minecraft:spawns_nautilus_frequently"
+  ]
+}

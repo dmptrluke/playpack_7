@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "environmental:blossom_valleys",
+    "minecraft:meadow",
+    "terralith:blooming_plateau",
+    "terralith:blooming_valley",
+    "terralith:lavender_valley",
+    "windswept:lavender_fields"
+  ]
+}

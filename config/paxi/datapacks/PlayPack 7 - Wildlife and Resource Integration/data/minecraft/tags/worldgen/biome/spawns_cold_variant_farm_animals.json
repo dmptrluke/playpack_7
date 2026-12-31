@@ -1,0 +1,20 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:is_end",
+    "#playpack:habitat/coniferous",
+    "#playpack:habitat/snowy",
+    "minecraft:cold_ocean",
+    "minecraft:dappled_forest",
+    "minecraft:deep_cold_ocean",
+    "minecraft:deep_dark",
+    "minecraft:stony_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "terralith:cold_shrubland",
+    "terralith:frozen_cliffs",
+    "terralith:glacial_chasm",
+    "terralith:ice_marsh",
+    "terralith:wintry_lowlands"
+  ]
+}

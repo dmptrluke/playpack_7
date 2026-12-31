@@ -1,0 +1,12 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "minecraft:sulfur"
+  },
+  "result": [
+    {
+      "item": "thermal:sulfur_dust",
+      "chance": 0.1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "#playpack:habitat/tropical",
+    "atmospheric:laurel_forest",
+    "environmental:blossom_woods",
+    "minecraft:birch_forest",
+    "minecraft:dark_forest",
+    "minecraft:flower_forest",
+    "minecraft:forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:river",
+    "terralith:cloud_forest",
+    "terralith:lush_valley",
+    "terralith:moonlight_grove",
+    "terralith:warm_river",
+    "terralith:yosemite_lowlands"
+  ]
+}

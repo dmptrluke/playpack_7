@@ -3,7 +3,7 @@
   "category": "misc",
   "key": {
     "E": {
-      "item": "minecraft:egg"
+      "tag": "minecraft:eggs"
     },
     "M": {
       "tag": "forge:buckets/honey"

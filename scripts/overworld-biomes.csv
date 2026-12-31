@@ -84,3 +84,5 @@ terralith:steppe,terralith:moonlight_valley,,-0.35..-0.285,,,,
 minecraft:plains,terralith:moonlight_valley,,,,0.05..0.4,,
 terralith:blooming_valley,terralith:moonlight_valley,,,,,-0.26666668..0.26666668,Use Terralith's weirdness boundary between Blooming Valley and Blooming Plateau.
 terralith:blooming_plateau,terralith:moonlight_valley,,,,,,Take the remaining Moonlight Valley ranges.
+minecraft:pale_garden,minecraft:dark_forest,,0.47..0.6,0.03..1.0,,,Humid inland dark forest.
+minecraft:dappled_forest,minecraft:forest,-0.14..0.06,0.04..0.1,0.03..0.55,-0.38..0.4,-0.85..-0.35,Use a narrow humid forest range outside the existing autumn woodlands.

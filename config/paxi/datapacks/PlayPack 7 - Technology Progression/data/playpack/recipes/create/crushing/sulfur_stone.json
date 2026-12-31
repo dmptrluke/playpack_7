@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:sulfur"
+    }
+  ],
+  "processingTime": 200,
+  "results": [
+    {
+      "item": "thermal:sulfur_dust",
+      "chance": 0.1
+    }
+  ]
+}

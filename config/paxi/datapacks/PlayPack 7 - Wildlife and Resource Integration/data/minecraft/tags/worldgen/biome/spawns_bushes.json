@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    "atmospheric:aspen_parkland",
+    "environmental:blossom_valleys",
+    "minecraft:birch_forest",
+    "minecraft:forest",
+    "minecraft:meadow",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:plains",
+    "minecraft:river",
+    "minecraft:sunflower_plains",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "neapolitan:strawberry_fields",
+    "terralith:fractured_savanna",
+    "terralith:jungle_mountains",
+    "terralith:shrubland",
+    "terralith:steppe",
+    "terralith:temperate_highlands",
+    "terralith:warm_river",
+    "windswept:lavender_hills"
+  ]
+}

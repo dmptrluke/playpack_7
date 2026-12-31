@@ -8,6 +8,43 @@
     },
     "projects": [
         {
+            "pakku_id": "TW2u4BbDjYwL3yNU",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "platform"
+            },
+            "name": {
+                "modrinth": "Platform"
+            },
+            "id": {
+                "modrinth": "i6fiqm5y"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Platform-forge-1.20.1-1.4.2.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/i6fiqm5y/versions/28ghzOb2/Platform-forge-1.20.1-1.4.2.jar",
+                    "id": "28ghzOb2",
+                    "parent_id": "i6fiqm5y",
+                    "hashes": {
+                        "sha512": "b099c176b277d85ef2fd991ca3a741b7fe95482b579857c252e6995ce984055fca1608943c8f588aa3c82833e21eb49754cc1d52d0e35ef8c2e6cfd09a1cc7d8",
+                        "sha1": "877808377db94106517625b7831f537f07e53b5d"
+                    },
+                    "required_dependencies": [],
+                    "size": 1197800,
+                    "date_published": "2026-10-25T07:29:04.746025Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "vhscB7Ppv87ZQW2p",
             "pakku_links": [
                 "QmmYzGte66ABaQkp"
