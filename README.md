@@ -47,6 +47,10 @@ The exported `.mrpack` can be found in `build/modrinth/` and imported into the M
 
 To download the mod files locally, run `pakku fetch`.
 
+## Existing worlds
+
+For the 1.9.0-beta.3 biome changes, [migrate the saved Overworld generator](scripts/migrate-overworld.py) for new chunks or [preview retrogen](scripts/retrogen/README.md) for already generated terrain. Work from a stopped backup.
+
 ## Releases
 
 Pushes to `main` automatically build and validate the pack. Builds are available as GitHub Actions artifacts.

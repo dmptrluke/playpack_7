@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+}
+
+dependencies {
+    implementation 'net.kyori:adventure-nbt:4.17.0'
+}
+
+jar {
+    manifest.attributes('Main-Class': 'playpack.Retrogen')
+    from({ configurations.runtimeClasspath.collect { zipTree(it) } }) {
+        include 'net/kyori/**'
+    }
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
