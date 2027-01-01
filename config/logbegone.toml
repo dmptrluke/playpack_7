@@ -1,0 +1,39 @@
+[logbegone]
+	phrases = []
+	regex = [
+		# Match whole messages with their logger. Phrase filters would also hide quoted text in chat.
+
+		# Steam 'n' Rails logs both registration and execution for every door and flywheel variant.
+		'\[Railways/MultiRegistryCallback\]: (?:Registering|Running) callback for [a-z0-9_./:-]+ (?:in|and) [a-z0-9_./:-]+',
+
+		# Quark reports a module total. Configured repeats the same registration notice for each mod.
+		'\[quark-zeta\]: Constructing module .+\.\.\.',
+		'\[Configured\]: Registering config factory for mod [\w.-]+\. Found \d+ config\(s\)',
+
+		# EMI announces each JEI category twice. Keep plugin timings and recipe failures.
+		'\[EMI\]: \[EMI\] (?:\[JEMI\] Collecting data|Loading JEI data) for .+',
+
+		# Patchouli times every file search. Supplemental Patches lists each settings and light folder.
+		# Keep book errors, shader installation results and compiler output.
+		'\[patchouli\]: BookContentResourceListenerLoader: Files found in [\d.]+ [nμm]?s',
+		'\[supplemental_patches\]: Loading (?:settings from euphoria/settings|light groups from euphoria/photonics)[\w/.-]*\.\.\.',
+
+		# Tinkers' Construct translates this legacy Construct's Casting tooltip key automatically.
+		'''\[tconstruct\]: Using deprecated JSON key 'tooltip_display' while parsing Modifier constructs_casting:\w+, equivalent replacement is "show_in_tooltips": "(?:always|bonus_slot)"''',
+
+		# Bountiful prints entire PlayPack pools and decrees on load. Keep parse errors.
+		'\[STDOUT\]: \[io\.ejekta\.bountiful\.config\.ResourceLoadStrategy:loadUnloadedFiles:\d+\]: Completing load of (?:Pool|Decree)\(id=pp7_\w+, .+\) from bountiful:config/bountiful/bounty_(?:pools|decrees)/pp7_\w+',
+
+		# Forge fills in missing keys on first launch. Keep the file warning and corrections to existing values.
+		'\[net\.minecraftforge\.common\.ForgeConfigSpec\]: Incorrect key .+ was corrected from null to its default, .+\. *',
+
+		# Oculus logs successful detection of these supported shader features as warnings.
+		'\[Oculus\]: Found flag (?:CUSTOM_IMAGES|SSBO|BLOCK_EMISSION_ATTRIBUTE|ENTITY_TRANSLUCENT)',
+
+		# Euphoria checks optional tags for other versions and mods on every shader reload.
+		# Match only known absent tags so new missing tags and invalid block states stay visible.
+		'\[Oculus\]: Failed to find the tag minecraft:(?:concrete|concrete_powder|concrete_powders|concrete_slabs|concrete_stairs|copper|copper_chests|copper_golem_statues|glazed_terracotta|lightning_rods|moss_blocks|mud|pale_oak_logs|poplar_logs|skulls|wooden_shelves|wool_slabs|wool_stairs)',
+		'\[Oculus\]: Failed to find the tag (?:chiselsandbits:chiseled/block|dalekmod:glass_rotors|dimdoors:ag_door|immersive_weathering:leaf_piles|nekomasfixed:(?:dyed_brick_slabs|dyed_brick_stairs|dyed_brick_walls|dyed_bricks|spotted_wool_slabs|spotted_wool_stairs))',
+		'\[Oculus\]: Failed to find the tag tfc:wood_type/(?:acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)',
+		'\[Oculus\]: Failed to find the tag everycomp:ch/tfc/(?:acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)_planks'
+	]

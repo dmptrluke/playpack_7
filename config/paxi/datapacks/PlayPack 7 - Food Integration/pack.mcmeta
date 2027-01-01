@@ -2,5 +2,12 @@
   "pack": {
     "pack_format": 15,
     "description": "PlayPack 7 - Food Integration"
+  },
+  "filter": {
+    "block": [
+      { "namespace": "minecraft", "path": "^recipes/(beetroot_soup|mushroom_stew|rabbit_stew_from_(brown|red)_mushroom)\\.json$" },
+      { "namespace": "culturaldelights", "path": "^loot_tables/blocks/(avocado_bundle|avocado_leaf_carpet|exotic_roll_medley_block)\\.json$" },
+      { "namespace": "farmersrespite", "path": "^recipes/chilidog_alt\\.json$" }
+    ]
   }
 }

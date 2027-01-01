@@ -1,6 +1,16 @@
 {
   "pack": {
     "pack_format": 15,
-    "description": "PlayPack 7: IDAS Structure Density"
+    "description": "PlayPack 7 - IDAS Integration"
+  },
+  "filter": {
+    "block": [
+      { "namespace": "idas", "path": "^integrated_structure_spawners/(archmages_tower|dread_citadel)\\.json$" },
+      { "namespace": "idas", "path": "^loot_tables/chests/archmages_tower/archmages_tower(_library|_treasure)?\\.json$" },
+      { "namespace": "idas", "path": "^loot_tables/chests/dread_citadel/dread_citadel(_library|_throne)?\\.json$" },
+      { "namespace": "idas", "path": "^loot_tables/chests/enchantingtower/enchantingtower_(basic|top)_ars\\.json$" },
+      { "namespace": "idas", "path": "^loot_tables/chests/(haunted_manor/if_haunted_manor|labyrinth/if_labyrinth_tomb)\\.json$" },
+      { "namespace": "idas", "path": "^tags/worldgen/biome/has_structure/(bopmohogany|bopredwood|bygmohogany|byg_redwood)_biomes\\.json$" }
+    ]
   }
 }
