@@ -5524,48 +5524,6 @@
             ]
         },
         {
-            "pakku_id": "xtwx5eN0P8JiQmOt",
-            "pakku_links": [
-                "7fcV7OpugtkUMvis"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "irisadditions"
-            },
-            "name": {
-                "modrinth": "Iris & Oculus Additions"
-            },
-            "id": {
-                "modrinth": "qsbL3JNI"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "IrisAdditions-1.7.1+mc1.20.1-forge.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qsbL3JNI/versions/7MapfP1Z/IrisAdditions-1.7.1+mc1.20.1-forge.jar",
-                    "id": "7MapfP1Z",
-                    "parent_id": "qsbL3JNI",
-                    "hashes": {
-                        "sha512": "c261af2b09d5e3f28d3ce3d830d94cf45047010572a5b1aa52035970981a508c5ebb59b833ca3f06a3f4d57bb642d2817d8be80c487beb1b3100e6e9259e1487",
-                        "sha1": "212c33e41644a70ed427f84b0307c93fc13357b5"
-                    },
-                    "required_dependencies": [
-                        "GchcoXML"
-                    ],
-                    "size": 1107630,
-                    "date_published": "2026-12-30T20:01:13.155883Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "HnDBYV6cHpncp0mO",
             "type": "MOD",
             "side": "BOTH",
