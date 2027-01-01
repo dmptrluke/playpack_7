@@ -9462,6 +9462,44 @@
             ]
         },
         {
+            "pakku_id": "lhr9N55A1QSPB0dU",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "tconjei"
+            },
+            "name": {
+                "modrinth": "TConJEI"
+            },
+            "id": {
+                "modrinth": "DhBtjMiv"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "tconjei-1.20.1-1.6.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/DhBtjMiv/versions/1wiGg9QB/tconjei-1.20.1-1.6.1.jar",
+                    "id": "1wiGg9QB",
+                    "parent_id": "DhBtjMiv",
+                    "hashes": {
+                        "sha512": "e326d020ed30495b57dd28257294a78b5cad0abc2c5e5b1d62c497ae5214ade5edd1c373f3fd72186b1a4ec185a4396e25dcc54d2f9d3172b070bd380c93eba9",
+                        "sha1": "fdbcffd2c3e6379fcf017cfb7101d671d3f7943b"
+                    },
+                    "required_dependencies": [],
+                    "size": 43249,
+                    "date_published": "2026-08-16T03:19:17.797535Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "F335MzIQVdoguy65",
             "type": "MOD",
             "side": "SERVER",
