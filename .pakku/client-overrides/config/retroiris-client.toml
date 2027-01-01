@@ -1,0 +1,3 @@
+[irisPerf]
+# IrisAdditions already patches the shader cache keys.
+transformPatcherCacheAndParallelLoad = false
