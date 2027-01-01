@@ -9201,7 +9201,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "starcatcher-6.5-FORGE-1.20.1.jar",
+                    "file_name": "starcatcher-6.6-FORGE-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -9209,20 +9209,20 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/EzDt1hdF/starcatcher-6.5-FORGE-1.20.1.jar",
-                    "id": "EzDt1hdF",
+                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/6uJZplIL/starcatcher-6.6-FORGE-1.20.1.jar",
+                    "id": "6uJZplIL",
                     "parent_id": "h2jXvxNR",
                     "hashes": {
-                        "sha512": "f0199fcd98957ffeb05e7fd568a3f31608af4959e3bf349edb6a0fe15674b17699c269bc438014e70fdc9ccabce93362d2838aaf726af452d72d3ee6caebb09b",
-                        "sha1": "3886fd3f97d9499a1360605bf26ff55d6f0b92a6"
+                        "sha512": "f7c34062ab0b419c878813230f67721a60457f7380fcca0e67641b2d21b9f51c38adf36458fb9e47d903011868b67f7e94c48b43f5eab460041894a67643015a",
+                        "sha1": "747d29640892495dc3fc1dcc85ce123b37fffcfc"
                     },
                     "required_dependencies": [
                         "L95W3cqk",
-                        "K0NYarUG",
-                        "niDbB1Li"
+                        "niDbB1Li",
+                        "K0NYarUG"
                     ],
-                    "size": 8729433,
-                    "date_published": "2026-12-30T19:21:48.398617Z"
+                    "size": 8731526,
+                    "date_published": "2027-01-01T01:37:16.339026Z"
                 }
             ]
         },
