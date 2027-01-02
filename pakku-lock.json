@@ -2246,48 +2246,6 @@
             ]
         },
         {
-            "pakku_id": "Pl0t3vQMrhzrfES5",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "create-6.0.8-backported-fixes"
-            },
-            "name": {
-                "modrinth": "Create 6.0.8 Backported Fixes"
-            },
-            "id": {
-                "modrinth": "Wnfo63gL"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "create_6_0_8_backported_fixes-1.1.0.jar",
-                    "mc_versions": [
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Wnfo63gL/versions/9OnlwTg9/create_6_0_8_backported_fixes-1.1.0.jar",
-                    "id": "9OnlwTg9",
-                    "parent_id": "Wnfo63gL",
-                    "hashes": {
-                        "sha512": "cd98999593ac3970010bac8eeb44f1552306cfe1c2da5247ad510314fb03f8124ebeb00edbb7d3fca644d241a119a8cefc157984ffb1ae9796d8777fc3b2c57a",
-                        "sha1": "5dc12da519192757c47c00d53740ac2a910062b2"
-                    },
-                    "required_dependencies": [],
-                    "size": 6835,
-                    "date_published": "2026-02-27T14:46:21.926152Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "8YNCw6XBwkvZMSqe",
             "type": "MOD",
             "side": "BOTH",
@@ -2362,6 +2320,44 @@
                     ],
                     "size": 638327,
                     "date_published": "2025-12-02T11:32:06.842800Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "1NA0rgtrgkrHRyDi",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-repair"
+            },
+            "name": {
+                "modrinth": "Create Repair"
+            },
+            "id": {
+                "modrinth": "G3K7UdxY"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "create_repair-forge-1.20.1-1.3.0-all.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/G3K7UdxY/versions/Cu8CVRG9/create_repair-forge-1.20.1-1.3.0-all.jar",
+                    "id": "Cu8CVRG9",
+                    "parent_id": "G3K7UdxY",
+                    "hashes": {
+                        "sha512": "e3a5c657cd66a70ea98a8597686097ef3cf3efdd796343d8ebc7d8ed4dd73a11b43596a9ceebbd7d6d746ce2539b36e258c553a845e7c58f8cca8d3bc3c5ab42",
+                        "sha1": "7ac132f658abcffb6c1047610fc3139c33d17ee1"
+                    },
+                    "required_dependencies": [],
+                    "size": 1410563,
+                    "date_published": "2026-07-06T17:08:46.712891Z"
                 }
             ]
         },
@@ -5542,7 +5538,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "IrisAdditions-1.7.1+mc1.20.1-forge.jar",
+                    "file_name": "IrisAdditions-1.7.2+mc1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -5550,18 +5546,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qsbL3JNI/versions/7MapfP1Z/IrisAdditions-1.7.1+mc1.20.1-forge.jar",
-                    "id": "7MapfP1Z",
+                    "url": "https://cdn.modrinth.com/data/qsbL3JNI/versions/16huT21B/IrisAdditions-1.7.2+mc1.20.1-forge.jar",
+                    "id": "16huT21B",
                     "parent_id": "qsbL3JNI",
                     "hashes": {
-                        "sha512": "c261af2b09d5e3f28d3ce3d830d94cf45047010572a5b1aa52035970981a508c5ebb59b833ca3f06a3f4d57bb642d2817d8be80c487beb1b3100e6e9259e1487",
-                        "sha1": "212c33e41644a70ed427f84b0307c93fc13357b5"
+                        "sha512": "20af63a5f1ee51c8a0ea23e39dbbfaeba487a566eb9805ea7dee5b40b1dc79b8ee096b13a6a7c9b0a3f99ed4bc9300f89be0df9ebe2565a94b51be6e04e9d12f",
+                        "sha1": "e8880b91260f2ded83d11570fb4165cadb4d3168"
                     },
                     "required_dependencies": [
                         "GchcoXML"
                     ],
-                    "size": 1107630,
-                    "date_published": "2026-12-30T20:01:13.155883Z"
+                    "size": 1116608,
+                    "date_published": "2027-01-01T21:47:37.901472Z"
                 }
             ]
         },
@@ -10242,7 +10238,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "villagernames-1.20.1-9.0.jar",
+                    "file_name": "villagernames-1.20.1-9.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -10253,18 +10249,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/gqRXDo8B/versions/H2laOFO6/villagernames-1.20.1-9.0.jar",
-                    "id": "H2laOFO6",
+                    "url": "https://cdn.modrinth.com/data/gqRXDo8B/versions/y8wB1fTO/villagernames-1.20.1-9.1.jar",
+                    "id": "y8wB1fTO",
                     "parent_id": "gqRXDo8B",
                     "hashes": {
-                        "sha512": "03fff5ea1557f5c6a01a3580ffbd8f68e4fe67e18c95e9efc03aaead433cd6315adc2493054b2047124bd4558ecec74286233f635dda91bdc95adae335e2ba90",
-                        "sha1": "be31be9378b90fe95ec3476dd91e52d581ce3f14"
+                        "sha512": "2f763f14191a42db714b0a985fa409d18d7ef62d56182c04a66d6cd65b937b04bd57574450175f26ed144b2f2cc704879d9fb070a5cc6c6b7721958904f0ba88",
+                        "sha1": "68bdad9846b9fd9a5a67b8d624ae01bcda4105df"
                     },
                     "required_dependencies": [
                         "e0M1UDsY"
                     ],
-                    "size": 59412,
-                    "date_published": "2026-11-08T14:49:04.016651Z"
+                    "size": 60567,
+                    "date_published": "2027-01-01T13:10:46.521886Z"
                 }
             ]
         },
